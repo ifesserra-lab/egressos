@@ -5,60 +5,61 @@
  "edicao_referencia": 2023,
  "edicao_mais_recente_na_serie": 2025,
  "criterio_da_edicao_referencia": "amostra utilizável no recorte país × faixa de experiência × moeda, não recência: uma edição mais nova com metade da amostra derruba país da lista e esvazia a tabela por moeda. A medição das candidatas está em candidatas_a_referencia, e corroboracao mostra o que as outras edições dizem no corte que elas sustentam.",
- "faixa_referencia_derivada_de": "intervalo interquartil dos anos de carreira do coorte (consolidado.json): q1=8, mediana=11, q3=13, n=49. Antes era um ±2 em volta da mediana, escolhido à mão.",
+ "excecao_ao_criterio": "Desde 25/nov/2026 a faixa de referência é 2–6 anos (\"anos\" passou a ser tempo empregado) e, nela, a edição 2022 tem amostra maior que a 2023. A 2023 foi mantida por decisão do responsável pelo estudo (2026-11-25): trocar arrastaria o modelo de renda para dado mais antigo, e a razão BRL×USD da 2022 (3,06×) diverge 31% da 2024 (4,02×), acima da tolerância de 25% da corroboração.",
+ "faixa_referencia_derivada_de": "intervalo interquartil dos anos de carreira do coorte (consolidado.json): q1=2, mediana=4, q3=6, n=166. Antes era um ±2 em volta da mediana, escolhido à mão.",
  "corroboracao": {
-  "o_que_e": "O mesmo corte (Brasil, 8 anos ou mais, BRL × USD) calculado em cada edição avaliada. Responde 'o número da edição de referência ainda vale?' com dado de outra amostra, em vez de trocar a referência por uma edição que não sustenta os recortes finos.",
+  "o_que_e": "O mesmo corte (Brasil, 2 anos ou mais, BRL × USD) calculado em cada edição avaliada. Responde 'o número da edição de referência ainda vale?' com dado de outra amostra, em vez de trocar a referência por uma edição que não sustenta os recortes finos.",
   "por_edicao": [
    {
     "edicao": 2022,
-    "faixa": "8 anos ou mais",
-    "brl_usd_mes": 3116,
-    "n_brl": 435,
-    "usd_usd_mes": 7192,
-    "n_usd": 43,
-    "razao": 2.31
+    "faixa": "2 anos ou mais",
+    "brl_usd_mes": 2285,
+    "n_brl": 904,
+    "usd_usd_mes": 7000,
+    "n_usd": 75,
+    "razao": 3.06
    },
    {
     "edicao": 2023,
-    "faixa": "8 anos ou mais",
-    "brl_usd_mes": 3162,
-    "n_brl": 391,
-    "usd_usd_mes": 8333,
-    "n_usd": 44,
-    "razao": 2.64
+    "faixa": "2 anos ou mais",
+    "brl_usd_mes": 2506,
+    "n_brl": 736,
+    "usd_usd_mes": 8167,
+    "n_usd": 62,
+    "razao": 3.26
    },
    {
     "edicao": 2024,
-    "faixa": "8 anos ou mais",
-    "brl_usd_mes": 2797,
-    "n_brl": 198,
+    "faixa": "2 anos ou mais",
+    "brl_usd_mes": 1865,
+    "n_brl": 404,
     "usd_usd_mes": 7500,
-    "n_usd": 25,
-    "razao": 2.68
+    "n_usd": 32,
+    "razao": 4.02
    }
   ]
  },
  "candidatas_a_referencia": [
   {
    "edicao": 2022,
-   "n_faixa_referencia": 7053,
+   "n_faixa_referencia": 11288,
    "paises_publicaveis": 12,
    "faixas_de_moeda_publicaveis": 4,
-   "global_usd_mes": 6238
+   "global_usd_mes": 3999
   },
   {
    "edicao": 2023,
-   "n_faixa_referencia": 8175,
+   "n_faixa_referencia": 10511,
    "paises_publicaveis": 12,
    "faixas_de_moeda_publicaveis": 3,
-   "global_usd_mes": 6902
+   "global_usd_mes": 4544
   },
   {
    "edicao": 2024,
-   "n_faixa_referencia": 3702,
+   "n_faixa_referencia": 5326,
    "paises_publicaveis": 11,
    "faixas_de_moeda_publicaveis": 0,
-   "global_usd_mes": 6444
+   "global_usd_mes": 3828
   }
  ],
  "licenca": "ODbL 1.0 (base de dados) + DbCL 1.0 (conteúdo)",
@@ -78,88 +79,88 @@
   ],
   "n_minimo_para_publicar": 12
  },
- "faixa_experiencia_referencia": "8 a 13 anos",
+ "faixa_experiencia_referencia": "2 a 6 anos",
  "faixa_referencia": {
-  "de": 8,
-  "ate": 13
+  "de": 2,
+  "ate": 6
  },
  "moeda_referencia": {
-  "faixa": "8 anos ou mais",
-  "brl_usd_mes": 3162,
-  "n_brl": 391,
-  "usd_usd_mes": 8333,
-  "n_usd": 44,
-  "razao": 2.64
+  "faixa": "2 anos ou mais",
+  "brl_usd_mes": 2506,
+  "n_brl": 736,
+  "usd_usd_mes": 8167,
+  "n_usd": 62,
+  "razao": 3.26
  },
  "notas": [
   "por_moeda_brasil usa o campo de moeda declarado pelo respondente: mesmo país e mesma experiência, separados por moeda do contracheque.",
   "A série anual passou a cobrir 2018–2025: entraram as edições 2024 e 2025, que faltavam. Nenhum valor de edição anterior mudou — é acréscimo.",
   "Os recortes por país e por moeda continuam saindo da edição 2023, e por dois motivos diferentes. A edição 2025 não pode ser referência porque deixou de publicar experiência PROFISSIONAL, e as colunas que ela traz no lugar medem outra população (trabalho de qualquer natureza, ou programação incluindo os anos de estudo). A edição 2024 poderia, mas tem menos da metade da amostra utilizável: usá-la derrubaria um país da lista e esvaziaria a comparação BRL×USD por faixa. Ver candidatas_a_referencia.",
   "A amostra do survey encolheu depois de 2023: 2025 tem cerca de 40% do total filtrado de 2023. A queda aparece na série como n_total, e é por isso que a variação ano a ano das edições recentes não deve ser lida como movimento de mercado.",
-  "A faixa de referência passou de '9 a 13 anos' para '8 a 13': ela agora é o intervalo interquartil medido do coorte, não um ±2 em volta da mediana escolhido à mão. Os valores por país e a mediana global mudaram por isso — mesma edição, mesma conta, faixa derivada do dado. O recorte por moeda não muda: ele usa as faixas finas, que são outras."
+  "A faixa de referência passou de '9 a 13 anos' para '2 a 6': ela agora é o intervalo interquartil medido do coorte, não um ±2 em volta da mediana escolhido à mão. Os valores por país e a mediana global mudaram por isso — mesma edição, mesma conta, faixa derivada do dado. O recorte por moeda não muda: ele usa as faixas finas, que são outras."
  ],
- "global_usd_mes": 6902,
- "global_n": 8175,
+ "global_usd_mes": 4544,
+ "global_n": 10511,
  "por_pais": [
   {
    "pais": "Estados Unidos",
-   "usd_mes": 13333,
-   "n": 1859
+   "usd_mes": 10000,
+   "n": 2097
   },
   {
    "pais": "Canadá",
-   "usd_mes": 8364,
-   "n": 367
+   "usd_mes": 5762,
+   "n": 416
   },
   {
    "pais": "Reino Unido",
-   "usd_mes": 7759,
-   "n": 599
+   "usd_mes": 5483,
+   "n": 682
   },
   {
    "pais": "Alemanha",
-   "usd_mes": 6693,
-   "n": 679
+   "usd_mes": 5354,
+   "n": 829
   },
   {
    "pais": "Holanda",
-   "usd_mes": 6693,
-   "n": 252
-  },
-  {
-   "pais": "Polônia",
-   "usd_mes": 5982,
-   "n": 288
+   "usd_mes": 4462,
+   "n": 281
   },
   {
    "pais": "Portugal",
-   "usd_mes": 5582,
-   "n": 108
+   "usd_mes": 3748,
+   "n": 111
+  },
+  {
+   "pais": "Polônia",
+   "usd_mes": 3721,
+   "n": 310
   },
   {
    "pais": "Espanha",
-   "usd_mes": 5176,
-   "n": 213
+   "usd_mes": 3101,
+   "n": 246
   },
   {
    "pais": "México",
-   "usd_mes": 4151,
-   "n": 60
+   "usd_mes": 2605,
+   "n": 91
   },
   {
    "pais": "Chile",
-   "usd_mes": 3624,
-   "n": 29
+   "usd_mes": 2437,
+   "n": 38
   },
   {
    "pais": "Brasil",
-   "usd_mes": 3162,
-   "n": 229
+   "usd_mes": 1855,
+   "n": 322
   },
   {
    "pais": "Índia",
-   "usd_mes": 2625,
-   "n": 325
+   "usd_mes": 1272,
+   "n": 687
   }
  ],
  "por_moeda_brasil": [

@@ -81,7 +81,7 @@ def montar(*, alunos: Sequence[Mapping[str, Any]], genero_map: Mapping[str, str]
 
 def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única das etapas
     """`hoje` não é usado: o cruzamento é por nome, não por data. Ver o contrato das etapas."""
-    alunos = dados.ler("alunos")["alunos"]
+    alunos = dados.cadastro()["alunos"]
     saida = montar(alunos=alunos, genero_map=dados.ler("genero_map"),
                    achados=participacoes({norm_ws(a["nome"]): a["id"] for a in alunos}))
     dados.gravar("src_extensao", saida)

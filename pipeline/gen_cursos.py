@@ -33,6 +33,7 @@ import collections
 import sys
 
 from egressos_core import dados, jornada, vitrine
+from egressos_core.fila_coleta import perfil_url
 
 CURSOS = {
     "bsi": "Sistemas de Informação",
@@ -122,10 +123,14 @@ def _atual_do_cartao(p):
 
 
 def _linkedin(slug):
-    """`in/fulano` → endereço completo do perfil. Aceita com/sem barra, com/sem domínio."""
+    """`in/fulano` → endereço completo do perfil. Aceita com/sem barra, com/sem domínio.
+
+    Mesma regra de `fila_coleta.perfil_url`: slug puro vira `in/<slug>` (o link da vitrine tem
+    de abrir). Sem slug, sem endereço.
+    """
     limpo = (slug or "").strip().strip("/")
     limpo = limpo.split("linkedin.com/")[-1].split("?")[0].strip("/")
-    return f"https://www.linkedin.com/{limpo}/" if limpo else None
+    return perfil_url(limpo) if limpo else None
 
 
 def _vitrine_da_coleta(coleta, curso):

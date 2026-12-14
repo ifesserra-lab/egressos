@@ -31,16 +31,17 @@ import re
 import statistics
 import sys
 
-import compute_all
-from egressos_core import dados, deflator, vitrine
+from egressos_core import anonimizacao, dados, deflator, empresas, panorama, vitrine
 from egressos_core.deflator import Competencia
-from egressos_core.text import norm
 
 #: Campos da experiência que NÃO saem: valor de bolsa é dinheiro, e a jornada é pública só
 #: no que o LinkedIn mostra. `descricao` fica de fora por ser texto livre — é onde uma frase
 #: solta sobre outra pessoa apareceria sem ninguém revisar.
 EXPERIENCIA_PUBLICA = ("cargo", "empresa", "tipo", "inicio", "fim", "duracao", "local",
-                       "area", "skills")
+                       "area", "skills", "consultoria", "simultanea")
+
+#: O que sai de cada item de `consultoria` (spec 011): a consultoria e o período, nada mais.
+CONSULTORIA_PUBLICA = ("empresa", "inicio", "fim")
 
 #: Mínimo de pessoas para publicar uma faixa por senioridade. Abaixo disso a "faixa do nível" é a
 #: estimativa de um indivíduo com outro rótulo — o mesmo defeito por outro caminho.
@@ -84,26 +85,65 @@ def _desde_quando_na_empresa(aluno: dict) -> str | None:
 
     Tem decisão dentro, e é por isso que sai calculado do gerador em vez de ser deduzido na
     página: há gente com DUAS posições em aberto ao mesmo tempo (um freelance em paralelo ao
-    emprego), e uma delas é o emprego atual. A regra é casar pela empresa atual do cadastro; a
-    data que vale é a MAIS ANTIGA entre as posições em aberto nessa empresa, porque promoção
-    dentro da mesma empresa abre uma posição nova sem interromper o vínculo.
+    emprego), e uma delas é o emprego atual. A regra é casar pela empresa atual do cadastro
+    (pela chave do empregador, que conhece os aliases: "AEVO Innovate" é a AEVO); a data que vale
+    é a MAIS ANTIGA da carreira contínua nessa empresa, porque promoção dentro da mesma empresa
+    abre uma posição nova sem interromper o vínculo.
+
+    Contínua inclui as vagas JÁ FECHADAS na mesma empresa que emendam na seguinte — fim no mesmo
+    mês do início da seguinte, no mês anterior ou depois dele (spec 011, T085: a regra da mesma
+    empresa grava o fim da vaga anterior no início da promoção). Um intervalo maior que um mês é
+    saída e volta: aí o vínculo de hoje começa na volta.
     """
-    atual = norm(aluno.get("empresa_atual") or "")
-    em_aberto = [x for x in aluno.get("experiencias", []) if not x.get("fim") and x.get("inicio")]
-    na_empresa = [x for x in em_aberto if norm(x.get("empresa") or "") == atual]
-    candidatas = na_empresa or em_aberto
-    return min((x["inicio"] for x in candidatas), default=None)
+    atual = empresas.chave_do_empregador(aluno.get("empresa_atual"))
+    com_inicio = [x for x in aluno.get("experiencias", []) if x.get("inicio")]
+    em_aberto = [x for x in com_inicio if not x.get("fim")]
+    na_empresa = [x for x in em_aberto if atual and empresas.chave_do_empregador(x.get("empresa")) == atual]
+    if not na_empresa:
+        return min((x["inicio"] for x in em_aberto), default=None)
+    desde = min(x["inicio"] for x in na_empresa)
+    fechadas = [x for x in com_inicio if x.get("fim") and empresas.chave_do_empregador(x.get("empresa")) == atual]
+    emendou = True
+    while emendou:                                     # anda para trás enquanto a vaga anterior emenda
+        emendou = False
+        for x in fechadas:
+            if x["inicio"] < desde and _mes_anterior(desde) <= x["fim"]:
+                desde, emendou = x["inicio"], True
+    return desde
 
 
-def _mapa_de_rotulos() -> dict[str, str]:
-    """`id` do cadastro → rótulo A–AX. Fonte única: a ordem que o modelo salarial usa."""
-    return dict(zip(compute_all.ORDEM, compute_all.ROTULOS))
+def _mes_anterior(mes: str) -> str:
+    """`"2024-01"` → `"2023-12"`. Entrada `AAAA-MM` (o formato do cadastro)."""
+    ano, m = int(mes[:4]), int(mes[5:7])
+    return f"{ano - 1}-12" if m == 1 else f"{ano}-{m - 1:02d}"
+
+
+def _mapa_de_rotulos(cadastro: dict) -> dict[str, str]:
+    """`id` do cadastro → rótulo A, B, … Fonte única: `data/ordem_anonimizacao.json` (o rótulo é a posição).
+
+    Id fora da ordem (ou o contrário) para a etapa: sem a guarda, o egresso sairia com `label: null`.
+    """
+    ordem = dados.ordem_de_anonimizacao(cadastro)
+    return dict(zip(ordem, anonimizacao.rotulos(ordem)))
+
+
+def experiencia_publica(x: dict) -> dict:
+    """Uma experiência da jornada publicada: lista fechada, campo a campo (campo novo do cadastro fica de fora).
+
+    `consultoria` (spec 011) sai só com `{empresa, inicio, fim}` por item e só quando há; `simultanea` só quando
+    verdadeira. Nenhum valor monetário nem texto livre chega aqui."""
+    saida = {c: x[c] for c in EXPERIENCIA_PUBLICA if c in x and c not in ("consultoria", "simultanea")}
+    if x.get("consultoria"):
+        saida["consultoria"] = [{c: v.get(c) for c in CONSULTORIA_PUBLICA} for v in x["consultoria"]]
+    if x.get("simultanea") is True:
+        saida["simultanea"] = True
+    return saida
 
 
 def perfis_nomeados() -> dict:
     """Quem é a pessoa. Nada de renda aqui — o contrato do arquivo é esse."""
-    cadastro = dados.ler("alunos")
-    rotulo_de = _mapa_de_rotulos()
+    cadastro = dados.cadastro()
+    rotulo_de = _mapa_de_rotulos(cadastro)
     por_label = {r["label"]: r for r in dados.ler("analise")["rows"]}
 
     egressos = []
@@ -123,6 +163,7 @@ def perfis_nomeados() -> dict:
             "empresa_atual": a["empresa_atual"],
             "local_atual": a["local_atual"],
             "area_atual": a["area_atual"],
+            "area_atual_nome": panorama.AREAS.get(a["area_atual"], a["area_atual"]),
             "linkedin": _linkedin(a.get("url")),
             "na_empresa_atual_desde": _desde_quando_na_empresa(a),
             "senioridade": extra.get("senioridade"),
@@ -131,7 +172,7 @@ def perfis_nomeados() -> dict:
             "empregador_internacional": bool(extra.get("exterior")),
             "ja_liderou": bool(extra.get("lideranca")),
             "comecou_com_bolsa": bool(extra.get("bolsa_ini")),
-            "jornada": [{c: x[c] for c in EXPERIENCIA_PUBLICA if c in x}
+            "jornada": [experiencia_publica(x)
                         for x in a.get("experiencias", [])],
         })
     egressos.sort(key=lambda e: (e["label"] is None, len(e["label"] or ""), e["label"] or ""))

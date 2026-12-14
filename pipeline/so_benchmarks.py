@@ -68,6 +68,13 @@ EDICOES = tuple(range(2018, 2026))
 #: × moeda, essa perda não aparece como "menos precisão": aparece como país que sai da lista e
 #: como tabela que fica vazia. Ver research.md D12.
 EDICAO_REFERENCIA = 2023
+#: Exceção ao critério, decidida por quem revisa e publicada no artefato (`excecao_ao_criterio`) sempre que a
+#: medida apontar outra edição. `None` = sem exceção: a escolhida tem de ser a de maior amostra na faixa.
+EXCECAO_AO_CRITERIO: str | None = (
+    "Desde 25/nov/2026 a faixa de referência é 2–6 anos (\"anos\" passou a ser tempo empregado) e, nela, "
+    "a edição 2022 tem amostra maior que a 2023. A 2023 foi mantida por decisão do responsável pelo estudo "
+    "(2026-11-25): trocar arrastaria o modelo de renda para dado mais antigo, e a razão BRL×USD "
+    "da 2022 (3,06×) diverge 31% da 2024 (4,02×), acima da tolerância de 25% da corroboração.")
 
 #: Quais edições poderiam ser a referência (têm experiência profissional) e são recentes o
 #: bastante para servir de comparação de mercado. O arquivo gerado grava a medição das três,
@@ -85,16 +92,18 @@ PAISES = [("United States of America", "Estados Unidos"), ("Canada", "Canadá"),
 FAIXAS = [(0, 2, "0 a 2 anos"), (3, 5, "3 a 5 anos"), (6, 8, "6 a 8 anos"),
           (9, 13, "9 a 13 anos"), (14, 60, "14 anos ou mais")]
 #: Faixa de experiência em que o mercado é comparado com o coorte. Ela **sai do coorte**, não
-#: de um arredondamento: é o intervalo interquartil medido em consolidado.json — q1=8,
-#: mediana=11, q3=13, n=49. Antes era (9, 13), um ±2 em volta da mediana escolhido à mão; a
-#: mediana continua 11, mas a metade do meio do coorte começa em 8.
+#: de um arredondamento: é o intervalo interquartil medido em consolidado.json — q1=2,
+#: mediana=4, q3=6, n=166 (25/nov/2026: inclusões da spec 011 e "anos" passando a ser o tempo
+#: EMPREGADO, sem lacuna fora do mercado nem estágio/bolsa; com o tempo corrido eram 4, 7, 10; com
+#: os 99 de 19/nov, 4, 7, 11; com os 49 de antes, 8, 11, 13). Antes disso era (9, 13), um ±2 em
+#: volta da mediana escolhido à mão.
 #:
 #: Não é derivada aqui em tempo de execução de propósito: `so_benchmarks.py` roda ANTES de
 #: `compute_all.py` no build (build_report.py, passos 50 e 53), então ler consolidado.json
 #: daqui pegaria o coorte da execução anterior. Quem confere que a declaração continua igual ao
 #: coorte é a suíte, que lê os dois artefatos sem depender de ordem.
-FAIXA_REFERENCIA = (8, 13)
-QUARTIS_DO_COORTE = {"q1": 8, "mediana": 11, "q3": 13, "n": 49}
+FAIXA_REFERENCIA = (2, 6)
+QUARTIS_DO_COORTE = {"q1": 2, "mediana": 4, "q3": 6, "n": 166}
 N_MIN = 12                      # abaixo disso a mediana não é publicável
 
 LICENCA = {
@@ -243,7 +252,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única 
     avaliadas = [recortes(a) for a in AVALIADAS]
     escolhida = next(r for r in avaliadas if r["edicao"] == EDICAO_REFERENCIA)
     melhor = max(avaliadas, key=lambda r: r["n_faixa_referencia"])
-    if melhor["edicao"] != EDICAO_REFERENCIA:
+    if melhor["edicao"] != EDICAO_REFERENCIA and not EXCECAO_AO_CRITERIO:
         # Aviso, não falha: mudar a edição de referência muda número publicado, e isso é
         # decisão de quem revisa. O que o gerador faz é não deixar passar em silêncio.
         print(f"AVISO — a edição {melhor['edicao']} tem amostra maior na faixa de referência "
@@ -277,6 +286,8 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única 
             "uma edição mais nova com metade da amostra derruba país da lista e esvazia a "
             "tabela por moeda. A medição das candidatas está em candidatas_a_referencia, e "
             "corroboracao mostra o que as outras edições dizem no corte que elas sustentam.",
+        **({"excecao_ao_criterio": EXCECAO_AO_CRITERIO}
+           if EXCECAO_AO_CRITERIO and melhor["edicao"] != EDICAO_REFERENCIA else {}),
         "faixa_referencia_derivada_de":
             "intervalo interquartil dos anos de carreira do coorte (consolidado.json): "
             f"q1={QUARTIS_DO_COORTE['q1']}, mediana={QUARTIS_DO_COORTE['mediana']}, "

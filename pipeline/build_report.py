@@ -21,9 +21,10 @@ novo, não há. É a única exceção à fronteira uniforme, e está declarada n
 A ordem reflete dependência real de dado: ingest → domínio → datasets de página → publicação →
 portão de números. Ela não é decorativa e não muda sem motivo escrito.
 
-IMPORTANTE — sincronia de order/labels: `compute_all`, `egressos_core.analise` e `gen_panorama`
-têm as listas de ordem e rótulos dos egressos. Ao integrar egresso novo, estender as três na
-mesma ordem (o join salário↔perfil na análise é por RÓTULO, robusto a perfis puladas).
+IMPORTANTE — ordem de anonimização: a ordem dos egressos mora em UM dado, `data/ordem_anonimizacao.json`
+(o rótulo A, B, … é a posição do id; nunca se grava rótulo). `compute_all`, `analise`, `gen_panorama` e
+`gen_perfis` a leem e param se cadastro e ordem divergem; `cadastra_perfis_pdf.py --aplicar` acrescenta ao
+FIM (uma lista só). O join salário↔perfil na análise é por RÓTULO, robusto a perfis puladas.
 
 Uso:   python pipeline/build_report.py            (gera + valida)
        python pipeline/build_report.py --publish  (após validar, publica)
@@ -36,11 +37,13 @@ import analise
 import compute_all
 import fapes_fomento
 import gen_api
+import gen_curadoria
 import gen_dados_abertos
 import gen_impacto
 import gen_panorama
 import gen_perfis
 import gen_trajetoria
+import gen_vitrine
 import genero
 import ibge_series
 import mapa_base
@@ -70,9 +73,12 @@ def numeros_contra_fonte(*, hoje: Competencia) -> None:   # noqa: ARG001
         raise RuntimeError(f"P9 reprovou: números publicados divergem da fonte (pytest {codigo})")
 
 
-#: As 14 etapas do laço, na ordem. `ibge_series` não está aqui: ela roda antes, porque produz
+#: As etapas do laço, na ordem. `ibge_series` não está aqui: ela roda antes, porque produz
 #: a data de referência que as outras recebem. Ver o docstring do módulo.
 ETAPAS = [
+    # A primeira: se a geração falhar no meio, o hash da curadoria já é o novo e as comparações da suíte voltam
+    # a valer (vermelhas, sobre dado velho), o que não esconde a falha (spec 014, D6).
+    ("Curadoria (relatório e contrato)", gen_curadoria.executar),
     ("Benchmarks Stack Overflow", so_benchmarks.executar),
     ("Contorno do mapa-múndi",    mapa_base.executar),
     ("Gênero (offline)",          genero.executar),
@@ -83,6 +89,8 @@ ETAPAS = [
     # Depois da análise: a vitrine nomeada e a faixa por cargo saem do cruzamento dela com o
     # consolidado. Dois arquivos, contratos diferentes — ver o docstring de gen_perfis.py.
     ("Perfis e renda por cargo",  gen_perfis.executar),
+    # Depois dos perfis: a vitrine nomeada cruza cada egresso com o rótulo de egressos_perfil (sem ele, para).
+    ("Vitrine nomeada",           gen_vitrine.executar),
     ("Impacto (dataset)",         gen_impacto.executar),
     ("Panorama (dataset)",        gen_panorama.executar),
     ("Trajetória (dataset)",      gen_trajetoria.executar),
@@ -99,7 +107,7 @@ def run(*, hoje: Competencia | None = None) -> None:
     para o dia em que alguém quiser reprocessar contra outra competência sem editar código.
     """
     print("\n=== Séries IBGE/IPEADATA ===", flush=True)
-    ibge_series.executar()          # produz o `mes_base` que as outras 14 consomem
+    ibge_series.executar()          # produz o `mes_base` que as outras etapas consomem
 
     if hoje is None:
         hoje = deflator.data_referencia(dados.ler("ibge_series"))

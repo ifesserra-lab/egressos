@@ -2,7 +2,7 @@
  "titulo": "Séries macroeconômicas de referência do estudo de egressos",
  "gerado_por": "pipeline/ibge_series.py",
  "ano_base": 2026,
- "mes_base": "202609",
+ "mes_base": "202611",
  "series": {
   "ipca": {
    "titulo": "IPCA — número-índice (base dez/1993 = 100)",
@@ -10,8 +10,8 @@
    "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/all",
    "unidade": "número-índice (dez/1993 = 100)",
    "primeiro": "197912",
-   "ultimo": "202609",
-   "n_meses": 562,
+   "ultimo": "202611",
+   "n_meses": 564,
    "mensal": {
     "201101": 3222.42,
     "201102": 3248.2,
@@ -201,7 +201,9 @@
     "202606": 7652.37,
     "202607": 7657.73,
     "202608": 7633.23,
-    "202609": 7695.82
+    "202609": 7695.82,
+    "202610": 7706.59,
+    "202611": 7734.33
    },
    "media_anual": {
     "2011": 3321.2,
@@ -219,24 +221,24 @@
     "2023": 6661.15,
     "2024": 6952.07,
     "2025": 7300.84,
-    "2026": 7592.04
+    "2026": 7615.39
    },
    "deflator_para_base": {
-    "2011": 2.2859,
-    "2012": 2.1687,
-    "2013": 2.0421,
-    "2014": 1.9205,
-    "2015": 1.7614,
-    "2016": 1.6199,
-    "2017": 1.5659,
-    "2018": 1.5106,
-    "2019": 1.4562,
-    "2020": 1.4109,
-    "2021": 1.3027,
-    "2022": 1.1921,
-    "2023": 1.1397,
-    "2024": 1.0921,
-    "2025": 1.0399,
+    "2011": 2.293,
+    "2012": 2.1754,
+    "2013": 2.0483,
+    "2014": 1.9264,
+    "2015": 1.7669,
+    "2016": 1.6249,
+    "2017": 1.5707,
+    "2018": 1.5152,
+    "2019": 1.4607,
+    "2020": 1.4152,
+    "2021": 1.3067,
+    "2022": 1.1958,
+    "2023": 1.1433,
+    "2024": 1.0954,
+    "2025": 1.0431,
     "2026": 1.0
    }
   },
@@ -246,8 +248,8 @@
    "url": "https://apisidra.ibge.gov.br/values/t/1736/n1/all/v/2289/p/all",
    "unidade": "número-índice",
    "primeiro": "197903",
-   "ultimo": "202609",
-   "n_meses": 571,
+   "ultimo": "202611",
+   "n_meses": 573,
    "mensal": {
     "201101": 3328.76,
     "201102": 3346.74,
@@ -437,7 +439,9 @@
     "202606": 7835.94,
     "202607": 7835.16,
     "202608": 7810.09,
-    "202609": 7874.13
+    "202609": 7874.13,
+    "202610": 7891.45,
+    "202611": 7923.8
    },
    "media_anual": {
     "2011": 3417.78,
@@ -455,7 +459,7 @@
     "2023": 6871.93,
     "2024": 7143.6,
     "2025": 7487.45,
-    "2026": 7767.68
+    "2026": 7793.12
    }
   },
   "salario_minimo": {
@@ -670,7 +674,7 @@
      "inpc_ano_anterior_pct": 6.47,
      "ganho_real_pct": -0.55,
      "dois_valores_no_ano": true,
-     "em_reais_de_2026": 1244
+     "em_reais_de_2026": 1248
     },
     {
      "ano": 2012,
@@ -681,7 +685,7 @@
      "inpc_ano_anterior_pct": 6.08,
      "ganho_real_pct": 7.59,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1349
+     "em_reais_de_2026": 1353
     },
     {
      "ano": 2013,
@@ -692,7 +696,7 @@
      "inpc_ano_anterior_pct": 6.2,
      "ganho_real_pct": 2.64,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1385
+     "em_reais_de_2026": 1389
     },
     {
      "ano": 2014,
@@ -703,7 +707,7 @@
      "inpc_ano_anterior_pct": 5.56,
      "ganho_real_pct": 1.16,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1390
+     "em_reais_de_2026": 1395
     },
     {
      "ano": 2015,
@@ -714,7 +718,7 @@
      "inpc_ano_anterior_pct": 6.23,
      "ganho_real_pct": 2.46,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1388
+     "em_reais_de_2026": 1392
     },
     {
      "ano": 2016,
@@ -725,7 +729,7 @@
      "inpc_ano_anterior_pct": 11.28,
      "ganho_real_pct": 0.36,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1426
+     "em_reais_de_2026": 1430
     },
     {
      "ano": 2017,
@@ -736,7 +740,7 @@
      "inpc_ano_anterior_pct": 6.58,
      "ganho_real_pct": -0.09,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1467
+     "em_reais_de_2026": 1472
     },
     {
      "ano": 2018,
@@ -747,7 +751,7 @@
      "inpc_ano_anterior_pct": 2.07,
      "ganho_real_pct": -0.25,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1441
+     "em_reais_de_2026": 1446
     },
     {
      "ano": 2019,
@@ -758,7 +762,7 @@
      "inpc_ano_anterior_pct": 3.43,
      "ganho_real_pct": 1.14,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1453
+     "em_reais_de_2026": 1458
     },
     {
      "ano": 2020,
@@ -769,7 +773,7 @@
      "inpc_ano_anterior_pct": 4.48,
      "ganho_real_pct": -0.35,
      "dois_valores_no_ano": true,
-     "em_reais_de_2026": 1474
+     "em_reais_de_2026": 1478
     },
     {
      "ano": 2021,
@@ -780,7 +784,7 @@
      "inpc_ano_anterior_pct": 5.45,
      "ganho_real_pct": -0.18,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1433
+     "em_reais_de_2026": 1437
     },
     {
      "ano": 2022,
@@ -791,7 +795,7 @@
      "inpc_ano_anterior_pct": 10.16,
      "ganho_real_pct": 0.02,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1445
+     "em_reais_de_2026": 1449
     },
     {
      "ano": 2023,
@@ -802,7 +806,7 @@
      "inpc_ano_anterior_pct": 5.93,
      "ganho_real_pct": 1.42,
      "dois_valores_no_ano": true,
-     "em_reais_de_2026": 1498
+     "em_reais_de_2026": 1502
     },
     {
      "ano": 2024,
@@ -813,7 +817,7 @@
      "inpc_ano_anterior_pct": 3.71,
      "ganho_real_pct": 3.14,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1542
+     "em_reais_de_2026": 1547
     },
     {
      "ano": 2025,
@@ -824,7 +828,7 @@
      "inpc_ano_anterior_pct": 4.77,
      "ganho_real_pct": 2.62,
      "dois_valores_no_ano": false,
-     "em_reais_de_2026": 1579
+     "em_reais_de_2026": 1583
     },
     {
      "ano": 2026,
@@ -845,8 +849,8 @@
    "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='BM12_ERV12')",
    "unidade": "R$ por US$ 1",
    "primeiro": "193001",
-   "ultimo": "202609",
-   "n_meses": 1140,
+   "ultimo": "202611",
+   "n_meses": 1142,
    "mensal": {
     "201101": 1.6748,
     "201102": 1.668,
@@ -1023,8 +1027,8 @@
     "202505": 5.667386,
     "202506": 5.547055,
     "202507": 5.528491,
-    "202508": 5.4469,
-    "202509": 5.3674,
+    "202508": 5.446924,
+    "202509": 5.367409,
     "202510": 5.3855,
     "202511": 5.3409,
     "202512": 5.4531,
@@ -1036,7 +1040,9 @@
     "202606": 5.1276,
     "202607": 5.1139,
     "202608": 5.1532,
-    "202609": 5.1447
+    "202609": 5.1447,
+    "202610": 5.1294,
+    "202611": 5.6645
    },
    "media_anual": {
     "2011": 1.675,
@@ -1054,7 +1060,7 @@
     "2023": 4.995,
     "2024": 5.3895,
     "2025": 5.5879,
-    "2026": 5.1474
+    "2026": 5.1928
    }
   }
  }

@@ -368,8 +368,9 @@
   "empresa": "Ecosoft",
   "porte": "Desconhecida",
   "origem": "Desconhecida",
-  "setor": "?",
-  "funcionarios": "?"
+  "setor": "software/produto",
+  "funcionarios": "?",
+  "fonte": "anthropic"
  },
  "Escola da Ciência-Física": {
   "empresa": "Escola da Ciência-Física",
@@ -576,9 +577,10 @@
  "IndustriALL": {
   "empresa": "IndustriALL",
   "porte": "Desconhecida",
-  "origem": "Internacional",
-  "setor": "?",
-  "funcionarios": "?"
+  "origem": "Nacional",
+  "setor": "software/produto",
+  "funcionarios": "?",
+  "fonte": "manual"
  },
  "Infobase IT": {
   "empresa": "Infobase IT",
@@ -1935,5 +1937,842 @@
   "empresa": "banco-neon",
   "fonte": "linkedin",
   "verificado_em": "2026-07-24"
+ },
+ "A3Data": {
+  "empresa": "A3Data",
+  "porte": "Média",
+  "origem": "Nacional",
+  "setor": "consultoria em dados/IA",
+  "funcionarios": "201-1000",
+  "fonte": "anthropic"
+ },
+ "Agerh - Agência Estadual de Recursos Hídricos": {
+  "empresa": "Agerh - Agência Estadual de Recursos Hídricos",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "AI/R": {
+  "empresa": "AI/R",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Alimentos Trigomais": {
+  "empresa": "Alimentos Trigomais",
+  "porte": "Desconhecida",
+  "setor": "alimentos",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "americanas s.a.": {
+  "empresa": "americanas s.a.",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "varejo",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Artcom Comunicação Integrada": {
+  "empresa": "Artcom Comunicação Integrada",
+  "porte": "Desconhecida",
+  "setor": "comunicação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Atman Systems": {
+  "empresa": "Atman Systems",
+  "porte": "Desconhecida",
+  "setor": "software/TI",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Ayko Technology": {
+  "empresa": "Ayko Technology",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "BV System": {
+  "empresa": "BV System",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "ByPantry": {
+  "empresa": "ByPantry",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "CAPES": {
+  "empresa": "CAPES",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "CAPES - Coordenação de Aperfeiçoamento de Pessoal de Nível Superior": {
+  "empresa": "CAPES - Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "CEDISA Central de Aço S/A": {
+  "empresa": "CEDISA Central de Aço S/A",
+  "porte": "Desconhecida",
+  "setor": "indústria (aço)",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "CI&T": {
+  "empresa": "CI&T",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "software/produto",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Cielo": {
+  "empresa": "Cielo",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "fintech/pagamentos",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Clickativo": {
+  "empresa": "Clickativo",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Code n'App": {
+  "empresa": "Code n'App",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Código com café": {
+  "empresa": "Código com café",
+  "porte": "Desconhecida",
+  "setor": "desconhecido",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Cognizant": {
+  "empresa": "Cognizant",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "consultoria",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "CONAB - Companhia Nacional do Abastecimento": {
+  "empresa": "CONAB - Companhia Nacional do Abastecimento",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "CSI - Solução & Tecnologia": {
+  "empresa": "CSI - Solução & Tecnologia",
+  "porte": "Desconhecida",
+  "setor": "desconhecido",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Ctrl+Play": {
+  "empresa": "Ctrl+Play",
+  "porte": "Desconhecida",
+  "setor": "desconhecido",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Digital Tecnologia e Segurança": {
+  "empresa": "Digital Tecnologia e Segurança",
+  "porte": "Desconhecida",
+  "setor": "desconhecido",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Directy": {
+  "empresa": "Directy",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "telecomunicações",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Dock": {
+  "empresa": "Dock",
+  "porte": "Scale-up",
+  "origem": "Nacional",
+  "setor": "fintech",
+  "funcionarios": "201-1000",
+  "fonte": "anthropic"
+ },
+ "Enext, a Wunderman Thompson Company": {
+  "empresa": "Enext, a Wunderman Thompson Company",
+  "porte": "Média",
+  "origem": "Internacional",
+  "setor": "marketing digital",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "epHealth": {
+  "empresa": "epHealth",
+  "porte": "Desconhecida",
+  "setor": "saúde",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "ESAB - Escola Superior Aberta do Brasil": {
+  "empresa": "ESAB - Escola Superior Aberta do Brasil",
+  "porte": "Média",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Escola Múltipla": {
+  "empresa": "Escola Múltipla",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Estação Conhecimento de Serra": {
+  "empresa": "Estação Conhecimento de Serra",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "EY": {
+  "empresa": "EY",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "consultoria",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Ez.Devs (SBF/Nike/Centauro)": {
+  "empresa": "Ez.Devs (SBF/Nike/Centauro)",
+  "porte": "Desconhecida",
+  "setor": "varejo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Fatto Consultoria e Sistemas": {
+  "empresa": "Fatto Consultoria e Sistemas",
+  "porte": "Desconhecida",
+  "setor": "consultoria",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Final Level Co": {
+  "empresa": "Final Level Co",
+  "porte": "Desconhecida",
+  "setor": "desconhecido",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Findes": {
+  "empresa": "Findes",
+  "porte": "Desconhecida",
+  "setor": "entidade industrial",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "FIT - Instituto de Tecnologia": {
+  "empresa": "FIT - Instituto de Tecnologia",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Fortes Engenharia": {
+  "empresa": "Fortes Engenharia",
+  "porte": "Desconhecida",
+  "setor": "construção civil",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "FORTLEV": {
+  "empresa": "FORTLEV",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES": {
+  "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Futurai": {
+  "empresa": "Futurai",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "GALP Telegestão": {
+  "empresa": "GALP Telegestão",
+  "porte": "Desconhecida",
+  "setor": "telemetria/software",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Gama Ensino (via Metacode, própria)": {
+  "empresa": "Gama Ensino (via Metacode, própria)",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "GFT Technologies": {
+  "empresa": "GFT Technologies",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "consultoria",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Gigasat Internet": {
+  "empresa": "Gigasat Internet",
+  "porte": "Desconhecida",
+  "setor": "telecomunicações",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Hiparc Geotecnologia, Projetos e Aerolevantamentos Ltda.": {
+  "empresa": "Hiparc Geotecnologia, Projetos e Aerolevantamentos Ltda.",
+  "porte": "Desconhecida",
+  "setor": "geotecnologia",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "IBGE": {
+  "empresa": "IBGE",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "IFES": {
+  "empresa": "IFES",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "IFES – Extensão 'Fábrica de Software'": {
+  "empresa": "IFES – Extensão 'Fábrica de Software'",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "IFES - Instituto Federal do ES": {
+  "empresa": "IFES - Instituto Federal do ES",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "IFES/LEDS": {
+  "empresa": "IFES/LEDS",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Incubadora do IFES - Campus Serra": {
+  "empresa": "Incubadora do IFES - Campus Serra",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "InHire": {
+  "empresa": "InHire",
+  "porte": "Desconhecida",
+  "setor": "recrutamento/RH",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Innova Soluções": {
+  "empresa": "Innova Soluções",
+  "porte": "Desconhecida",
+  "setor": "software/TI",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Inovetech Engenharia e Inovação": {
+  "empresa": "Inovetech Engenharia e Inovação",
+  "porte": "Desconhecida",
+  "setor": "engenharia/tecnologia",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)": {
+  "empresa": "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Instituto Federal do Espírito Santo (IFES)": {
+  "empresa": "Instituto Federal do Espírito Santo (IFES)",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Instituto Ponte": {
+  "empresa": "Instituto Ponte",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "JBQ.Global": {
+  "empresa": "JBQ.Global",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Laboratório de Projeto e Extensão": {
+  "empresa": "Laboratório de Projeto e Extensão",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "LEDS": {
+  "empresa": "LEDS",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "LEDS (IFES)": {
+  "empresa": "LEDS (IFES)",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "LEDS (Laboratório de Educação e Desenvolvimento de Soluções)": {
+  "empresa": "LEDS (Laboratório de Educação e Desenvolvimento de Soluções)",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "LiftBank": {
+  "empresa": "LiftBank",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Lume Robotics": {
+  "empresa": "Lume Robotics",
+  "porte": "Desconhecida",
+  "setor": "robótica",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Mednote": {
+  "empresa": "Mednote",
+  "porte": "Desconhecida",
+  "setor": "saúde",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Meu Dinheiro": {
+  "empresa": "Meu Dinheiro",
+  "porte": "Desconhecida",
+  "setor": "finanças",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Microkids Tecnologia Educacional": {
+  "empresa": "Microkids Tecnologia Educacional",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Milmed Medicina e Segurança do Trabalho": {
+  "empresa": "Milmed Medicina e Segurança do Trabalho",
+  "porte": "Desconhecida",
+  "setor": "saúde",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Ministério Público do Trabalho": {
+  "empresa": "Ministério Público do Trabalho",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Ministério Público Federal": {
+  "empresa": "Ministério Público Federal",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Mitis": {
+  "empresa": "Mitis",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Mogai": {
+  "empresa": "Mogai",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Morpheus Jr.": {
+  "empresa": "Morpheus Jr.",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "MyMov": {
+  "empresa": "MyMov",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "(Não aplicável)": {
+  "empresa": "(Não aplicável)",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "NEMO (UFES)": {
+  "empresa": "NEMO (UFES)",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Nexa Tecnologia": {
+  "empresa": "Nexa Tecnologia",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Nubank": {
+  "empresa": "Nubank",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "fintech",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Núcleo Incubador Serra (NIS)": {
+  "empresa": "Núcleo Incubador Serra (NIS)",
+  "porte": "Desconhecida",
+  "setor": "incubadora",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Nutrivip Alimentação": {
+  "empresa": "Nutrivip Alimentação",
+  "porte": "Desconhecida",
+  "setor": "alimentação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Oak Tecnologia": {
+  "empresa": "Oak Tecnologia",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Otimize Consultoria em TI": {
+  "empresa": "Otimize Consultoria em TI",
+  "porte": "Desconhecida",
+  "setor": "consultoria",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Otus7": {
+  "empresa": "Otus7",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "PD Case Informatica Ltda": {
+  "empresa": "PD Case Informatica Ltda",
+  "porte": "Desconhecida",
+  "setor": "software/produto",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Poder Judiciário do Estado do Espírito Santo": {
+  "empresa": "Poder Judiciário do Estado do Espírito Santo",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Polícia Militar do Espírito Santo": {
+  "empresa": "Polícia Militar do Espírito Santo",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "segurança pública",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Prefeitura Municipal da Serra - SUBTI/SISTEMAS": {
+  "empresa": "Prefeitura Municipal da Serra - SUBTI/SISTEMAS",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Prodest": {
+  "empresa": "Prodest",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Prosperi": {
+  "empresa": "Prosperi",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Qintess": {
+  "empresa": "Qintess",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "consultoria",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Reframax Engenharia Ltda": {
+  "empresa": "Reframax Engenharia Ltda",
+  "porte": "Desconhecida",
+  "setor": "engenharia",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "RHOPEN": {
+  "empresa": "RHOPEN",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Roca Sanitários Brasil": {
+  "empresa": "Roca Sanitários Brasil",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "indústria",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Secretaria Municipal de Educaçao de Vitoria": {
+  "empresa": "Secretaria Municipal de Educaçao de Vitoria",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Service Logic": {
+  "empresa": "Service Logic",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "SharePro": {
+  "empresa": "SharePro",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Shift+ Tecnologia Educacional": {
+  "empresa": "Shift+ Tecnologia Educacional",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Thoughtworks": {
+  "empresa": "Thoughtworks",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "consultoria",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Timenow": {
+  "empresa": "Timenow",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "TownSq": {
+  "empresa": "TownSq",
+  "porte": "Scale-up",
+  "origem": "Nacional",
+  "setor": "proptech",
+  "funcionarios": "201-1000",
+  "fonte": "anthropic"
+ },
+ "Tribunal de Contas do Estado do Espírito Santo - TCEES": {
+  "empresa": "Tribunal de Contas do Estado do Espírito Santo - TCEES",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Tribunal de Justica do Espirito Santo": {
+  "empresa": "Tribunal de Justica do Espirito Santo",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "governo",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "TruckPag Meios de Pagamento S/A": {
+  "empresa": "TruckPag Meios de Pagamento S/A",
+  "porte": "Scale-up",
+  "origem": "Nacional",
+  "setor": "fintech",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Trustly": {
+  "empresa": "Trustly",
+  "porte": "Multinacional/BigTech",
+  "origem": "Internacional",
+  "setor": "fintech",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Ubiminds: You, International.": {
+  "empresa": "Ubiminds: You, International.",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Ufes - Universidade Federal do Espírito Santo": {
+  "empresa": "Ufes - Universidade Federal do Espírito Santo",
+  "porte": "Setor público",
+  "origem": "Nacional",
+  "setor": "educação",
+  "funcionarios": "1000-5000",
+  "fonte": "anthropic"
+ },
+ "Unimar Transportes": {
+  "empresa": "Unimar Transportes",
+  "porte": "Desconhecida",
+  "setor": "transporte",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Union Solutions": {
+  "empresa": "Union Solutions",
+  "porte": "Desconhecida",
+  "setor": "?",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "VIMO - Plataforma de Tecnologia Imobiliária": {
+  "empresa": "VIMO - Plataforma de Tecnologia Imobiliária",
+  "porte": "Startup",
+  "origem": "Nacional",
+  "setor": "proptech",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Vision Cybersecurity": {
+  "empresa": "Vision Cybersecurity",
+  "porte": "Desconhecida",
+  "setor": "cibersegurança",
+  "funcionarios": "?",
+  "fonte": "anthropic"
+ },
+ "Vivo (Telefônica Brasil)": {
+  "empresa": "Vivo (Telefônica Brasil)",
+  "porte": "Grande nacional",
+  "origem": "Nacional",
+  "setor": "telecomunicações",
+  "funcionarios": "5000+",
+  "fonte": "anthropic"
+ },
+ "Wine": {
+  "empresa": "Wine",
+  "porte": "Scale-up",
+  "origem": "Nacional",
+  "setor": "e-commerce",
+  "funcionarios": "201-1000",
+  "fonte": "anthropic"
+ },
+ "ZOOM education for life": {
+  "empresa": "ZOOM education for life",
+  "porte": "Desconhecida",
+  "setor": "educação",
+  "funcionarios": "?",
+  "fonte": "anthropic"
  }
 }

@@ -18,23 +18,38 @@ isso, aqui, duas regras:
    artefato é lido, os campos do modelo entram marcados com `fonte`, e o que já estava
    verificado permanece.
 
-Uso:  python pipeline/mistral_porte.py         (exige MISTRAL_API_KEY em .env)
+RESERVA: o lote em que a Mistral falha vai a um Claude barato (`llm_texto.py`, o mesmo padrão de
+`sugere_areas_mistral.py`). O campo `fonte` do registro diz quem estimou: "mistral" ou "anthropic".
+Empresa que o modelo devolve sem ter sido pedida no lote é descartada (nada de nome inventado).
+
+3. **Correção humana é final.** Registro com `"fonte": "manual"` nunca vai ao modelo, nem com `--refaz`.
+4. **Só vai ao modelo quem NÃO tem estimativa.** Em 2026-11-19 a rodada reenviou 129 empresas já estimadas e o
+   Haiku, mais conservador, trocou 40 portes conhecidos (dos 50 egressos originais) por "Desconhecida". Agora
+   empresa com `porte` já preenchido fica de fora (`--refaz` reestima), e um valor conhecido NUNCA é trocado por
+   "Desconhecida"/"?": desconhecido só preenche campo vazio.
+5. **A lista é a de hoje.** As empresas vêm de `empresas_aliases.json` (o passo 1, refeito a cada cadastro) somadas
+   à `_empresas_lista` antiga; antes só a antiga, e os empregadores dos egressos novos nem eram enviados.
+
+Uso:  python pipeline/mistral_porte.py         (MISTRAL_API_KEY ou credencial Anthropic no .env)
 """
 from __future__ import annotations
 
-import json
-import os
 import sys
 import time
-import urllib.request
+from pathlib import Path
 
-from dotenv import load_dotenv
+sys.path.insert(0, str(Path(__file__).resolve().parent))      # `llm_texto` mora ao lado
 
-from egressos_core import dados, empresas
-from egressos_core.paths import ROOT as BASE
+import llm_texto  # noqa: E402
+from egressos_core import dados, empresas  # noqa: E402
 
-LOTE = 35
-MODELO = "mistral-large-latest"
+LOTE = 20                                  # 35 cortava a resposta do Haiku no meio (JSONDecodeError)
+DESCONHECIDOS = {"desconhecida", "desconhecido", "?", "", "-", "n/a"}
+
+
+def desconhecido(valor) -> bool:
+    """Vazio ou "não sei", em qualquer caixa (o Haiku escreveu "desconhecido" minúsculo em 2026-11-19)."""
+    return valor is None or str(valor).strip().lower() in DESCONHECIDOS
 
 SYS = ("Você é analista de mercado de trabalho de tecnologia no Brasil (Espírito Santo). "
        "Para cada EMPRESA da lista (empregadores de egressos de TI), classifique. "
@@ -45,67 +60,89 @@ SYS = ("Você é analista de mercado de trabalho de tecnologia no Brasil (Espír
        'Responda SOMENTE JSON: {"empresas":[{"empresa":"","porte":"","origem":"","setor":"","funcionarios":""}]}')
 
 
-def _mistral(chave: str, sistema: str, usuario: str) -> str:
-    corpo = json.dumps({
-        "model": MODELO, "temperature": 0,
-        "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": sistema},
-                     {"role": "user", "content": usuario}]}).encode()
-    req = urllib.request.Request(
-        "https://api.mistral.ai/v1/chat/completions", data=corpo,
-        headers={"Authorization": f"Bearer {chave}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.load(r)["choices"][0]["message"]["content"]
-
-
-def pendentes(lista: list[str], porte_atual: dict) -> list[str]:
-    """Empresas que o caminho determinístico NÃO resolve — as únicas que valem uma chamada."""
+def pendentes(lista: list[str], porte_atual: dict, *, refaz: bool = False) -> list[str]:
+    """Empresas que nem o headcount verificado nem uma estimativa anterior respondem — as únicas que valem uma
+    chamada. Com `refaz`, as já estimadas voltam (as verificadas pelo headcount, nunca)."""
     faltando = []
     for nome in lista:
         ja = porte_atual.get(nome, {})
         if empresas.porte_por_headcount(ja.get("headcount_linkedin")):
             continue                      # dado verificado responde melhor que estimativa
+        if ja.get("fonte") == "manual":
+            continue                      # corrigido por uma pessoa: nem --refaz o devolve ao modelo
+        if not refaz and not desconhecido(ja.get("porte")):
+            continue                      # já estimada: reenviar só troca uma estimativa por outra
         faltando.append(nome)
     return faltando
 
 
-def main() -> int:
-    load_dotenv(BASE / ".env")
-    chave = os.environ.get("MISTRAL_API_KEY")
-    if not chave:
+def lista_de_empresas() -> list[str]:
+    """Os nomes canônicos de hoje (`empresas_aliases`) mais a lista antiga, sem repetir, em ordem estável."""
+    nomes = list(dados.ler("empresas_aliases")) if dados.caminho("empresas_aliases").exists() else []
+    if dados.caminho("_empresas_lista").exists():
+        nomes += [n for n in dados.ler("_empresas_lista") if n]
+    return list(dict.fromkeys(nomes))
+
+
+def aplica(registro: dict, item: dict, fonte: str, *, refaz: bool = False) -> bool:
+    """Preenche o registro com a estimativa. Devolve se mudou algo.
+
+    - Campo com valor conhecido só muda com `refaz`, e nunca para um "não sei".
+    - Empresa que o modelo NÃO reconheceu (porte desconhecido) não ganha `origem`: o prompt força Nacional ou
+      Internacional, e para quem ele não conhece isso é chute (em 2026-11-19, "Nacional" para todas)."""
+    mudou = False
+    reconheceu = not desconhecido(item.get("porte"))
+    for campo in ("porte", "origem", "setor", "funcionarios"):
+        novo = item.get(campo)
+        if not novo or (campo == "origem" and not reconheceu):
+            continue
+        atual = registro.get(campo)
+        if not desconhecido(atual) and (not refaz or desconhecido(novo)):
+            continue                      # o que já se sabia fica
+        if desconhecido(novo) and not desconhecido(atual):
+            continue
+        if atual != novo:
+            registro[campo] = novo
+            mudou = True
+    if mudou:
+        registro["fonte"] = fonte
+    return mudou
+
+
+def main(argv=None, *, chamar: llm_texto.Chamar | None = None, chamar_reserva: llm_texto.Chamar | None = None,
+         espera: float = 1) -> int:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    refaz = "--refaz" in argv
+    provedores = llm_texto.provedores(dados.ROOT, chamar=chamar, chamar_reserva=chamar_reserva)
+    if not provedores:
         raise SystemExit(
-            "ABORT: MISTRAL_API_KEY ausente. O caminho determinístico não precisa de chave: "
+            f"ABORT: {llm_texto.SEM_PROVEDOR} O caminho determinístico não precisa de chave: "
             "rode `python pipeline/classify_empresas.py`.")
 
-    lista = dados.ler("_empresas_lista")
+    lista = lista_de_empresas()
     porte = dados.ler("empresas_porte") if dados.caminho("empresas_porte").exists() else {}
 
-    alvos = pendentes(lista, porte)
-    print(f"{len(lista)} empresas; {len(lista) - len(alvos)} já resolvidas pelo headcount "
-          f"verificado; {len(alvos)} vão ao modelo")
+    alvos = pendentes(lista, porte, refaz=refaz)
+    print(f"{len(lista)} empresas; {len(lista) - len(alvos)} já resolvidas (headcount verificado ou estimativa "
+          f"anterior{'' if not refaz else '; --refaz: só o headcount conta'}); {len(alvos)} vão ao modelo")
 
     estimadas = 0
     for i in range(0, len(alvos), LOTE):
         bloco = alvos[i:i + LOTE]
         pedido = "Empresas:\n" + "\n".join(f"- {e}" for e in bloco)
-        try:
-            resposta = json.loads(_mistral(chave, SYS, pedido)).get("empresas", [])
-            for item in resposta:
-                nome = item.get("empresa")
-                if not nome:
-                    continue
-                # Aditivo: o que veio da company page permanece; o modelo só preenche o vazio.
-                registro = porte.setdefault(nome, {})
-                for campo in ("porte", "origem", "setor", "funcionarios"):
-                    if item.get(campo):
-                        registro[campo] = item[campo]
-                registro["fonte"] = "mistral"
-                estimadas += 1
-            print(f"  lote {i // LOTE + 1}: {len(resposta)} classificadas (acum {estimadas})",
-                  flush=True)
-        except Exception as erro:                       # noqa: BLE001 - lote ruim não derruba
-            print(f"  lote {i // LOTE + 1} ERRO: {erro}", flush=True)
-        time.sleep(1)
+        achado = llm_texto.responde_json(SYS, pedido, provedores, rotulo_do_lote=f"lote {i // LOTE + 1}")
+        if achado is not None:
+            resposta, prov = achado
+            itens = resposta.get("empresas", []) if isinstance(resposta, dict) else []
+            pedidas = set(bloco)
+            for item in itens:
+                nome = item.get("empresa") if isinstance(item, dict) else None
+                if nome not in pedidas:
+                    continue                  # vazio ou empresa que ninguém pediu: descartada
+                # Aditivo: o que veio da company page permanece; desconhecido não apaga o conhecido.
+                estimadas += aplica(porte.setdefault(nome, {"empresa": nome}), item, prov.rotulo, refaz=refaz)
+            print(f"  lote {i // LOTE + 1}: {len(itens)} classificadas (acum {estimadas})", flush=True)
+        time.sleep(espera)
 
     dados.gravar("empresas_porte", porte)
     print(f"TOTAL estimadas pelo modelo: {estimadas}/{len(alvos)} -> "

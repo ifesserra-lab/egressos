@@ -2,51 +2,51 @@
  "e_estimativa": true,
  "aviso": "ESTIMATIVA de mercado. Cada egresso é precificado pela mediana da faixa de experiência dele — dois com os mesmos anos recebem o mesmo valor estimado. Nenhum salário foi coletado de ninguém.",
  "coorte": {
-  "n": 50,
-  "n_no_modelo_salarial": 49,
+  "n": 167,
+  "n_no_modelo_salarial": 166,
   "por_que_dois_numeros": "O coorte tem os egressos localizados; o modelo salarial cobre os que têm trajetória suficiente para estimar renda. A diferença é declarada em vez de escondida atrás de um número só."
  },
  "indicadores": [
   {
-   "valor": "8,0×",
-   "rotulo": "crescimento real médio da renda (até 17,7×) — da bolsa à posição atual"
+   "valor": "4,9×",
+   "rotulo": "crescimento real médio da renda (até 18,2×) — da bolsa à posição atual"
   },
   {
-   "valor": "~11 anos",
+   "valor": "~8 anos",
    "rotulo": "experiência mediana até nível Sênior ou superior"
   },
   {
-   "valor": "10/50",
-   "rotulo": "lideram ou gerenciam hoje (16 já passaram por liderança)"
+   "valor": "16/167",
+   "rotulo": "lideram ou gerenciam hoje (27 já passaram por liderança)"
   },
   {
-   "valor": "13/50",
-   "rotulo": "em empregador internacional — 1º emprego internacional com ~8 anos de carreira"
+   "valor": "17/167",
+   "rotulo": "em empregador internacional — 1º emprego internacional com ~4 anos de carreira"
   },
   {
-   "valor": "+6%",
+   "valor": "+50%",
    "rotulo": "prêmio internacional vs. nacional (mediana estimada) — ver ressalva"
   },
   {
-   "valor": "50/50",
+   "valor": "167/167",
    "rotulo": "seguem em tecnologia"
   },
   {
-   "valor": "~13×",
+   "valor": "~11×",
    "rotulo": "a renda de hoje sobre a bolsa da época — 6 egressos vieram de bolsa FAPES, e todos seguem em tecnologia"
   }
  ],
  "bolsa": {
   "valor_da_epoca": 800,
   "ano": 2018,
-  "em_poder_de_compra_de_hoje": 1208,
+  "em_poder_de_compra_de_hoje": 1212,
   "fonte": "Bolsa FAPES de projeto de governo (nível VI)",
   "extensao": {
    "valor": 400,
    "de": 2013,
    "ate": 2014,
    "fonte": "bolsa de extensão/IC do LEDS/IFES, valor documentado, cruzado com registros",
-   "em_poder_de_compra_de_hoje": 817
+   "em_poder_de_compra_de_hoje": 819
   },
   "ict_hoje": {
    "valor": 900,
@@ -58,203 +58,203 @@
  "por_experiencia": [
   {
    "exp": 0,
-   "lo": 813,
-   "hi": 14056,
-   "med": 2417,
-   "n": 44
+   "lo": 769,
+   "hi": 14514,
+   "med": 2637,
+   "n": 488
   },
   {
    "exp": 1,
-   "lo": 765,
-   "hi": 7028,
-   "med": 2597,
-   "n": 42
+   "lo": 1059,
+   "hi": 14142,
+   "med": 4470,
+   "n": 164
   },
   {
    "exp": 2,
-   "lo": 892,
-   "hi": 11214,
-   "med": 2916,
-   "n": 40
+   "lo": 1729,
+   "hi": 14142,
+   "med": 5536,
+   "n": 143
   },
   {
    "exp": 3,
-   "lo": 3422,
-   "hi": 16945,
-   "med": 7203,
-   "n": 41
+   "lo": 3579,
+   "hi": 16443,
+   "med": 7779,
+   "n": 113
   },
   {
    "exp": 4,
-   "lo": 3091,
-   "hi": 17132,
-   "med": 8092,
-   "n": 42
+   "lo": 3110,
+   "hi": 20705,
+   "med": 10414,
+   "n": 102
   },
   {
    "exp": 5,
-   "lo": 3422,
-   "hi": 20824,
-   "med": 10086,
-   "n": 43
+   "lo": 3110,
+   "hi": 21127,
+   "med": 11983,
+   "n": 83
   },
   {
    "exp": 6,
-   "lo": 5473,
-   "hi": 24037,
-   "med": 12514,
-   "n": 43
+   "lo": 5298,
+   "hi": 24186,
+   "med": 12896,
+   "n": 55
   },
   {
    "exp": 7,
-   "lo": 5584,
-   "hi": 25380,
-   "med": 13888,
-   "n": 44
+   "lo": 6599,
+   "hi": 25536,
+   "med": 15199,
+   "n": 40
   },
   {
    "exp": 8,
-   "lo": 5467,
-   "hi": 26257,
-   "med": 14664,
-   "n": 41
+   "lo": 6248,
+   "hi": 25910,
+   "med": 15583,
+   "n": 31
   },
   {
    "exp": 9,
-   "lo": 8923,
-   "hi": 36390,
-   "med": 16734,
-   "n": 33
+   "lo": 10010,
+   "hi": 29298,
+   "med": 17223,
+   "n": 24
   },
   {
    "exp": 10,
-   "lo": 8595,
-   "hi": 35161,
-   "med": 18623,
-   "n": 27
+   "lo": 10766,
+   "hi": 35377,
+   "med": 19172,
+   "n": 17
   },
   {
    "exp": 11,
-   "lo": 7567,
-   "hi": 34294,
-   "med": 18194,
-   "n": 26
-  },
-  {
-   "exp": 12,
-   "lo": 8653,
-   "hi": 38137,
-   "med": 19372,
-   "n": 18
-  },
-  {
-   "exp": 13,
-   "lo": 8876,
-   "hi": 37042,
-   "med": 17988,
-   "n": 14
-  },
-  {
-   "exp": 14,
-   "lo": 11525,
-   "hi": 41413,
-   "med": 19722,
+   "lo": 10503,
+   "hi": 34505,
+   "med": 18928,
    "n": 11
   },
   {
+   "exp": 12,
+   "lo": 9847,
+   "hi": 38372,
+   "med": 18849,
+   "n": 7
+  },
+  {
+   "exp": 13,
+   "lo": 10503,
+   "hi": 37271,
+   "med": 19478,
+   "n": 5
+  },
+  {
+   "exp": 14,
+   "lo": 12166,
+   "hi": 36602,
+   "med": 21550,
+   "n": 3
+  },
+  {
    "exp": 15,
-   "lo": 11977,
-   "hi": 35403,
-   "med": 18870,
-   "n": 6
+   "lo": 12035,
+   "hi": 35621,
+   "med": 21526,
+   "n": 2
   },
   {
    "exp": 16,
-   "lo": 13172,
-   "hi": 32054,
-   "med": 20878,
-   "n": 3
+   "lo": 13253,
+   "hi": 32252,
+   "med": 22532,
+   "n": 1
   },
   {
    "exp": 17,
-   "lo": 12631,
-   "hi": 31359,
-   "med": 19055,
-   "n": 3
+   "lo": 12691,
+   "hi": 31510,
+   "med": 18818,
+   "n": 1
   }
  ],
  "por_experiencia_hoje": [
   {
    "exp": 0,
-   "med": 3633
+   "med": 3689
   },
   {
    "exp": 1,
-   "med": 4231
+   "med": 4316
   },
   {
    "exp": 2,
-   "med": 5253
+   "med": 5377
   },
   {
    "exp": 3,
-   "med": 7394
+   "med": 7405
   },
   {
    "exp": 4,
-   "med": 10258
+   "med": 10406
   },
   {
    "exp": 5,
-   "med": 12082
+   "med": 12263
   },
   {
    "exp": 6,
-   "med": 12965
+   "med": 12852
   },
   {
    "exp": 7,
-   "med": 14817
+   "med": 14897
   },
   {
    "exp": 8,
-   "med": 15126
+   "med": 15039
   },
   {
    "exp": 9,
-   "med": 16044
+   "med": 16127
   },
   {
    "exp": 10,
-   "med": 17860
+   "med": 17855
   },
   {
    "exp": 11,
-   "med": 17991
+   "med": 17775
   },
   {
    "exp": 12,
-   "med": 17944
+   "med": 17155
   },
   {
    "exp": 13,
-   "med": 16333
+   "med": 17505
   },
   {
    "exp": 14,
-   "med": 18396
+   "med": 20044
   },
   {
    "exp": 15,
-   "med": 17712
+   "med": 20132
   },
   {
    "exp": 16,
-   "med": 19948
+   "med": 20044
   },
   {
    "exp": 17,
-   "med": 18728
+   "med": 18818
   }
  ],
  "o_que_sao_as_duas_linhas": "A trajetória REAL é o que o coorte ganhou em cada época, corrigido para hoje. A linha `a valores de hoje` é o que o mercado de agora paga por aquela experiência. No início elas se afastam — bolsa contra salário de iniciante — e convergem conforme o grupo entra no mercado.",
@@ -447,11 +447,11 @@
   "ancoras_de_experiencia": [
    {
     "nivel": "Sênior",
-    "anos": 10.0
+    "anos": 7.5
    },
    {
     "nivel": "Espec./Tech Lead",
-    "anos": 13.6
+    "anos": 10.2
    }
   ],
   "o_que_nao_veio": "A versão anterior desenhava uma sombra em volta da escada, com piso e teto ilustrativos (CLT no estado de menor média, PJ no de maior). O próprio rótulo dizia que não era intervalo de confiança. Ficou de fora: faixa desenhada em volta de um número convida a lê-la como incerteza medida.",
@@ -460,7 +460,7 @@
  },
  "achados": [
   {
-   "titulo": "Salto de 8,0× (até 17,7×) na renda real",
+   "titulo": "Salto de 4,9× (até 18,2×) na renda real",
    "texto": "Da bolsa de pesquisa/extensão ao mercado sênior, já descontada a inflação (poder de compra do ano-base)."
   },
   {
@@ -468,12 +468,12 @@
    "texto": "A trajetória real alcança o valor de mercado por volta de 3 anos de experiência e cresce junto a partir daí — é o ponto em que as duas linhas do primeiro gráfico se encontram."
   },
   {
-   "titulo": "11 anos até sênior, na mediana",
-   "texto": "E 10 dos 50 lideram ou gerenciam hoje; 16 já passaram por liderança."
+   "titulo": "8 anos até sênior, na mediana",
+   "texto": "E 16 dos 167 lideram ou gerenciam hoje; 27 já passaram por liderança."
   },
   {
-   "titulo": "13 em empregador internacional",
-   "texto": "O primeiro emprego internacional aparece com cerca de 8 anos de carreira — não na entrada."
+   "titulo": "17 em empregador internacional",
+   "texto": "O primeiro emprego internacional aparece com cerca de 4 anos de carreira — não na entrada."
   }
  ],
  "ressalvas": [
@@ -483,7 +483,7 @@
   },
   {
    "titulo": "Início com valor real de bolsa",
-   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 42 passaram por bolsa de pesquisa ou extensão."
+   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 82 passaram por bolsa de pesquisa ou extensão."
   },
   {
    "titulo": "Bolsa de projeto, não iniciação científica comum",
@@ -502,60 +502,60 @@
   {
    "grupo": "Software",
    "eixo": "trilha",
-   "n": 41,
-   "min": 4689,
-   "q1": 14983,
-   "med": 17422,
-   "q3": 17422,
-   "max": 20035
+   "n": 145,
+   "min": 1812,
+   "q1": 5252,
+   "med": 9891,
+   "q3": 14880,
+   "max": 20132
   },
   {
    "grupo": "Dados",
    "eixo": "trilha",
-   "n": 8,
-   "min": 13066,
-   "q1": 15353,
-   "med": 16060,
-   "q3": 16440,
-   "max": 19686
+   "n": 21,
+   "min": 2098,
+   "q1": 5252,
+   "med": 14004,
+   "q3": 15755,
+   "max": 20478
   },
   {
    "grupo": "Nacional",
    "eixo": "origem",
-   "n": 36,
-   "min": 4689,
-   "q1": 14939,
-   "med": 16440,
-   "q3": 17516,
-   "max": 20035
+   "n": 149,
+   "min": 1812,
+   "q1": 5252,
+   "med": 9891,
+   "q3": 14004,
+   "max": 20478
   },
   {
    "grupo": "Internacional",
    "eixo": "origem",
-   "n": 13,
-   "min": 14373,
-   "q1": 15680,
-   "med": 17422,
-   "q3": 17422,
-   "max": 19948
+   "n": 17,
+   "min": 11261,
+   "q1": 12604,
+   "med": 14880,
+   "q3": 15930,
+   "max": 17505
   }
  ],
  "vias_de_formacao": [
   {
    "via": "Extensão — IFES (labs)",
-   "n": 25
+   "n": 44
   },
   {
    "via": "Pesquisa — IC/FAPES/CAPES",
-   "n": 17
+   "n": 38
   },
   {
    "via": "Ensino — monitoria",
-   "n": 7
+   "n": 34
   },
   {
    "via": "Empresa júnior — Morpheus",
-   "n": 5
+   "n": 13
   }
  ],
  "fluxo": {
@@ -563,64 +563,87 @@
    [
     {
      "nome": "Extensão (IFES)",
-     "n": 25
+     "n": 44
     },
     {
      "nome": "Pesquisa (IC/FAPES)",
-     "n": 6
+     "n": 19
+    },
+    {
+     "nome": "Ensino (monitoria)",
+     "n": 11
+    },
+    {
+     "nome": "Empresa júnior",
+     "n": 3
     },
     {
      "nome": "Não detectada no LinkedIn",
-     "n": 19
+     "n": 90
     }
    ],
    [
     {
      "nome": "Software",
-     "n": 42
+     "n": 146
     },
     {
      "nome": "Dados",
-     "n": 8
+     "n": 21
     }
    ],
    [
     {
      "nome": "Nacional",
-     "n": 37
+     "n": 150
     },
     {
      "nome": "Internacional",
-     "n": 13
+     "n": 17
     }
    ]
   ],
   "ligacoes": [
    [
     {
-     "de": "Extensão (IFES)",
+     "de": "Não detectada no LinkedIn",
      "para": "Software",
-     "n": 19
+     "n": 81
     },
     {
-     "de": "Não detectada no LinkedIn",
+     "de": "Extensão (IFES)",
+     "para": "Software",
+     "n": 35
+    },
+    {
+     "de": "Pesquisa (IC/FAPES)",
      "para": "Software",
      "n": 18
     },
     {
      "de": "Extensão (IFES)",
      "para": "Dados",
-     "n": 6
-    },
-    {
-     "de": "Pesquisa (IC/FAPES)",
-     "para": "Software",
-     "n": 5
+     "n": 9
     },
     {
      "de": "Não detectada no LinkedIn",
      "para": "Dados",
-     "n": 1
+     "n": 9
+    },
+    {
+     "de": "Ensino (monitoria)",
+     "para": "Software",
+     "n": 9
+    },
+    {
+     "de": "Empresa júnior",
+     "para": "Software",
+     "n": 3
+    },
+    {
+     "de": "Ensino (monitoria)",
+     "para": "Dados",
+     "n": 2
     },
     {
      "de": "Pesquisa (IC/FAPES)",
@@ -632,17 +655,17 @@
     {
      "de": "Software",
      "para": "Nacional",
-     "n": 31
-    },
-    {
-     "de": "Software",
-     "para": "Internacional",
-     "n": 11
+     "n": 131
     },
     {
      "de": "Dados",
      "para": "Nacional",
-     "n": 6
+     "n": 19
+    },
+    {
+     "de": "Software",
+     "para": "Internacional",
+     "n": 15
     },
     {
      "de": "Dados",
@@ -651,143 +674,143 @@
     }
    ]
   ],
-  "total": 50
+  "total": 167
  },
  "internacional_no_tempo": [
   {
    "ano": 2012,
-   "ativos": 14,
-   "intl": 0,
-   "pct": 0
-  },
-  {
-   "ano": 2013,
    "ativos": 17,
    "intl": 0,
    "pct": 0
   },
   {
+   "ano": 2013,
+   "ativos": 22,
+   "intl": 0,
+   "pct": 0
+  },
+  {
    "ano": 2014,
-   "ativos": 20,
+   "ativos": 27,
    "intl": 0,
    "pct": 0
   },
   {
    "ano": 2015,
-   "ativos": 28,
+   "ativos": 39,
    "intl": 0,
    "pct": 0
   },
   {
    "ano": 2016,
-   "ativos": 34,
+   "ativos": 52,
    "intl": 0,
    "pct": 0
   },
   {
    "ano": 2017,
-   "ativos": 38,
+   "ativos": 62,
    "intl": 0,
    "pct": 0
   },
   {
    "ano": 2018,
-   "ativos": 47,
-   "intl": 0,
-   "pct": 0
+   "ativos": 84,
+   "intl": 1,
+   "pct": 1
   },
   {
    "ano": 2019,
-   "ativos": 49,
-   "intl": 0,
-   "pct": 0
+   "ativos": 94,
+   "intl": 1,
+   "pct": 1
   },
   {
    "ano": 2020,
-   "ativos": 49,
-   "intl": 2,
-   "pct": 4
+   "ativos": 101,
+   "intl": 3,
+   "pct": 3
   },
   {
    "ano": 2021,
-   "ativos": 50,
-   "intl": 5,
-   "pct": 10
+   "ativos": 119,
+   "intl": 6,
+   "pct": 5
   },
   {
    "ano": 2022,
-   "ativos": 50,
-   "intl": 6,
-   "pct": 12
+   "ativos": 136,
+   "intl": 7,
+   "pct": 5
   },
   {
    "ano": 2023,
-   "ativos": 50,
-   "intl": 8,
-   "pct": 16
+   "ativos": 155,
+   "intl": 10,
+   "pct": 6
   },
   {
    "ano": 2024,
-   "ativos": 50,
-   "intl": 9,
-   "pct": 18
+   "ativos": 162,
+   "intl": 11,
+   "pct": 7
   },
   {
    "ano": 2025,
-   "ativos": 50,
-   "intl": 11,
-   "pct": 22
+   "ativos": 165,
+   "intl": 14,
+   "pct": 8
   },
   {
    "ano": 2026,
-   "ativos": 50,
-   "intl": 12,
-   "pct": 24
+   "ativos": 167,
+   "intl": 16,
+   "pct": 10
   }
  ],
  "empresas": {
   "regiao": [
    {
     "regiao": "ES — Grande Vitória",
-    "n": 25
+    "n": 107
    },
    {
     "regiao": "Remoto / não-declarado",
-    "n": 13
-   },
-   {
-    "regiao": "Exterior",
-    "n": 4
-   },
-   {
-    "regiao": "Outro (BR)",
-    "n": 3
+    "n": 21
    },
    {
     "regiao": "São Paulo",
+    "n": 18
+   },
+   {
+    "regiao": "Outro (BR)",
+    "n": 11
+   },
+   {
+    "regiao": "Exterior",
+    "n": 6
+   },
+   {
+    "regiao": "Santa Catarina",
     "n": 3
    },
    {
     "regiao": "Rio de Janeiro",
-    "n": 1
-   },
-   {
-    "regiao": "Santa Catarina",
     "n": 1
    }
   ],
   "setor": [
    {
     "setor": "Outros / nacional",
-    "n": 16
+    "n": 120
    },
    {
     "setor": "Produto / scale-up / startup",
-    "n": 9
+    "n": 16
    },
    {
     "setor": "Fintech / banco",
-    "n": 8
+    "n": 10
    },
    {
     "setor": "BigTech / software global",
@@ -795,6 +818,10 @@
    },
    {
     "setor": "Consultoria / serviços globais",
+    "n": 5
+   },
+   {
+    "setor": "Setor público / defesa",
     "n": 4
    },
    {
@@ -808,36 +835,32 @@
    {
     "setor": "Energia / indústria",
     "n": 1
-   },
-   {
-    "setor": "Setor público / defesa",
-    "n": 1
    }
   ],
   "porte": [
    {
+    "porte": "Não classificada",
+    "n": 79
+   },
+   {
     "porte": "Startup / scale-up",
-    "n": 18
+    "n": 26
    },
    {
     "porte": "Grande nacional",
-    "n": 12
-   },
-   {
-    "porte": "Multinacional / BigTech",
-    "n": 7
-   },
-   {
-    "porte": "Não classificada",
-    "n": 6
-   },
-   {
-    "porte": "Média nacional",
-    "n": 5
+    "n": 18
    },
    {
     "porte": "Setor público",
-    "n": 2
+    "n": 15
+   },
+   {
+    "porte": "Multinacional / BigTech",
+    "n": 15
+   },
+   {
+    "porte": "Média nacional",
+    "n": 14
    }
   ],
   "regiao_x_porte": {
@@ -857,34 +880,34 @@
    ],
    "matriz": [
     [
-     2,
-     6,
      4,
-     8,
-     1,
-     4
+     11,
+     11,
+     13,
+     13,
+     55
     ],
     [
-     2,
      5,
-     0,
+     5,
+     2,
      4,
      0,
-     2
+     5
     ],
     [
-     3,
-     1,
+     6,
+     2,
      0,
-     3,
-     1,
-     0
+     4,
+     2,
+     19
     ],
     [
      0,
      0,
      1,
-     3,
+     5,
      0,
      0
     ]
@@ -892,36 +915,36 @@
   }
  },
  "genero": {
-  "f": 7,
-  "m": 43,
-  "pct_f": 14,
+  "f": 38,
+  "m": 129,
+  "pct_f": 23,
   "mediana": {
-   "f": 16931,
-   "m": 17073
+   "f": 7871,
+   "m": 11554
   },
   "crescimento": {
-   "f": 9.1,
-   "m": 6.1
+   "f": 4.4,
+   "m": 4.3
   },
   "gestao": {
-   "f": 2,
-   "m": 16
+   "f": 4,
+   "m": 25
   },
   "exterior": {
-   "f": 0,
-   "m": 4
+   "f": 1,
+   "m": 6
   },
   "internacional": {
-   "f": 0,
-   "m": 13
+   "f": 2,
+   "m": 15
   },
   "inicial": {
-   "f": 1768,
-   "m": 2633
+   "f": 1996,
+   "m": 2215
   },
   "n_por_grupo": {
-   "f": 7,
-   "m": 43
+   "f": 38,
+   "m": 129
   },
   "fapes": {
    "total": 6,
@@ -929,83 +952,83 @@
    "M": 4,
    "pct_f": 33
   },
-  "ressalva_da_fonte": "amostra pequena (7 mulheres) — leitura direcional, não estatística",
-  "leitura": "No coorte elas começaram ganhando menos e cresceram mais. Com 7 mulheres em 50 pessoas, cada uma pesa muito na mediana — o recorte indica, não mede.",
+  "ressalva_da_fonte": "amostra pequena (38 mulheres) — leitura direcional, não estatística",
+  "leitura": "No coorte elas começaram ganhando menos e cresceram mais. Com 38 mulheres em 167 pessoas, cada uma pesa muito na mediana — o recorte indica, não mede.",
   "como_foi_inferido": "Gênero inferido do primeiro nome, offline, por base pública de nomes. Não foi declarado por ninguém, e nome não determina identidade — o recorte serve a medir representação no agregado, nunca a classificar pessoa."
  },
  "extensao": {
   "na_base": 0,
   "bolsistas": 0,
   "bolsa_documentada": 6,
-  "de": 50,
+  "de": 167,
   "funcoes": []
  },
  "funcoes": [
   {
    "funcao": "Engenharia de software",
-   "n": 30
+   "n": 127
   },
   {
    "funcao": "Tech Lead / liderança técnica",
-   "n": 5
+   "n": 10
   },
   {
    "funcao": "Gerência / gestão",
-   "n": 5
+   "n": 6
   },
   {
    "funcao": "Eng. / ciência de dados",
-   "n": 7
+   "n": 15
   },
   {
    "funcao": "Consultoria (dados/BD)",
-   "n": 2
+   "n": 5
   },
   {
    "funcao": "Análise de sistemas / PO",
-   "n": 1
+   "n": 4
   }
  ],
  "metodos": [
   {
    "metodo": "Dados / ETL / BI",
-   "n": 21
+   "n": 83
   },
   {
    "metodo": "Arquitetura / microsserviços",
-   "n": 18
+   "n": 52
   },
   {
    "metodo": "Cloud (AWS/GCP/Azure)",
-   "n": 15
-  },
-  {
-   "metodo": "DevOps / CI-CD",
-   "n": 13
+   "n": 51
   },
   {
    "metodo": "Ágil / Scrum",
-   "n": 12
+   "n": 47
   },
   {
    "metodo": "BPM / automação de processos",
-   "n": 11
+   "n": 45
   },
   {
-   "metodo": "Mobile híbrido",
-   "n": 10
+   "metodo": "DevOps / CI-CD",
+   "n": 44
   },
   {
    "metodo": "IA / LLM / ML",
-   "n": 10
+   "n": 34
   },
   {
    "metodo": "Observabilidade / monitoramento",
-   "n": 4
+   "n": 28
+  },
+  {
+   "metodo": "Mobile híbrido",
+   "n": 19
   },
   {
    "metodo": "ITIL / governança de TI",
-   "n": 3
+   "n": 11
   }
  ],
  "tecnologias": [
@@ -1087,99 +1110,201 @@
  ],
  "senioridade": [
   {
-   "nivel": "Pleno",
-   "nacional": 1,
+   "nivel": "Júnior",
+   "nacional": 47,
    "internacional": 0,
-   "total": 1
+   "total": 47
+  },
+  {
+   "nivel": "Pleno",
+   "nacional": 45,
+   "internacional": 3,
+   "total": 48
   },
   {
    "nivel": "Sênior",
-   "nacional": 18,
-   "internacional": 8,
-   "total": 26
+   "nacional": 40,
+   "internacional": 11,
+   "total": 51
   },
   {
    "nivel": "Espec./Tech Lead",
    "nacional": 18,
-   "internacional": 5,
-   "total": 23
+   "internacional": 3,
+   "total": 21
   }
  ],
  "perfis_agrupados": [
   {
-   "n": 8,
-   "trilha": "Dados",
-   "anos_medio": 11.7,
-   "em_tech": 8,
-   "exterior": 0,
-   "lideranca": 0,
+   "n": 7,
+   "trilha": "Software",
+   "anos_medio": 7.7,
+   "em_tech": 7,
+   "exterior": 7,
+   "lideranca": 3,
    "cargos_distintos": [
-    "Analista de Dados",
-    "Consulting Engineer",
-    "Data Engineer",
-    "Engenheiro de Dados",
-    "Engenheiro de dados",
-    "Senior Consulting Engineer",
-    "Staff Data Engineer"
+    "Android Developer",
+    "Chief Technology Officer & Principal Consultant",
+    "Engenheiro de software",
+    "Senior Software Engineer",
+    "Software Architect",
+    "Tech Lead"
    ]
   },
   {
-   "n": 38,
+   "n": 55,
    "trilha": "Software",
-   "anos_medio": 11.7,
-   "em_tech": 38,
+   "anos_medio": 8.7,
+   "em_tech": 55,
    "exterior": 0,
-   "lideranca": 14,
+   "lideranca": 18,
    "cargos_distintos": [
     ".NET Software Engineer",
     "Analista Desenvolvedor Sênior",
     "Analista Funcional Senior",
-    "Analista de Sistemas",
-    "Analista de TI",
+    "Analista de implantação",
     "Arquiteto de soluções",
     "Backend Engineer",
     "Backend Python Sênior",
+    "Backend Specialist",
+    "Business Intelligence Analyst",
     "Coordenador Técnico / Tech Lead",
+    "Coordenador de desenvolvimento",
     "Desenvolvedor",
     "Desenvolvedor Front-end Sênior",
     "Desenvolvedor Frontend",
-    "Desenvolvedor Full Stack",
+    "Desenvolvedor full stack",
+    "Desenvolvedor php",
     "Desenvolvedora Salesforce",
     "Desenvolvedora web full stack",
-    "Designer de produtos",
     "DevOps Engineer",
+    "Engenheira De Software Pl",
+    "Engenheiro de Dados",
     "Engenheiro de Software Sênior",
+    "Engenheiro de dados",
+    "Engenheiro de software",
     "Engineering Manager",
     "Frontend Developer",
     "Gerente",
     "Gerente de TI",
     "Gerente de projetos",
     "IT Analyst",
-    "Líder técnico",
-    "Product Manager Sr.",
+    "Mid Python Developer",
+    "Mobile & Backend Developer",
     "Professor de Educação Profissional e Tecnológica",
-    "Programador RPA",
     "Researcher/Data scientist",
     "Senior Backend Developer",
+    "Senior Consulting Engineer",
+    "Senior Developer Analyst",
     "Senior Frontend Developer / Tech Lead",
+    "Senior Information Security Consultant",
     "Senior Software Engineer",
+    "Software Engineer",
+    "Software Engineer | Squad de Seguros",
+    "Staff Data Engineer",
     "Staff Software Engineer",
+    "Tech Lead - Senior Software Engineer | Core Banking Wallets",
+    "Tech Lead / GIS Specialist",
     "Tech Leader",
     "Technical Leader"
    ]
   },
   {
-   "n": 4,
+   "n": 105,
    "trilha": "Software",
-   "anos_medio": 10.7,
-   "em_tech": 4,
-   "exterior": 4,
-   "lideranca": 2,
+   "anos_medio": 3.3,
+   "em_tech": 105,
+   "exterior": 0,
+   "lideranca": 6,
    "cargos_distintos": [
-    "Android Developer",
-    "Engenheiro de software",
+    "Analista Desenvolvedor",
+    "Analista de Cibersegurança - Blue Team",
+    "Analista de Dados",
+    "Analista de Dados & Inteligência Artificial",
+    "Analista de Endpoint Management",
+    "Analista de Infraestrutura",
+    "Analista de Marketing Pleno",
+    "Analista de Métricas Software Pleno",
+    "Analista de Redes PL",
+    "Analista de Sistemas",
+    "Analista de Sistemas Pleno",
+    "Analista de TI",
+    "Analista de Tecnologia da Informação",
+    "Analista de automação Senior III",
+    "Analista de banco de dados",
+    "Analista de dados",
+    "Analista de negócios",
+    "Analista de processos",
+    "Analista de sistemas",
+    "Analista de suporte de TI",
+    "Assistente administrativo III",
+    "Assistente júnior",
+    "Associate Developer",
+    "Backend Developer",
+    "Backend Software Engineer",
+    "Business Intelligence Analyst",
+    "Consulting Engineer",
+    "Consultor em Eficiência Operacional e Simulações",
+    "Data Engineer",
+    "Desenvolvedor",
+    "Desenvolvedor Back-end",
+    "Desenvolvedor BackEnd Jr",
+    "Desenvolvedor Backend (.NET / Python)",
+    "Desenvolvedor Backend PHP",
+    "Desenvolvedor Front-end",
+    "Desenvolvedor Full Stack",
+    "Desenvolvedor FullStack Pleno",
+    "Desenvolvedor Fullstack",
+    "Desenvolvedor Fullstack Júnior",
+    "Desenvolvedor Jr",
+    "Desenvolvedor Junior I",
+    "Desenvolvedor Pleno",
+    "Desenvolvedor SAP ABAP Junior",
+    "Desenvolvedor backend",
+    "Desenvolvedor de jogos",
+    "Desenvolvedor de software",
+    "Desenvolvedor de software júnior",
+    "Desenvolvedor full stack",
+    "Desenvolvedor júnior",
+    "Desenvolvedor líder de projeto",
+    "Desenvolvedor web",
+    "Desenvolvedora Android",
+    "Desenvolvedora Front-End Pleno",
+    "Desenvolvedora Front-end OCC Pleno",
+    "Desenvolvedora Full Stack",
+    "Designer de produtos",
+    "DevOps Engineer II",
+    "DevOps Team Lead",
+    "Engenheiro DevOps",
+    "Engenheiro analítico",
+    "Engenheiro de dados",
+    "Estagiário em Análise de Dados",
+    "Front-end Developer",
+    "Frontend Developer(Angular)",
+    "Full Stack Developer — AGERH (State Water Resources Agency of Espírito Santo)",
+    "Game Designer & Programadora",
+    "IT Analyst",
+    "Information Technology Analyst",
+    "Instrutora de Educação Profissional",
+    "Instrutora de desenvolvimento de sistema",
+    "Junior Software Developer",
+    "Líder técnico",
+    "Product Manager",
+    "Product Manager Sr.",
+    "Programador RPA",
+    "QA Engineer | Callink Call Center",
+    "Quality Test Engineer III",
+    "Senior Machine Learning Engineer",
+    "Senior Software Developer",
     "Senior Software Engineer",
-    "Tech Lead"
+    "Software Developer II",
+    "Software Developer II (Fullstack)",
+    "Software Engineer",
+    "Software Engineer II",
+    "Software Engineer Senior",
+    "Software Tech Lead",
+    "Trainee Data Scientist",
+    "Web Developer | React • Next.js • Node.js • TypeScript • Nest.js • Docker"
    ]
   }
  ],
@@ -1193,7 +1318,7 @@
    [
     [
      "Software",
-     41
+     124
     ],
     [
      "Mobile",
@@ -1201,51 +1326,59 @@
     ],
     [
      "Dados",
-     1
+     14
     ],
     [
      "Gestão/Lid.",
-     3
-    ]
-   ],
-   [
-    [
-     "Software",
-     40
-    ],
-    [
-     "Mobile",
-     3
-    ],
-    [
-     "Dados",
-     4
-    ],
-    [
-     "Gestão/Lid.",
-     3
-    ]
-   ],
-   [
-    [
-     "Software",
-     26
-    ],
-    [
-     "Mobile",
-     3
-    ],
-    [
-     "Dados",
-     8
-    ],
-    [
-     "Gestão/Lid.",
-     12
+     11
     ],
     [
      "Acadêmico",
-     1
+     13
+    ]
+   ],
+   [
+    [
+     "Software",
+     132
+    ],
+    [
+     "Mobile",
+     4
+    ],
+    [
+     "Dados",
+     16
+    ],
+    [
+     "Gestão/Lid.",
+     9
+    ],
+    [
+     "Acadêmico",
+     6
+    ]
+   ],
+   [
+    [
+     "Software",
+     110
+    ],
+    [
+     "Mobile",
+     4
+    ],
+    [
+     "Dados",
+     21
+    ],
+    [
+     "Gestão/Lid.",
+     30
+    ],
+    [
+     "Acadêmico",
+     2
     ]
    ]
   ],
@@ -1253,16 +1386,46 @@
    [
     "Software",
     "Software",
-    33
+    103
+   ],
+   [
+    "Gestão/Lid.",
+    "Software",
+    9
    ],
    [
     "Software",
     "Dados",
-    4
+    8
+   ],
+   [
+    "Dados",
+    "Software",
+    8
+   ],
+   [
+    "Acadêmico",
+    "Software",
+    8
+   ],
+   [
+    "Software",
+    "Gestão/Lid.",
+    6
+   ],
+   [
+    "Dados",
+    "Dados",
+    6
    ],
    [
     "Mobile",
     "Software",
+    4
+   ],
+   [
+    "Software",
+    "Acadêmico",
     4
    ],
    [
@@ -1271,14 +1434,9 @@
     3
    ],
    [
-    "Gestão/Lid.",
-    "Software",
+    "Acadêmico",
+    "Acadêmico",
     2
-   ],
-   [
-    "Software",
-    "Gestão/Lid.",
-    1
    ],
    [
     "Mobile",
@@ -1286,13 +1444,28 @@
     1
    ],
    [
+    "Gestão/Lid.",
+    "Gestão/Lid.",
+    1
+   ],
+   [
+    "Acadêmico",
+    "Mobile",
+    1
+   ],
+   [
+    "Acadêmico",
+    "Gestão/Lid.",
+    1
+   ],
+   [
+    "Acadêmico",
     "Dados",
-    "Software",
     1
    ],
    [
     "Gestão/Lid.",
-    "Gestão/Lid.",
+    "Dados",
     1
    ]
   ],
@@ -1300,27 +1473,42 @@
    [
     "Software",
     "Software",
-    25
+    99
    ],
    [
     "Software",
     "Gestão/Lid.",
-    8
+    21
+   ],
+   [
+    "Dados",
+    "Dados",
+    10
    ],
    [
     "Software",
     "Dados",
+    9
+   ],
+   [
+    "Gestão/Lid.",
+    "Gestão/Lid.",
+    7
+   ],
+   [
+    "Acadêmico",
+    "Software",
     4
    ],
    [
     "Dados",
-    "Dados",
-    3
+    "Software",
+    4
    ],
    [
-    "Gestão/Lid.",
-    "Gestão/Lid.",
-    3
+    "Mobile",
+    "Mobile",
+    2
    ],
    [
     "Software",
@@ -1328,13 +1516,18 @@
     2
    ],
    [
-    "Mobile",
     "Dados",
-    1
+    "Gestão/Lid.",
+    2
+   ],
+   [
+    "Gestão/Lid.",
+    "Software",
+    2
    ],
    [
     "Mobile",
-    "Mobile",
+    "Dados",
     1
    ],
    [
@@ -1343,21 +1536,26 @@
     1
    ],
    [
-    "Dados",
-    "Gestão/Lid.",
+    "Mobile",
+    "Software",
     1
    ],
    [
-    "Mobile",
-    "Software",
+    "Acadêmico",
+    "Acadêmico",
+    1
+   ],
+   [
+    "Acadêmico",
+    "Dados",
     1
    ]
   ],
   "insight": {
-   "entrada_software": 41,
-   "atual_gestao": 12,
-   "atual_dados": 8,
-   "com_transicao": 29
+   "entrada_software": 124,
+   "atual_gestao": 30,
+   "atual_dados": 21,
+   "com_transicao": 83
   }
  },
  "gap_de_genero_no_mercado": {
@@ -1386,8 +1584,8 @@
   "leitura": "O ganho dos egressos veio da QUALIFICAÇÃO, não do valor da bolsa."
  },
  "coorte_na_escada": {
-  "mediana_do_coorte": 16194,
+  "mediana_do_coorte": 10043,
   "senior_nacional": 14607.85,
-  "acima_do_senior_pct": 11
+  "acima_do_senior_pct": -31
  }
 }

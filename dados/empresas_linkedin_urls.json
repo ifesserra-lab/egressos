@@ -226,5 +226,13 @@
   "slug": "mongodb",
   "confianca": "alta",
   "via": "browser-use"
+ },
+ "A3Data": {
+  "url": "https://www.linkedin.com/company/a3data-consultoria/",
+  "slug": "a3data-consultoria",
+  "confianca": "alta",
+  "via": "ddg-dork",
+  "query": "site:linkedin.com/company \"A3Data\"",
+  "aliases": []
  }
 }

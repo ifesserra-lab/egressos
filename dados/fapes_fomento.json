@@ -42,11 +42,12 @@
  "desfecho": {
   "egressos": 6,
   "em_tech": 6,
-  "mediana_hoje": 15146,
+  "mediana_hoje": 13830,
   "bolsa_epoca_mensal": 800,
-  "bolsa_em_2026": 1187,
-  "mult_nominal": 19,
-  "mult_real": 13
+  "bolsa_ano": 2018,
+  "bolsa_em_2026": 1212,
+  "mult_nominal": 17,
+  "mult_real": 11
  },
  "fonte": "FAPES · relatorio_alocacao_bolsas (via PRODEST); vínculo egresso↔projeto curado"
 }

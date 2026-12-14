@@ -62,8 +62,11 @@ def insumos(*, hoje: Competencia) -> dict:
     e ainda assim exercitar a ligação real: os mesmos datasets, a mesma contagem de cobertura e
     as mesmas duas datas que o build usa.
     """
+    cadastro = dados.cadastro()
+    ordem = dados.ordem_de_anonimizacao(cadastro)       # a guarda: id fora da ordem para a etapa
     return {
-        "cadastro": dados.ler("alunos"),
+        "cadastro": cadastro,
+        "ordem": ordem,
         "consolidado": dados.ler("consolidado"),
         "codigofonte_historico": dados.ler("codigofonte_historico"),
         "genero_map": dados.ler("genero_map"),

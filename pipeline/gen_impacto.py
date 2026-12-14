@@ -91,12 +91,15 @@ def _br(v: float, casas: int = 1) -> str:
 
 
 def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
-    """`hoje` não é usado: os números saem de `consolidado` e `analise`. Ver o contrato."""
+    """`hoje` não é usado: os números saem de `consolidado`, `analise` e `fapes_fomento`. Ver o contrato."""
     cons = dados.ler("consolidado")
     an = dados.ler("analise")
     cf = dados.ler("codigofonte_2026")
     cfh = dados.ler("codigofonte_historico")
     ipca = dados.ler("ibge_series")["series"]["ipca"]["deflator_para_base"]
+    # O "renda de hoje sobre a bolsa" é dos BOLSISTAS FAPES (o rótulo diz isso), não da coorte inteira:
+    # com 50 egressos as duas medianas davam o mesmo múltiplo por coincidência; com a coorte maior, não.
+    fapes_desfecho = dados.ler("fapes_fomento")["desfecho"]
 
     kpi, imp = cons["kpi"], an["impacto"]
     n_coorte = an["genero"]["n_total"]
@@ -137,11 +140,11 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                        'por liderança)'},
             {"valor": f'{imp["intl_hoje"]}/{n_coorte}',
              "rotulo": 'em empregador internacional — 1º emprego internacional com '
-                       f'~{int(imp["exp_medio_1o_emprego_intl"])} anos de carreira'},
+                       f'~{round(imp["exp_medio_1o_emprego_intl"])} anos de carreira'},
             {"valor": f'+{imp["premio_intl_pct"]}%',
              "rotulo": "prêmio internacional vs. nacional (mediana estimada) — ver ressalva"},
             {"valor": f'{n_coorte}/{n_coorte}', "rotulo": "seguem em tecnologia"},
-            {"valor": f'~{round(kpi["med_atual"] / (BOLSA_FAPES * ipca[str(BOLSA_ANO)]))}×',
+            {"valor": f'~{round(fapes_desfecho["mediana_hoje"] / round(BOLSA_FAPES * ipca[str(BOLSA_ANO)]))}×',
              "rotulo": f'a renda de hoje sobre a bolsa da época — {gen["fapes"]["total"]} '
                        'egressos vieram de bolsa FAPES, e todos seguem em tecnologia'},
         ],
@@ -228,7 +231,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                       f'{imp["passaram_lideranca"]} já passaram por liderança.'},
             {"titulo": f'{imp["intl_hoje"]} em empregador internacional',
              "texto": "O primeiro emprego internacional aparece com cerca de "
-                      f'{int(imp["exp_medio_1o_emprego_intl"])} anos de carreira — não na '
+                      f'{round(imp["exp_medio_1o_emprego_intl"])} anos de carreira — não na '
                       "entrada."},
         ],
 

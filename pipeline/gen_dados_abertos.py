@@ -56,7 +56,7 @@ SAFE = [
 # código publicado (sanitizado)
 CODE_FILES = ["build_report.py","ibge_series.py","so_benchmarks.py","compute_all.py","analise.py",
               "genero.py","fapes_fomento.py","src_extensao.py","gen_panorama.py","gen_impacto.py",
-              "mapa_base.py","gen_perfis.py","gen_vitrine.py","gen_trajetoria.py","gen_api.py",
+              "mapa_base.py","gen_perfis.py","gen_vitrine.py","gen_curadoria.py","gen_trajetoria.py","gen_api.py",
               "gen_dados_abertos.py","gen_cursos.py",
               "norm_empresas.py","enrich_empresas.py","classify_empresas.py",
               "classify_mistral.py","resolve_company_urls.py","mistral_porte.py"]
@@ -178,7 +178,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     Devolve o manifesto dos datasets copiados.
     """
     # ---- PII sweep (aborta se achar nome real) ----
-    al = dados.ler("alunos")
+    al = dados.cadastro()
     al = al if isinstance(al, list) else (al.get("alunos") or list(al.values())[0])
     NAMES = {strip_accents(a.get("nome","")).lower().strip() for a in al if a.get("nome")}
     NAMES = {n for n in NAMES if n}
@@ -357,6 +357,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
      "gen_impacto.py": "monta o dataset do painel de impacto: indicadores, renda por experiência, dispersão, fluxo de formação, referência nacional, empresas, gênero e extensão. Projeção do consolidado + análise; quem mostra é a página em Astro",
      "gen_panorama.py": "monta o panorama anonimizado da coorte (A–AX): rótulo no lugar do nome, empregador como categoria, cidade reduzida a modalidade. A anonimização em si vive em egressos_core.panorama, com teste de vazamento",
      "gen_perfis.py": "vitrine nomeada (sem renda) e faixa de renda por cargo (sem nome), em dois arquivos",
+     "gen_curadoria.py": "grava o relatório interno das correções de curadoria (resultado por operação, sem nenhum dado pessoal) e o contrato do catálogo",
      "gen_vitrine.py": "monta o dataset da vitrine nomeada 'Onde estão os egressos': perfis, empresas verificadas e mapa ano a ano",
      "gen_cursos.py": "recorte por curso (BSI/ECA): contagens da coleta e distribuição crua de cargos/empresas — sem nome, sem renda",
      "norm_empresas.py": "normaliza nomes de empresa e agrupa variantes → empresas_aliases.json",
@@ -410,7 +411,9 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     for m in manifest:
         L.append(f"- [{m['file']}](dados/{m['file']}) — **{m['titulo']}**. {m['campos']} _(estrutura: {m['schema']}; {m['itens']} itens, {m['kb']} KB)_")
     L.append("\n## Código do pipeline (Python)\n")
-    L.append("Reprodução: `python build_report.py` (gera+valida) · `python build_report.py --publish` (publica anonimizado).\n")
+    L.append("Reprodução: `python build_report.py` (gera os datasets e valida) · o site é Astro "
+             "(`packages/egressos-site/app/`): `make site-build` gera `site/`, `make site-portao` "
+             "verifica a saída e `make site-publica` copia o que foi aprovado.\n")
     for c in code_manifest:
         L.append(f"- [{c['file']}](pipeline/{c['file']}) — {CODE_DESC.get(c['file'],'script do pipeline')}")
     L.append("\n## Privacidade\n")

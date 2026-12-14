@@ -231,7 +231,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
         return achadas
 
 
-    al = dados.ler("alunos")
+    al = dados.cadastro()
     al = al if isinstance(al, list) else (al.get("alunos") or list(al.values())[0])
     nomes = {strip_accents(a["nome"]).lower().strip() for a in al if a.get("nome")}
     for arq in sorted(API.rglob("*.json")):

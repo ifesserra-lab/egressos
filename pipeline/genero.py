@@ -30,7 +30,7 @@ def executar(*, hoje: Competencia) -> dict[str, str]:   # noqa: ARG001 - ver doc
     que aceita uma assinatura diferente obriga o orquestrador a saber qual é qual — e é
     exatamente o que a fase acabou de eliminar.
     """
-    mapa = genero.mapa_do_coorte(dados.ler("alunos")["alunos"],
+    mapa = genero.mapa_do_coorte(dados.cadastro()["alunos"],
                                  consultar_base=_detector.get_gender)
     dados.gravar("genero_map", mapa)
     return mapa

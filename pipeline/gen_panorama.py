@@ -19,43 +19,14 @@ from __future__ import annotations
 
 import sys
 
-from egressos_core import dados, deflator, panorama
+from egressos_core import anonimizacao, dados, deflator, panorama
 from egressos_core.deflator import Competencia
 from egressos_core.paths import ROOT
-
-#: Ordem do cadastro → rótulo publicado. A mesma lista de `compute_all.py` e `analise.py`;
-#: o vínculo entre as três é por POSIÇÃO, e é o que mantém "Egresso C" sendo a mesma pessoa
-#: em todas as páginas. Ver a nota de sincronia no `build_report.py`.
-ORDEM = [
-    "barbosa", "gary", "possatti", "helen", "renan", "andre", "tarcisio", "joel", "icaro",
-    "gustavo", "marialuiza", "gabriel_barboza", "magnago", "martins_miranda", "geann",
-    "rodrigo_maia", "andre_aguiar", "guilherme_gatti", "ivana", "joao_paulo",
-    "lucas_coutinho", "marcos_dias", "phillipe", "anne_caroline", "brendon", "cassiano",
-    "jennifer", "ana_rubia", "diego", "edvaldo", "magno", "pedro", "antonio", "cristian",
-    "danilo", "marlon", "breno", "caio", "lucas_gomes", "derick", "marcos_carneiro",
-    "mateus_garcia", "ana_carolina", "david_pantaleao", "renato", "kleber", "rafael",
-    "andreangelo", "icaro_gandine", "paulo_ricardo",
-]
 
 #: Um perfil da coorte não tem série salarial comparável e fica fora do gráfico de salto. A
 #: ausência é declarada no dado, e não numa frase escrita à mão embaixo do gráfico: quem
 #: renderiza precisa poder dizer quantos ficaram fora sem que alguém atualize a prosa.
 FORA_DO_SALTO = "gestão de produto — sem série comparável na fonte de mercado"
-
-
-def _rotulo(indice: int) -> str:
-    """A, B, … Z, AA, AB, … — o rótulo publicado no lugar do nome.
-
-    Era uma lista de cinquenta strings escritas à mão, que precisava crescer junto com a
-    coorte. Egresso número 51 ficaria sem rótulo, e `zip` truncaria em silêncio.
-    """
-    letras = ""
-    n = indice
-    while True:
-        letras = chr(65 + n % 26) + letras
-        n = n // 26 - 1
-        if n < 0:
-            return letras
 
 
 def _egresso(bruto: dict, rotulo: str, portes: dict) -> panorama.Egresso:
@@ -110,7 +81,10 @@ def _publica(e: panorama.Experiencia, hoje: str) -> dict[str, object]:
 
 
 def monta(*, referencia: Competencia) -> dict[str, object]:
-    cadastro = dados.ler("alunos")["alunos"]
+    # A ordem vem do dado e a guarda (cadastro x ordem, nos dois sentidos) para a etapa: silenciar encolheria ou
+    # engordaria a coorte publicada sem aviso, e a página continuaria somando certo — só com gente de menos.
+    cadastro = dados.cadastro()["alunos"]
+    ordem = dados.ordem_de_anonimizacao({"alunos": cadastro})
     portes = dados.ler("empresas_porte")
     consolidado = dados.ler("consolidado")
     # A data de "hoje" vem do último mês publicado do IPCA, não do relógio: era `const HOJE =
@@ -120,13 +94,7 @@ def monta(*, referencia: Competencia) -> dict[str, object]:
     hoje = f"{referencia.ano}-{referencia.mes:02d}"
 
     por_id = {a["id"]: a for a in cadastro}
-    faltando = [i for i in ORDEM if i not in por_id]
-    if faltando:
-        # Silenciar aqui encolheria a coorte publicada sem aviso, e a página continuaria
-        # somando certo — só com gente de menos.
-        raise SystemExit(f"cadastro sem {len(faltando)} id(s) da ordem: {faltando}")
-
-    coorte = [_egresso(por_id[pid], _rotulo(i), portes) for i, pid in enumerate(ORDEM)]
+    coorte = [_egresso(por_id[pid], anonimizacao.rotulo(i), portes) for i, pid in enumerate(ordem)]
 
     linhas = panorama.salto(consolidado["perfis"])
     ind = panorama.indicadores(coorte, hoje=hoje)

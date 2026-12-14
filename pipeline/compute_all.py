@@ -24,7 +24,7 @@ import sys
 import pandas as pd
 
 import so_dataset
-from egressos_core import dados, deflator, fontes, salarios
+from egressos_core import anonimizacao, dados, deflator, fontes, salarios
 from egressos_core.deflator import Competencia
 
 # Edições do survey que o modelo usa. A tabela de nomes de coluna NÃO está aqui: ela mudou três
@@ -55,21 +55,6 @@ SOFTWARE = ["back-end", "front-end", "full-stack", "back end", "front end", "ful
             "mobile developer", "developer, mobile"]
 DADOS_ = ["data scientist", "machine learning", "data or business analyst", "engineer, data",
           "data engineer", "business analyst"]
-
-# Ordem e rótulos da anonimização. Integrar egresso novo = acrescentar nos dois, na mesma ordem
-# (ver docs/ARQUITETURA.md e pipeline/analise.py, que casa por rótulo).
-ORDEM = ["barbosa", "gary", "possatti", "helen", "renan", "andre", "tarcisio", "joel", "icaro",
-         "gustavo", "marialuiza", "gabriel_barboza", "magnago", "martins_miranda", "geann",
-         "rodrigo_maia", "andre_aguiar", "guilherme_gatti", "ivana", "joao_paulo",
-         "lucas_coutinho", "marcos_dias", "phillipe", "anne_caroline", "brendon", "cassiano",
-         "jennifer", "ana_rubia", "diego", "edvaldo", "magno", "pedro", "antonio", "cristian",
-         "danilo", "marlon", "breno", "caio", "lucas_gomes", "derick", "marcos_carneiro",
-         "mateus_garcia", "ana_carolina", "david_pantaleao", "renato", "kleber", "rafael",
-         "andreangelo", "icaro_gandine", "paulo_ricardo"]
-ROTULOS = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q",
-           "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "AA", "AB", "AC", "AD", "AE", "AF",
-           "AG", "AH", "AI", "AJ", "AK", "AL", "AM", "AN", "AO", "AP", "AQ", "AR", "AS", "AT",
-           "AU", "AV", "AW", "AX"]
 
 _cache: dict[int, pd.DataFrame] = {}
 
@@ -141,6 +126,10 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única 
     edição nova é `pipeline/vigia_fontes.py`. A degradação é da ETAPA, não do domínio: o núcleo
     não sabe que existe arquivo.
     """
+    # A guarda vem antes de tudo: cadastro e ordem de anonimização têm de concordar, ou o rótulo mente.
+    cadastro = dados.cadastro()["alunos"]
+    ordem = dados.ordem_de_anonimizacao({"alunos": cadastro})
+
     faltando = [a for a in range(PRIMEIRA_EDICAO, EDICAO_MERCADO + 1)
                 if not so_dataset.caminho_da_edicao(a).exists()]
     if faltando:
@@ -159,8 +148,8 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única 
     ipca = {int(k): v for k, v in series["deflator_ipca_por_ano"].items()}
 
     consolidado, pulados = salarios.consolidar(
-        dados.ler("alunos")["alunos"], amostra, mercado_hoje_factory(fx[max(fx)]),
-        ordem=ORDEM, rotulos=ROTULOS,
+        cadastro, amostra, mercado_hoje_factory(fx[max(fx)]),
+        ordem=ordem, rotulos=anonimizacao.rotulos(ordem),
         cambio_por_ano=fx, deflator_por_ano=ipca, salario_minimo_por_ano=sm,
         primeira_edicao=PRIMEIRA_EDICAO, ultima_edicao=EDICAO_MERCADO)
 

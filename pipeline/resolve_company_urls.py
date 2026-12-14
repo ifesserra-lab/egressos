@@ -11,10 +11,19 @@ Entrada: data/empresas_aliases.json  (do passo 0)
 Saída:   data/empresas_linkedin_urls.json = { canonico: {url, slug, confianca, via, query} }
 
 Idempotente: pula quem já resolveu. Pacing educado com o buscador (não é o LinkedIn).
+
+BLOQUEIO DO BUSCADOR ≠ "NÃO ENCONTRADO". O DuckDuckGo derruba a conexão, estoura o tempo ou responde 202/429/403
+depois de algumas dezenas de buscas. Antes, isso voltava como lista vazia, a empresa era gravada como
+`nao_encontrado` e, pela idempotência, nunca mais era tentada (em 2026-11-19, Cielo entre elas). Agora: sem
+nenhuma resposta 200 dos dois endpoints, a busca levanta `BuscadorIndisponivel`; a empresa NÃO é gravada e a
+rodada para (as próximas falhariam igual), com código 3. `nao_encontrado` só registra uma resposta 200 sem
+nenhum link de company page. `--refaz-nao-encontrados` tenta de novo as que estão assim.
+
 Uso:
-    .venv/bin/python data/resolve_company_urls.py            # só empregadores ATUAIS
-    .venv/bin/python data/resolve_company_urls.py --all      # todas as 206
-    .venv/bin/python data/resolve_company_urls.py --limit 5  # teste
+    uv run python pipeline/resolve_company_urls.py                           # só empregadores ATUAIS
+    uv run python pipeline/resolve_company_urls.py --all                     # todas
+    uv run python pipeline/resolve_company_urls.py --limit 5                 # teste
+    uv run python pipeline/resolve_company_urls.py --refaz-nao-encontrados   # tenta de novo os sem URL
 """
 import json
 import os
@@ -65,19 +74,27 @@ def slug_from(url):
         return None
     return slug
 
+class BuscadorIndisponivel(Exception):
+    """Nenhum endpoint respondeu 200: bloqueio ou rede. Não diz nada sobre a empresa."""
+
+
 def ddg_search(query, retries=3):
-    """Retorna lista de URLs de resultado (na ordem), tentando os endpoints.
-    Trata 202 (challenge) e ConnectionReset como retryable com backoff."""
+    """Lista de URLs de resultado (na ordem), tentando os endpoints; `[]` = respondeu 200 sem company page.
+
+    Trata 202 (challenge), 429, 403 e erro de conexão como retentáveis com backoff. Se NENHUMA tentativa
+    respondeu 200, levanta `BuscadorIndisponivel` em vez de devolver `[]` (que viraria "não encontrado")."""
+    respondeu = False
     for ep in ENDPOINTS:
       for attempt in range(retries):
         try:
             r = requests.post(ep, data={"q": query, "kl": "br-pt"},
-                              headers={"User-Agent": UA}, timeout=25)
+                              headers={"User-Agent": UA}, timeout=(10, 25))   # (conectar, ler)
             if r.status_code in (202, 429, 403):     # soft-block: espera e tenta de novo
                 time.sleep(8 * (attempt + 1) + random.uniform(0, 4))
                 continue
             if r.status_code != 200:
                 break
+            respondeu = True
             soup = BeautifulSoup(r.text, "html.parser")
             urls = []
             for a in soup.select("a.result__a, a.result-link, a[href]"):
@@ -91,8 +108,16 @@ def ddg_search(query, retries=3):
                     urls.append("https://www.linkedin.com/company/" + m.group(1))
             if urls:
                 return urls
+        except requests.exceptions.ConnectionError as e:
+            # Conexão recusada/derrubada ou sem resposta ao conectar (ConnectTimeout é subclasse): é bloqueio ou rede,
+            # e insistir no MESMO endpoint só gasta minutos (3 x 25 s + esperas). Vai direto ao próximo.
+            print(f"    ! {ep} sem conexão ({type(e).__name__}): pulando para o próximo endpoint")
+            break
         except Exception as e:
             print(f"    ! {ep} erro: {type(e).__name__}: {e}")
+            time.sleep(4 * (attempt + 1))
+    if not respondeu:
+        raise BuscadorIndisponivel(query)
     return []
 
 def resolve(nome):
@@ -109,11 +134,13 @@ def resolve(nome):
         time.sleep(random.uniform(1.5, 3.0))
     return None
 
-def main():
-    only_all = "--all" in sys.argv
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    only_all = "--all" in argv
+    refaz = "--refaz-nao-encontrados" in argv
     limit = None
-    if "--limit" in sys.argv:
-        limit = int(sys.argv[sys.argv.index("--limit") + 1])
+    if "--limit" in argv:
+        limit = int(argv[argv.index("--limit") + 1])
 
     aliases = json.load(open(ALIASES, encoding="utf-8"))
     out = {}
@@ -121,13 +148,19 @@ def main():
         out = json.load(open(OUT, encoding="utf-8"))
 
     alvos = [(k, v) for k, v in aliases.items() if (only_all or v.get("atual"))]
-    alvos = [(k, v) for k, v in alvos if k not in out]        # idempotente
+    alvos = [(k, v) for k, v in alvos                          # idempotente (menos os sem URL, se pedido)
+             if k not in out or (refaz and out[k].get("confianca") == "nao_encontrado")]
     if limit:
         alvos = alvos[:limit]
 
     print(f"resolvendo {len(alvos)} empresas (já resolvidas: {len(out)})…\n")
     for i, (nome, meta) in enumerate(alvos, 1):
-        res = resolve(nome)
+        try:
+            res = resolve(nome)
+        except BuscadorIndisponivel:
+            print(f"[{i}/{len(alvos)}] ⏸ {nome}  ->  buscador indisponível (bloqueio ou rede): NADA gravado para ela.\n"
+                  f"parando a rodada: {len(alvos) - i + 1} empresa(s) ficam para depois; rode de novo mais tarde.")
+            return 3
         if res:
             out[nome] = {**res, "aliases": meta.get("aliases", [])}
             print(f"[{i}/{len(alvos)}] ✓ {nome}  ->  {res['slug']}  ({res['confianca']})")
@@ -140,6 +173,7 @@ def main():
 
     ok = sum(1 for v in out.values() if v.get("slug"))
     print(f"\nfeito. {ok}/{len(out)} com URL. saída: {OUT}")
+    return 0
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

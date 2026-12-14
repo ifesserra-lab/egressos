@@ -1,10 +1,40 @@
 {
+ "2Solve Engenharia e Tecnologia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "44List": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "99x Brazil": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "9g | Experiências digitais para e-commerce": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "A3Data": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Accenture Brasil": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 2
  },
  "AchieveCE": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "ADALINE": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -25,17 +55,109 @@
    "Aevo TI"
   ],
   "atual": true,
-  "n_egressos_atual": 2
+  "n_egressos_atual": 5
+ },
+ "Agência GB Creative": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Agerh - Agência Estadual de Recursos Hídricos": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "AGIFES": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "AI/R": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "AI/R Invillia": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Akamai Technologies": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
  },
- "Allware Software": {
+ "Alfaiataria de Ideias": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Alimentos Trigomais": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Allware Software": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Alta Rail Technology": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ambev Tech": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Ambilev Oceanografia e Hidrografia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ambipar Response | BR": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "americanas s.a.": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "ArcelorMittal": {
+  "aliases": [
+   "ArcelorMittal Brasil"
+  ],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Artcom Comunicação Integrada": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Assertiva": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Associacao Brasileira D A Igreja De Jesus Cristo Dos Santos Dos Ultimos Dias": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Associação Educacional de Vitória - AEV": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Atman Systems": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "AUIM Tecnologia e Automação": {
   "aliases": [],
@@ -47,10 +169,20 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Autvix Group": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "AX4B": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Ayko Technology": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Backstage Digital": {
   "aliases": [],
@@ -58,6 +190,11 @@
   "n_egressos_atual": 0
  },
  "BairesDev": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Baker Hughes": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -79,10 +216,20 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "BIP": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Bliss Applications": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
+ },
+ "BMG Seguros": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "BrazilGo": {
   "aliases": [],
@@ -95,6 +242,31 @@
   "n_egressos_atual": 0
  },
  "BTG Pactual": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Buildbox": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "BV System": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "ByPantry": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "CAIXA": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Caixa Vida e Previdência": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
@@ -114,6 +286,13 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Cedisa Central de Aço": {
+  "aliases": [
+   "CEDISA Central de Aço S/A"
+  ],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "CENTAURO": {
   "aliases": [],
   "atual": false,
@@ -129,6 +308,36 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Ceturb ES": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "CI&T": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Cielo": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Clevertech": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "CLI - Gestão fiscal e tributária, Gestão de APIs e Integração de dados": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Clickativo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Clicksign": {
   "aliases": [],
   "atual": true,
@@ -139,10 +348,30 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Code n' App": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Code n'App": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
+ "Código com café": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Cognizant": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Cognyte": {
   "aliases": [],
@@ -150,6 +379,11 @@
   "n_egressos_atual": 1
  },
  "Companhia de Desenvolvimento de Vitória - CDV": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "CONAB - Companhia Nacional do Abastecimento": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -164,9 +398,15 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Conecta Tech": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "CONEXOS": {
   "aliases": [
-   "CONEXOS - Consulting and Systems"
+   "CONEXOS - Consulting and Systems",
+   "CONEXOS Consultoria e Sistemas Ltda"
   ],
   "atual": false,
   "n_egressos_atual": 0
@@ -177,6 +417,11 @@
   "n_egressos_atual": 0
  },
  "Consys - Consultoria e Sistemas": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Contractor Engenharia Ltda.": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -196,7 +441,32 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Crefisa": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Criativa Comunicação Integrada": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "CSI - Solução & Tecnologia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ctrl+Play": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Dacasa Financeira": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Databasers": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -206,7 +476,39 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "DeltaTrader": {
+  "aliases": [
+   "Deltatrader"
+  ],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Dersalis Healthy Solutions": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Digital Tecnologia e Segurança": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Digitar Assessoria Contabil": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Directy": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "doc9": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Dock": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -214,12 +516,27 @@
  "Doris": {
   "aliases": [],
   "atual": true,
+  "n_egressos_atual": 2
+ },
+ "Dotcode Cloud e Software": {
+  "aliases": [],
+  "atual": true,
   "n_egressos_atual": 1
+ },
+ "Dotz Inc.": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Drivin Sistemas": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
+ },
+ "DS GAMES & SISTEMAS": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "E&L Produções de Software": {
   "aliases": [],
@@ -236,17 +553,72 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Ecosoft Soluções Ambientais": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "EDP Brasil": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "EEEFM CLOVIS BORGES MIGUEL": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Enext, a Wunderman Thompson Company": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ensina Mais Turma da Mônica Vila Velha": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "epHealth": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "ESAB - Escola Superior Aberta do Brasil": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Escola da Ciência-Física": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Escola Múltipla": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Estação Conhecimento de Serra": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Eticca Compliance": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "EXA": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Extrabom Supermercados": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "EY": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -268,7 +640,39 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Facile Sistemas": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "FAPES": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "FAPES - Fundação de Amparo à Pesquisa e Inovação do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "FATTO Consultoria e Sistemas": {
+  "aliases": [
+   "Fatto Consultoria e Sistemas"
+  ],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
+ "FDV (Faculdade de Direito de Vitória)": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Final Level Co": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Findes": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -278,10 +682,45 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "FIT - Instituto de Tecnologia": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Fontes Promotora": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Fortes Engenharia": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "FORTLEV": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
+ "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
+ "Fundação Espírito-santense de Tecnologia - FEST": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Futurai": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "GALP Telegestão": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Gama Ensino": {
   "aliases": [],
@@ -320,12 +759,32 @@
   "atual": false,
   "n_egressos_atual": 0
  },
- "Globalsys Soluções em TI": {
+ "GFT Technologies": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Gigasat Internet": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Globalsys": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Globalsys Soluções em TI": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "GoVivant, Inc.": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Grão Germinadora": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -348,7 +807,7 @@
  "Grupo Autoglass": {
   "aliases": [],
   "atual": true,
-  "n_egressos_atual": 1
+  "n_egressos_atual": 5
  },
  "Grupo Boticário": {
   "aliases": [],
@@ -360,10 +819,27 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Hinno Technology": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "HIPARC Geotecnologia, Projetos e Aerolevantamentos": {
+  "aliases": [
+   "Hiparc Geotecnologia, Projetos e Aerolevantamentos Ltda."
+  ],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Hitss Brasil": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
+ },
+ "Home Office": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Hospital Israelita Albert Einstein": {
   "aliases": [],
@@ -375,12 +851,22 @@
   "atual": true,
   "n_egressos_atual": 1
  },
+ "IBGE": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "IBM": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
  "Icatel Telemática e Serviços": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Idera Tecnologia e Conectividade LTDA": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -415,12 +901,27 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "iFood": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Imagination Media": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Incaper - Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
  "Incubadora do IFES - Campus Serra": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Indra": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -440,7 +941,47 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Infosis Consultoria e Sistemas": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Infosys": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "InHire": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Inndev": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Innova Soluções": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "INOVETECH-ENG-INOVACAO": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Inovetech Engenharia e Inovação": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Instituto Cabral": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Instituto de Previdência dos Servidores do Estado do Espírito Santo - IPAJM": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -457,10 +998,12 @@
   "atual": false,
   "n_egressos_atual": 0
  },
- "Instituto de Tecnologia da Informação e Comunicação do Estado do Espírito Santo (Prodest)": {
-  "aliases": [],
-  "atual": false,
-  "n_egressos_atual": 0
+ "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)": {
+  "aliases": [
+   "Instituto de Tecnologia da Informação e Comunicação do Estado do Espírito Santo (Prodest)"
+  ],
+  "atual": true,
+  "n_egressos_atual": 3
  },
  "Instituto Federal do Espírito Santo": {
   "aliases": [
@@ -470,7 +1013,27 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Instituto Federal do Espírito Santo (IFES)": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Instituto Ponte": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Intelliway": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Internet Testing Systems (ITS)": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Invillia": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -500,7 +1063,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "JBQ.Global": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Junta Comercial do Estado do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Justiça Federal do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ketra Soluções Inteligentes": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -515,7 +1093,17 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "KITA Company": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Klarna": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "KMM": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -523,9 +1111,24 @@
  "Kranio": {
   "aliases": [],
   "atual": true,
-  "n_egressos_atual": 1
+  "n_egressos_atual": 3
+ },
+ "Kuau": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Labgest": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Laboratório de Extensão em Desenvolvimento de Software": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Laboratório de Projeto e Extensão": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -555,6 +1158,11 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Leanon Systems": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "LEDS": {
   "aliases": [],
   "atual": false,
@@ -565,13 +1173,18 @@
    "LEDS - IFES",
    "Leds - Ifes"
   ],
-  "atual": false,
-  "n_egressos_atual": 0
+  "atual": true,
+  "n_egressos_atual": 4
  },
  "LEDS (Laboratório de Educação e Desenvolvimento de Soluções)": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "LexisNexis Risk Solutions": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
  },
  "LianLian Global": {
   "aliases": [],
@@ -590,10 +1203,35 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Livelo Brasil": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Look For Me": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "LS Sistemas Ltda.": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Ludo Thinking": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Lume Robotics": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "LYNX PROCESS": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Mantis Tecnologia": {
   "aliases": [],
@@ -605,7 +1243,17 @@
   "atual": true,
   "n_egressos_atual": 1
  },
+ "Matrix Energia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Mavix Security Solutions Ltda": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "MECÂNICA TOTAL BRASIL": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -615,12 +1263,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
- "Megawork Consultoria": {
+ "Mednote": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Megawork Consultoria": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Mercado Livre": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "MetLife": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
@@ -630,12 +1288,62 @@
   "atual": true,
   "n_egressos_atual": 1
  },
+ "Meu Dinheiro": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "MHK": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "MICAN": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Microkids Tecnologia Educacional": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Midway": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Milmed Medicina e Segurança do Trabalho": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Mindworks": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ministério Público do Trabalho": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Ministério Público Federal": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Mitis": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "MJV Technology & Innovation": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Mogai": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
@@ -644,6 +1352,11 @@
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 2
+ },
+ "Moreira Leite Madeira Sociedade de Advogados": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Morpheus Jr.": {
   "aliases": [],
@@ -660,7 +1373,17 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "MyMov": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "mymun": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Nagro Crédito Agro": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -695,7 +1418,37 @@
   "atual": true,
   "n_egressos_atual": 1
  },
+ "Nexa Tecnologia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Nubank": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Núcleo Incubador Serra (NIS)": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Nutrivip Alimentação": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Oak Tecnologia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Olho do Dono S/A": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "OmniChat": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -710,12 +1463,32 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "OPENPORT SISTEMAS": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Otimize Consultoria em TI": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Otma Soluções": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Otus7": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "pag!": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Panpharma Distribuidora de Medicamentos": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -730,10 +1503,17 @@
   "atual": true,
   "n_egressos_atual": 1
  },
- "PD Case Informática Ltda": {
-  "aliases": [],
+ "PD Case Informatica Ltda": {
+  "aliases": [
+   "PD Case Informática Ltda"
+  ],
   "atual": true,
-  "n_egressos_atual": 1
+  "n_egressos_atual": 3
+ },
+ "PENTAGO BRASIL": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Perfilados Rio Doce S/A": {
   "aliases": [],
@@ -748,7 +1528,7 @@
  "PicPay": {
   "aliases": [],
   "atual": true,
-  "n_egressos_atual": 2
+  "n_egressos_atual": 4
  },
  "Pipefy": {
   "aliases": [],
@@ -760,6 +1540,26 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Pixel Pond": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Poder Judiciário do Estado do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Polícia Militar do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Positivo S+": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Pottencial": {
   "aliases": [],
   "atual": true,
@@ -770,12 +1570,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Prefeitura Municipal da Serra - SUBTI/SISTEMAS": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Prefeitura Municipal de Vitória": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
  "PrimeLan Tecnologia": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Procon Estadual do Espirito Santo": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -795,6 +1605,31 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Prosperi": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "puzzle.lab": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "PVT SOFTWARE E SERVIÇOS": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "PZM Enterprise": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Qintess": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Quality Automação": {
   "aliases": [],
   "atual": false,
@@ -804,6 +1639,16 @@
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Real Seguro Viagem": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Realizado com o apoio da SECULT": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Recomb": {
   "aliases": [],
@@ -815,12 +1660,42 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Reframax Engenharia Ltda": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Resource IT Solutions": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "resultate": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "RHOPEN": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Roca Sanitários Brasil": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "SafetyTec": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
  "Sankhya": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Santander Brasil": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -830,17 +1705,89 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Secretaria de Desenvolvimento do Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Secretaria de Estado da Educação - SEDU": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
  },
- "Senac": {
+ "Secretaria de Estado de Gestão e Recursos Humanos - Espírito Santo": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Secretaria de Tecnologia da Informação": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Secretaria Municipal de Educaçao de Vitoria": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Senac": {
+  "aliases": [
+   "Senac Espírito Santo"
+  ],
+  "atual": true,
+  "n_egressos_atual": 2
+ },
+ "SENAI": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "SENAI - Serviço Nacional de Aprendizagem Industrial": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Senior Espírito Santo": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Sensedia": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "SenseUp": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Service Logic": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "SharePro": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Shift+ Tecnologia Educacional": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Slabware": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Smart Growth Solutions": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Smartpag": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -850,10 +1797,30 @@
   "atual": true,
   "n_egressos_atual": 1
  },
- "Sollo Brasil Contact Center": {
+ "Sollo Brasil": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Sollo Brasil Contact Center": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "SOX - Serviços Expressos de Informática": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "SOX- Sistemas Expressos Online": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Spassu": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "Sporty Group": {
   "aliases": [],
@@ -865,7 +1832,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "SS Brasil Soluções Inteligentes": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Stefanini Group": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Stone": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Streamlit": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -890,7 +1872,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Taipa FIDC - Fundo de Investimento em Direitos Creditórios": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Taruíra Lab": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Tata Consultancy Services": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Tecla T": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -900,18 +1897,63 @@
   "atual": false,
   "n_egressos_atual": 0
  },
- "Time-Now Engenharia": {
+ "Tempro Software": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "Thoughtworks": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Time-Now Engenharia": {
+  "aliases": [
+   "Time-Now Engenharia S/A"
+  ],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Timenow": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
  },
  "TopDown Sistemas": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
- "Tribunal de Justiça do Espírito Santo": {
+ "TownSq": {
   "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Trevit Sistemas": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Tribunal de Contas da União": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Tribunal de Contas do Estado do Espírito Santo - TCEES": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 3
+ },
+ "Tribunal de Justiça": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Tribunal de Justica do Espirito Santo": {
+  "aliases": [
+   "Tribunal de Justiça do Espirito Santo",
+   "Tribunal de Justiça do Espírito Santo"
+  ],
   "atual": false,
   "n_egressos_atual": 0
  },
@@ -920,10 +1962,35 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "TruckPag Meios de Pagamento S/A": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Truelogic Software": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
+ },
+ "TRUST IMAGE": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Trustly": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 3
+ },
+ "Ubiminds: You, International.": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "uDNA": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "UFES": {
   "aliases": [],
@@ -940,12 +2007,22 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Unimar Transportes": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Unimed Vitória": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
  },
  "Unio": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Union Solutions": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -960,7 +2037,17 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "V3 DATA": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Vale": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "VC-X Solutions": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -990,24 +2077,64 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Vidalink do Brasil": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "VIMO - Plataforma de Tecnologia Imobiliária": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Vision Cybersecurity": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Visit Sistemas de Visão": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Vita Collor": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
+ },
+ "VITRINE RETAIL": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "Vivo (Telefônica Brasil)": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 2
  },
  "VIXPar": {
   "aliases": [],
   "atual": true,
   "n_egressos_atual": 1
  },
+ "Vixsytem": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Vixteam": {
   "aliases": [
    "Vixteam Consultoria & Sistemas"
   ],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
+ "VLI Logística": {
+  "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
- "VLI Logística": {
+ "Volkswagen do Brasil": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
@@ -1023,6 +2150,11 @@
   ],
   "atual": true,
   "n_egressos_atual": 1
+ },
+ "Wine": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
  },
  "Wine.com.br": {
   "aliases": [],
@@ -1049,12 +2181,32 @@
   "atual": false,
   "n_egressos_atual": 0
  },
+ "XP Inc.": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "Youse Seguros": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
  "Youx Group": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0
  },
+ "Zanthus - Tecnologia de Resultados": {
+  "aliases": [],
+  "atual": true,
+  "n_egressos_atual": 1
+ },
  "Zaruc Tecnologia & Automação": {
+  "aliases": [],
+  "atual": false,
+  "n_egressos_atual": 0
+ },
+ "ZOOM education for life": {
   "aliases": [],
   "atual": false,
   "n_egressos_atual": 0

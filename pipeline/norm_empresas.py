@@ -21,7 +21,7 @@ from egressos_core.text import strip_accents
 
 def nomes_do_cadastro() -> tuple[set[str], set[str]]:
     """Todo nome de empresa que aparece no projeto, e quais são empregador ATUAL."""
-    alunos = dados.ler("alunos")
+    alunos = dados.cadastro()
     if isinstance(alunos, dict):
         alunos = alunos.get("alunos") or list(alunos.values())[0]
 
@@ -74,7 +74,7 @@ def executar() -> dict:
     grupos = _grupos(todos)
 
     por_chave_atual: dict[str, int] = defaultdict(int)
-    alunos = dados.ler("alunos")["alunos"]
+    alunos = dados.cadastro()["alunos"]
     for a in alunos:
         atual = (a.get("empresa_atual") or "").strip()
         if atual:
