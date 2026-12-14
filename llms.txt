@@ -28,7 +28,7 @@ Licença: dados CC BY 4.0 · código MIT. Nome de pessoa aparece em DOIS arquivo
 - [api/mercado/stackoverflow.json](api/mercado/stackoverflow.json) — Benchmarks do Stack Overflow: mediana em US$ por país, global, e o corte por moeda do contracheque.
 - [api/mercado/codigofonte.json](api/mercado/codigofonte.json) — Pesquisa Código Fonte: escada de senioridade, contrato e região (2026 + série histórica).
 - [api/empresas/index.json](api/empresas/index.json) — Índice das empresas: porte, origem e setor, com link para o detalhe de cada uma.
-- [api/empresas/<slug>.json](api/empresas/<slug>.json) — Detalhe de uma empresa (204 arquivos): headcount, sede, setor, site, fundação, especialidades, vagas.
+- [api/empresas/<slug>.json](api/empresas/<slug>.json) — Detalhe de uma empresa (317 arquivos): headcount, sede, setor, site, fundação, especialidades, vagas.
 - [api/analise.json](api/analise.json) — Análises agregadas: clusters, sankey, funções, gênero, internacionalização, extensão.
 - [api/egressos/perfis.json](api/egressos/perfis.json) — Perfil público de cada egresso: nome, curso, cargo, empresa, cidade e senioridade. Sem renda — a estimativa é por senioridade, no endpoint ao lado.
 - [api/egressos/renda-por-senioridade.json](api/egressos/renda-por-senioridade.json) — Faixa de renda ESTIMADA por senioridade, com as duas referências lado a lado: a Pesquisa Código Fonte (média, nativa em reais) e o modelo do estudo (mediana com p25–p75, nascida em dólar). Sem nenhuma chave de pessoa.
