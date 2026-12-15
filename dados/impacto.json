@@ -33,9 +33,19 @@
   },
   {
    "valor": "~11×",
-   "rotulo": "a renda de hoje sobre a bolsa da época — 6 egressos vieram de bolsa FAPES, e todos seguem em tecnologia"
+   "rotulo": "a renda de hoje sobre a bolsa da época — 6 egressos vieram de bolsa FAPES de projeto, e todos seguem em tecnologia (outros 5 tiveram bolsa FAPES de iniciação científica)"
+  },
+  {
+   "valor": "23/167",
+   "rotulo": "fizeram iniciação científica (Horizon/SigPesq) — 10 com bolsa remunerada (FAPES 5 · Ifes 4 · CNPq 2); 23/23 seguem em tecnologia"
   }
  ],
+ "fomento_fapes": {
+  "via_projeto": 6,
+  "via_iniciacao_cientifica": 5,
+  "sobreposicao": 0,
+  "total": 11
+ },
  "bolsa": {
   "valor_da_epoca": 800,
   "ano": 2018,
@@ -52,6 +62,48 @@
    "valor": 900,
    "fonte": "tabela FAPES vigente (Res. 361/2026), Iniciação Científica e Tecnológica",
    "obs": "Os egressos não estavam nesta modalidade: estavam em bolsa de PROJETO de governo, de valor mais alto. A comparação serve para dimensionar a ordem de grandeza."
+  },
+  "iniciacao_cientifica": {
+   "fonte": "Horizon — dados abertos do Ifes (SigPesq), orientações com bolsa",
+   "n_com_ic": 23,
+   "valores": [
+    {
+     "programa": "PIBIC",
+     "financiador": "FAPES",
+     "valor_mensal": 900,
+     "n_bolsas": 79
+    },
+    {
+     "programa": "PIBIC",
+     "financiador": "Ifes",
+     "valor_mensal": 700,
+     "n_bolsas": 79
+    },
+    {
+     "programa": "PIBITI",
+     "financiador": "FAPES",
+     "valor_mensal": 900,
+     "n_bolsas": 57
+    },
+    {
+     "programa": "PIBIC",
+     "financiador": "CNPq",
+     "valor_mensal": 700,
+     "n_bolsas": 38
+    },
+    {
+     "programa": "PIBITI",
+     "financiador": "Ifes",
+     "valor_mensal": 700,
+     "n_bolsas": 29
+    },
+    {
+     "programa": "PIBITI",
+     "financiador": "CNPq",
+     "valor_mensal": 700,
+     "n_bolsas": 14
+    }
+   ]
   }
  },
  "premio_e_artefato": "O prêmio internacional é ARTEFATO do método: os dois grupos são precificados na mesma tabela brasileira, e o modelo não sabe em que moeda cada um recebe. Ver a trajetória salarial para o cenário com o padrão observado de pagamento em dólar.",
@@ -483,7 +535,7 @@
   },
   {
    "titulo": "Início com valor real de bolsa",
-   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 82 passaram por bolsa de pesquisa ou extensão."
+   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 83 passaram por bolsa de pesquisa ou extensão."
   },
   {
    "titulo": "Bolsa de projeto, não iniciação científica comum",
@@ -547,11 +599,11 @@
   },
   {
    "via": "Pesquisa — IC/FAPES/CAPES",
-   "n": 38
+   "n": 39
   },
   {
    "via": "Ensino — monitoria",
-   "n": 34
+   "n": 35
   },
   {
    "via": "Empresa júnior — Morpheus",
@@ -567,7 +619,7 @@
     },
     {
      "nome": "Pesquisa (IC/FAPES)",
-     "n": 19
+     "n": 20
     },
     {
      "nome": "Ensino (monitoria)",
@@ -579,7 +631,7 @@
     },
     {
      "nome": "Não detectada no LinkedIn",
-     "n": 90
+     "n": 89
     }
    ],
    [
@@ -608,7 +660,7 @@
     {
      "de": "Não detectada no LinkedIn",
      "para": "Software",
-     "n": 81
+     "n": 80
     },
     {
      "de": "Extensão (IFES)",
@@ -618,7 +670,7 @@
     {
      "de": "Pesquisa (IC/FAPES)",
      "para": "Software",
-     "n": 18
+     "n": 19
     },
     {
      "de": "Extensão (IFES)",

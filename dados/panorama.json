@@ -14,7 +14,7 @@
   },
   {
    "instituicao": "IFES · estágio",
-   "n": 19
+   "n": 20
   },
   {
    "instituicao": "Morpheus Jr. (empresa júnior)",
@@ -64,7 +64,7 @@
   {
    "familia": "fora",
    "nome": "Acadêmico e outros",
-   "n": 47
+   "n": 48
   }
  ],
  "areas": [
@@ -102,7 +102,7 @@
    "area": "academico",
    "nome": "Acadêmico",
    "familia": "fora",
-   "n": 47
+   "n": 48
   },
   {
    "area": "frontend",
@@ -1220,8 +1220,22 @@
    "inicio_carreira": "2016-11",
    "anos_de_carreira": 10.0,
    "em_tech": true,
-   "n_experiencias": 6,
+   "n_experiencias": 7,
    "experiencias": [
+    {
+     "cargo": "Bolsista de Iniciação Tecnológica (PIBITI)",
+     "empregador": "IFES · estágio",
+     "tipo": "Bolsa",
+     "de": "2016-01",
+     "ate": "2016-12",
+     "em_curso": false,
+     "de_extenso": "jan/2016",
+     "ate_extenso": "dez/2016",
+     "duracao": "11m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
     {
      "cargo": "Full Stack Developer",
      "empregador": "Autônomo",

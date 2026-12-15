@@ -49,6 +49,9 @@ FUNCAO_LEGIVEL = {
 #: vem primeiro porque é a maior.
 BOLSA_FAPES, BOLSA_ANO = 800, 2018
 
+#: Grafia de exibição dos financiadores como o Horizon os escreve.
+_FINANCIADOR = {"Fapes": "FAPES", "Ifes": "Ifes", "CNPq": "CNPq"}
+
 #: REFERÊNCIAS EXTERNAS documentadas. Ficam aqui, com a fonte ao lado, e não dentro do
 #: componente: número escrito em página é número que ninguém sabe de onde veio, e o FR-002
 #: proíbe. Constante nomeada com fonte citada é o padrão da casa para valor documentado que
@@ -100,6 +103,11 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
     # O "renda de hoje sobre a bolsa" é dos BOLSISTAS FAPES (o rótulo diz isso), não da coorte inteira:
     # com 50 egressos as duas medianas davam o mesmo múltiplo por coincidência; com a coorte maior, não.
     fapes_desfecho = dados.ler("fapes_fomento")["desfecho"]
+    # Iniciação científica segundo o Horizon (SigPesq): só contagem, ver pipeline/horizon_ic.py.
+    ic = dados.ler("bolsas_ic_horizon")
+    ic_fapes = ic["fapes_ic"]["egressos_bolsa_concluida_ou_vigente"]
+    ic_por_financiador = " · ".join(f"{_FINANCIADOR.get(f, f)} {n}"
+                                    for f, n in ic["por_financiador_remunerada"].items())
 
     kpi, imp = cons["kpi"], an["impacto"]
     n_coorte = an["genero"]["n_total"]
@@ -146,8 +154,22 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
             {"valor": f'{n_coorte}/{n_coorte}', "rotulo": "seguem em tecnologia"},
             {"valor": f'~{round(fapes_desfecho["mediana_hoje"] / round(BOLSA_FAPES * ipca[str(BOLSA_ANO)]))}×',
              "rotulo": f'a renda de hoje sobre a bolsa da época — {gen["fapes"]["total"]} '
-                       'egressos vieram de bolsa FAPES, e todos seguem em tecnologia'},
+                       'egressos vieram de bolsa FAPES de projeto, e todos seguem em tecnologia '
+                       f'(outros {ic_fapes} tiveram bolsa FAPES de iniciação científica)'},
+            # No FIM da lista: a página lê alguns indicadores pela posição.
+            {"valor": f'{ic["n_com_ic"]}/{n_coorte}',
+             "rotulo": f'fizeram iniciação científica (Horizon/SigPesq) — '
+                       f'{ic["n_com_bolsa_remunerada"]} com bolsa remunerada ({ic_por_financiador}); '
+                       f'{ic["em_tech"]}/{ic["n_com_ic"]} seguem em tecnologia'},
         ],
+        # O fomento FAPES por duas vias, sem dupla contagem (horizon_ic confere a sobreposição).
+        "fomento_fapes": {
+            "via_projeto": gen["fapes"]["total"],
+            "via_iniciacao_cientifica": ic_fapes,
+            "sobreposicao": ic["fapes_ic"]["sobreposicao_com_fomento_de_projeto"],
+            "total": gen["fapes"]["total"] + ic_fapes
+                     - ic["fapes_ic"]["sobreposicao_com_fomento_de_projeto"],
+        },
         # A bolsa em poder de compra de HOJE. Sem isso, comparar R$ 800 de 2018 com a renda
         # de agora embute a inflação do período na conclusão.
         "bolsa": {
@@ -161,6 +183,18 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                     BOLSA_EXTENSAO["valor"] * ipca[str(BOLSA_EXTENSAO["de"])]),
             },
             "ict_hoje": ICT_HOJE,
+            # Os valores de iniciação científica que o Horizon documenta (modal por programa e
+            # financiador na base inteira do Ifes). Referência, não entra na série salarial.
+            "iniciacao_cientifica": {
+                "fonte": ic["fonte"],
+                "n_com_ic": ic["n_com_ic"],
+                "valores": [
+                    {**v, "financiador": _FINANCIADOR.get(v["financiador"], v["financiador"]),
+                     "valor_mensal": round(v["valor_mensal"])}
+                    for v in ic["valores_documentados"]
+                    if v["programa"] in ("PIBIC", "PIBITI")
+                ],
+            },
         },
         "premio_e_artefato":
             "O prêmio internacional é ARTEFATO do método: os dois grupos são precificados na "

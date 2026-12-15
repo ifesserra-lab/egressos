@@ -1156,7 +1156,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "comecou_com_bolsa": true,
    "jornada": [
     {
      "cargo": "Tech Lead",
@@ -1240,6 +1240,16 @@
       "Node",
       "Xamarin"
      ]
+    },
+    {
+     "cargo": "Bolsista de Iniciação Tecnológica (PIBITI)",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2016-01",
+     "fim": "2016-12",
+     "duracao": "1 ano",
+     "local": "Serra, ES",
+     "area": "academico"
     }
    ]
   },

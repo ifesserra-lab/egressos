@@ -45,6 +45,7 @@ import gen_perfis
 import gen_trajetoria
 import gen_vitrine
 import genero
+import horizon_ic
 import ibge_series
 import mapa_base
 import so_benchmarks
@@ -85,6 +86,7 @@ ETAPAS = [
     ("Série salarial",            compute_all.executar),
     ("Extensão SRC/IFES",         src_extensao.executar),
     ("Fomento FAPES",             fapes_fomento.executar),
+    ("Iniciação científica (Horizon)", horizon_ic.executar),
     ("Análise",                   analise.executar),
     # Depois da análise: a vitrine nomeada e a faixa por cargo saem do cruzamento dela com o
     # consolidado. Dois arquivos, contratos diferentes — ver o docstring de gen_perfis.py.

@@ -48,6 +48,7 @@ SAFE = [
     ("codigofonte_2026.json",  "Benchmark de mercado 2026","Faixas salariais por senioridade (Pesquisa Código Fonte)."),
     ("codigofonte_historico.json","Benchmark histórico",   "Média salarial por senioridade, série histórica."),
     ("fapes_fomento.json",     "Fomento FAPES",            "Fomento de bolsas FAPES (agregado)."),
+    ("bolsas_ic_horizon.json", "Iniciação científica (Horizon)", "Quantos egressos passaram por iniciação científica segundo o Horizon (SigPesq/Ifes): com bolsa remunerada ou não, por financiador (FAPES, Ifes, CNPq) e programa (PIBIC, PIBITI, PIVIC...), e os valores mensais documentados. Só contagens — sem nome, id ou rótulo."),
     ("empresas_porte.json",    "Empresas — classificação", "Por empresa: porte/origem/setor estimados + dados VERIFICADOS do LinkedIn (headcount, sede, setor, vagas), porte_real e setor_real. Dado público de empresa."),
     ("empresas_linkedin_data.json","Empresas — dados LinkedIn","Coleta bruta por empresa via browser-use: nome oficial, tamanho, sede, setor, site, fundação, especialidades, vagas."),
     ("empresas_aliases.json",  "Empresas — nomes canônicos","Agrupamento de variantes de nome (aliases) + contagem de egressos atuais por empresa."),
@@ -55,7 +56,7 @@ SAFE = [
 ]
 # código publicado (sanitizado)
 CODE_FILES = ["build_report.py","ibge_series.py","so_benchmarks.py","compute_all.py","analise.py",
-              "genero.py","fapes_fomento.py","src_extensao.py","gen_panorama.py","gen_impacto.py",
+              "genero.py","fapes_fomento.py","horizon_ic.py","src_extensao.py","gen_panorama.py","gen_impacto.py",
               "mapa_base.py","gen_perfis.py","gen_vitrine.py","gen_curadoria.py","gen_trajetoria.py","gen_api.py",
               "gen_dados_abertos.py","gen_cursos.py",
               "norm_empresas.py","enrich_empresas.py","classify_empresas.py",
@@ -145,6 +146,11 @@ FIELDS = {
  "codigofonte_2026.json": "Faixas salariais por senioridade no mercado BR (Pesquisa Código Fonte 2026).",
  "codigofonte_historico.json": "Média salarial por senioridade, série histórica (Código Fonte).",
  "fapes_fomento.json": "Fomento de bolsas FAPES recebido pela coorte (valores agregados).",
+ "bolsas_ic_horizon.json": "Objeto agregado: `n_coorte`, `n_com_ic`, `n_com_bolsa_remunerada`, "
+   "`n_so_voluntaria_ou_cancelada`, `em_tech`, `por_financiador_remunerada` e `por_programa` (pessoas, "
+   "não bolsas), `fapes_ic` (via IC do fomento FAPES e sobreposição com o de projeto), "
+   "`homonimos_descartados`, `valores_documentados[]` (`programa`, `financiador`, `valor_mensal` modal, "
+   "`n_bolsas` na base inteira do Ifes). Fonte: Horizon, dados abertos (CC BY 4.0).",
  "empresas_porte.json": "Objeto `{nomeEmpresa: {...}}`. Campos: `porte`/`origem`/`setor`/`funcionarios` "
    "(estimativa por nome, Mistral) + VERIFICADOS do LinkedIn quando houver: `nome_oficial`, "
    "`headcount_linkedin` (faixa de funcionários), `hq_local` (sede), `industry_linkedin` (setor LinkedIn), "
@@ -353,6 +359,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
      "analise.py": "clusters, sankey, gênero, empresas, trilha, internacionalização → analise.json",
      "genero.py": "inferência de gênero OFFLINE (gender-guesser + heurística PT-BR) → genero_map (privado)",
      "fapes_fomento.py": "agrega fomento de bolsas FAPES → fapes_fomento.json",
+     "horizon_ic.py": "cruza a coorte com as orientações com bolsa do Horizon (SigPesq) e agrega → bolsas_ic_horizon.json (só contagens)",
      "src_extensao.py": "cruza egressos × base oficial de extensão SRC/IFES (privado, por nome)",
      "gen_impacto.py": "monta o dataset do painel de impacto: indicadores, renda por experiência, dispersão, fluxo de formação, referência nacional, empresas, gênero e extensão. Projeção do consolidado + análise; quem mostra é a página em Astro",
      "gen_panorama.py": "monta o panorama anonimizado da coorte (A–AX): rótulo no lugar do nome, empregador como categoria, cidade reduzida a modalidade. A anonimização em si vive em egressos_core.panorama, com teste de vazamento",

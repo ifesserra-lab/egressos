@@ -1,0 +1,91 @@
+{
+ "fonte": "Horizon — dados abertos do Ifes (SigPesq), orientações com bolsa",
+ "url": "https://ifesserra-lab.github.io/horizon/download/",
+ "ingestao_horizon": "12/12/2026, 17:00",
+ "regra_de_cruzamento": "por nome, contra o cadastro de egressos; homônimos descartados à mão",
+ "privacidade": "Só contagens. Sem nome, id ou rótulo: o Horizon é público e nomeado, e o rótulo carrega renda estimada.",
+ "n_coorte": 167,
+ "n_com_ic": 23,
+ "n_com_bolsa_remunerada": 10,
+ "n_so_voluntaria_ou_cancelada": 13,
+ "em_tech": 23,
+ "por_financiador_remunerada": {
+  "Fapes": 5,
+  "Ifes": 4,
+  "CNPq": 2
+ },
+ "por_programa": {
+  "PIBIC": 12,
+  "PIVIC": 9,
+  "PIBITI": 4,
+  "PIBIC-JR": 1
+ },
+ "fapes_ic": {
+  "egressos_bolsa_concluida_ou_vigente": 5,
+  "egressos_so_cancelada": 2,
+  "sobreposicao_com_fomento_de_projeto": 0
+ },
+ "homonimos_descartados": 1,
+ "valores_documentados": [
+  {
+   "programa": "PIBIC",
+   "financiador": "Fapes",
+   "valor_mensal": 900.0,
+   "n_bolsas": 79
+  },
+  {
+   "programa": "PIBIC",
+   "financiador": "Ifes",
+   "valor_mensal": 700.0,
+   "n_bolsas": 79
+  },
+  {
+   "programa": "PIBITI",
+   "financiador": "Fapes",
+   "valor_mensal": 900.0,
+   "n_bolsas": 57
+  },
+  {
+   "programa": "PIBIC-JR",
+   "financiador": "Ifes",
+   "valor_mensal": 300.0,
+   "n_bolsas": 49
+  },
+  {
+   "programa": "PIBIC",
+   "financiador": "CNPq",
+   "valor_mensal": 700.0,
+   "n_bolsas": 38
+  },
+  {
+   "programa": "PIBIC-JR",
+   "financiador": "CNPq",
+   "valor_mensal": 300.0,
+   "n_bolsas": 36
+  },
+  {
+   "programa": "PIBITI",
+   "financiador": "Ifes",
+   "valor_mensal": 700.0,
+   "n_bolsas": 29
+  },
+  {
+   "programa": "Propós",
+   "financiador": "Ifes",
+   "valor_mensal": 1008.0,
+   "n_bolsas": 15
+  },
+  {
+   "programa": "PIBIC-AF",
+   "financiador": "CNPq",
+   "valor_mensal": 700.0,
+   "n_bolsas": 14
+  },
+  {
+   "programa": "PIBITI",
+   "financiador": "CNPq",
+   "valor_mensal": 700.0,
+   "n_bolsas": 14
+  }
+ ]
+}

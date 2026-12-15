@@ -10,7 +10,7 @@
   "bigtech": 15,
   "lideranca": 16,
   "da_extensao": 44,
-  "da_pesquisa": 19
+  "da_pesquisa": 20
  },
  "perfis": [
   {
@@ -361,6 +361,19 @@
      ],
      "bolsa": false,
      "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Bolsista de Iniciação Tecnológica (PIBITI)",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "de": "2016-01",
+     "ate": "2016-12",
+     "duracao": "1 ano",
+     "local": "Serra, ES",
+     "descricao": "Iniciação tecnológica PIBITI, bolsa Ifes, concluída. Fonte: Horizon (SigPesq).",
+     "skills": [],
+     "bolsa": true,
+     "fonte_bolsa": "Ifes"
     }
    ],
    "porte_do_empregador": "Startup",

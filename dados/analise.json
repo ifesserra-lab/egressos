@@ -622,11 +622,11 @@
    "curso": "bsi",
    "anos": 7.9,
    "n_empresas": 4,
-   "n_exp": 6,
+   "n_exp": 7,
    "trilha": 0,
    "em_tech": 1,
    "exterior": 1,
-   "bolsa_ini": 0,
+   "bolsa_ini": 1,
    "lideranca": 1,
    "area_atual": "backend",
    "origem": "intl",
@@ -3310,7 +3310,7 @@
   "trilha_dados": 21,
   "em_tech": 167,
   "exterior": 7,
-  "comecou_bolsa": 117,
+  "comecou_bolsa": 118,
   "tem_lideranca": 27,
   "anos_medio": 5.3,
   "empresas_media": 3.7,
@@ -4201,8 +4201,8 @@
   "premio_intl_pct": 50,
   "retencao_tech": "167/167",
   "origem": {
-   "monitoria_ensino": 34,
-   "pesquisa_ic_fapes": 38,
+   "monitoria_ensino": 35,
+   "pesquisa_ic_fapes": 39,
    "extensao_leds": 44,
    "empresa_junior_morpheus": 13
   },
@@ -4265,7 +4265,7 @@
    },
    {
     "nome": "Pesquisa (IC/FAPES)",
-    "n": 19
+    "n": 20
    },
    {
     "nome": "Ensino (monitoria)",
@@ -4277,7 +4277,7 @@
    },
    {
     "nome": "Não detectada no LinkedIn",
-    "n": 90
+    "n": 89
    }
   ],
   "trilhas": [
@@ -4304,7 +4304,7 @@
    {
     "de": "Não detectada no LinkedIn",
     "para": "Software",
-    "n": 81
+    "n": 80
    },
    {
     "de": "Extensão (IFES)",
@@ -4314,7 +4314,7 @@
    {
     "de": "Pesquisa (IC/FAPES)",
     "para": "Software",
-    "n": 18
+    "n": 19
    },
    {
     "de": "Extensão (IFES)",
