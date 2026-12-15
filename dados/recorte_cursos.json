@@ -8,16 +8,16 @@
    "curso": "bsi",
    "nome_curso": "Sistemas de Informação",
    "contagens": {
-    "formandos_na_fila": 212,
-    "processados_pela_coleta": 209,
-    "confirmados_pela_coleta": 206,
+    "formandos_na_fila": 213,
+    "processados_pela_coleta": 210,
+    "confirmados_pela_coleta": 207,
     "confirmados_a_mao": 32,
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 167,
+    "no_estudo_original": 168,
     "so_na_coleta": 90,
-    "identificados": 257
+    "identificados": 258
    },
    "cargos": [
     {
@@ -603,6 +603,10 @@
      "n": 1
     },
     {
+     "texto": "Estagiário",
+     "n": 1
+    },
+    {
      "texto": "Software Analyst Junior",
      "n": 1
     },
@@ -799,17 +803,17 @@
    ],
    "cobertura": {
     "cargo": {
-     "com": 218,
-     "de": 257
+     "com": 219,
+     "de": 258
     },
     "cargo_da_trajetoria": 20,
     "empresa": {
-     "com": 218,
-     "de": 257
+     "com": 219,
+     "de": 258
     },
     "jornada": {
-     "com": 197,
-     "de": 206
+     "com": 198,
+     "de": 207
     }
    },
    "vitrine": [
@@ -2847,6 +2851,39 @@
        "empresa": "Vital Engenharia Ambiental",
        "tipo": "Aprendiz",
        "duracao": "1 ano 5 meses"
+      }
+     ]
+    },
+    {
+     "nome": "Eduardo Pitanga Loureiro",
+     "monograma": "EL",
+     "cargo": "Estagiário",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "local": "Serra, Espírito Santo, Brazil",
+     "linkedin": "https://www.linkedin.com/in/eduardo-pitanga-loureiro/",
+     "jornada": [
+      {
+       "cargo": "Estagiário",
+       "empresa": "Vixteam Consultoria & Sistemas",
+       "inicio": "2024-06",
+       "duracao": "2 anos 7 meses",
+       "local": "Vitória, Espírito Santo, Brazil"
+      },
+      {
+       "cargo": "Estagiário",
+       "empresa": "Alimentos Trigomais",
+       "inicio": "2023-05",
+       "fim": "2024-05",
+       "duracao": "1 ano 1 mês",
+       "local": "Serra, Espírito Santo, Brazil"
+      },
+      {
+       "cargo": "Instrutor de Ensino",
+       "empresa": "CNA Idiomas | Oficial",
+       "inicio": "2022-02",
+       "fim": "2022-12",
+       "duracao": "11 meses",
+       "local": "Vitória, Espírito Santo, Brazil"
       }
      ]
     },
@@ -9722,14 +9759,14 @@
     }
    ],
    "cargos_no_tempo": {
-    "pessoas": 197,
-    "cargos_distintos": 502,
+    "pessoas": 198,
+    "cargos_distintos": 503,
     "cargos": [
      {
       "texto": "Estagiário",
-      "ocuparam": 31,
+      "ocuparam": 32,
       "primeiro": 23,
-      "atual": 1
+      "atual": 2
      },
      {
       "texto": "Desenvolvedor de software",
@@ -12180,6 +12217,12 @@
       "atual": 0
      },
      {
+      "texto": "Instrutor de Ensino",
+      "ocuparam": 1,
+      "primeiro": 1,
+      "atual": 0
+     },
+     {
       "texto": "Inteligência de mercado",
       "ocuparam": 1,
       "primeiro": 1,
@@ -13955,6 +13998,26 @@
        {
         "ano": null,
         "cargo": "IA Builder",
+        "em_curso": true
+       }
+      ]
+     },
+     {
+      "nome": "Eduardo Pitanga Loureiro",
+      "passos": [
+       {
+        "ano": "2022",
+        "cargo": "Instrutor de Ensino",
+        "em_curso": false
+       },
+       {
+        "ano": "2023",
+        "cargo": "Estagiário",
+        "em_curso": false
+       },
+       {
+        "ano": "2024",
+        "cargo": "Estagiário",
         "em_curso": true
        }
       ]
@@ -18313,13 +18376,13 @@
      "hoje": 3
     },
     {
-     "texto": "Code n'App",
+     "texto": "Vixteam Consultoria & Sistemas",
      "pessoas": 6,
-     "hoje": 2
+     "hoje": 3
     },
     {
-     "texto": "Vixteam Consultoria & Sistemas",
-     "pessoas": 5,
+     "texto": "Code n'App",
+     "pessoas": 6,
      "hoje": 2
     },
     {
@@ -18634,6 +18697,11 @@
     },
     {
      "texto": "AGIFES",
+     "pessoas": 2,
+     "hoje": 0
+    },
+    {
+     "texto": "Alimentos Trigomais",
      "pessoas": 2,
      "hoje": 0
     },
@@ -19393,11 +19461,6 @@
      "hoje": 0
     },
     {
-     "texto": "Alimentos Trigomais",
-     "pessoas": 1,
-     "hoje": 0
-    },
-    {
      "texto": "Alta Rail Technology",
      "pessoas": 1,
      "hoje": 0
@@ -19474,6 +19537,11 @@
     },
     {
      "texto": "CLI - Gestão fiscal e tributária, Gestão de APIs e Integração de dados",
+     "pessoas": 1,
+     "hoje": 0
+    },
+    {
+     "texto": "CNA Idiomas | Oficial",
      "pessoas": 1,
      "hoje": 0
     },
@@ -20360,14 +20428,14 @@
    "contagens": {
     "formandos_na_fila": 118,
     "processados_pela_coleta": 116,
-    "confirmados_pela_coleta": 105,
+    "confirmados_pela_coleta": 104,
     "confirmados_a_mao": 25,
     "aguardando_conferencia": 2,
-    "nao_identificados": 9,
+    "nao_identificados": 10,
     "falhou_a_rodada": 0,
     "no_estudo_original": 0,
-    "so_na_coleta": 105,
-    "identificados": 105
+    "so_na_coleta": 104,
+    "identificados": 104
    },
    "cargos": [
     {
@@ -20380,10 +20448,6 @@
     },
     {
      "texto": "Sócio",
-     "n": 2
-    },
-    {
-     "texto": "Estagiário",
      "n": 2
     },
     {
@@ -20417,6 +20481,10 @@
     {
      "texto": "Engenheiro de Controle e Automação Sr",
      "n": 1
+    },
+    {
+     "texto": "Desenvolvedor",
+     "n": 1
     }
    ],
    "cargos_todos": [
@@ -20430,10 +20498,6 @@
     },
     {
      "texto": "Sócio",
-     "n": 2
-    },
-    {
-     "texto": "Estagiário",
      "n": 2
     },
     {
@@ -20534,6 +20598,10 @@
     },
     {
      "texto": "Analista Operacional Pleno",
+     "n": 1
+    },
+    {
+     "texto": "Estagiário",
      "n": 1
     },
     {
@@ -20803,10 +20871,6 @@
      "n": 2
     },
     {
-     "texto": "Vixteam Consultoria & Sistemas",
-     "n": 2
-    },
-    {
      "texto": "Transpetro - Petrobras Transporte S. A.",
      "n": 2
     },
@@ -20817,21 +20881,25 @@
     {
      "texto": "NTT DATA Europe & Latam",
      "n": 1
+    },
+    {
+     "texto": "TSA Tecnologia de Sistemas de Automação SA",
+     "n": 1
     }
    ],
    "cobertura": {
     "cargo": {
-     "com": 97,
-     "de": 105
+     "com": 96,
+     "de": 104
     },
     "cargo_da_trajetoria": 30,
     "empresa": {
-     "com": 94,
-     "de": 105
+     "com": 93,
+     "de": 104
     },
     "jornada": {
-     "com": 99,
-     "de": 105
+     "com": 98,
+     "de": 104
     }
    },
    "vitrine": [
@@ -21972,42 +22040,6 @@
        "inicio": "2015-03",
        "fim": "2016-01",
        "duracao": "11 meses"
-      }
-     ]
-    },
-    {
-     "nome": "Eduardo Lemos Loureiro",
-     "monograma": "EL",
-     "cargo": "Estagiário",
-     "empresa": "Vixteam Consultoria & Sistemas",
-     "local": "Serra, Espírito Santo, Brazil",
-     "linkedin": "https://www.linkedin.com/in/eduardo-pitanga-loureiro/",
-     "jornada": [
-      {
-       "cargo": "Estagiário",
-       "empresa": "Vixteam Consultoria & Sistemas",
-       "tipo": "Internship",
-       "inicio": "2024-06",
-       "duracao": "2 anos 5 meses",
-       "local": "Vitória, Espírito Santo, Brazil · Hybrid"
-      },
-      {
-       "cargo": "Estagiário",
-       "empresa": "Alimentos Trigomais",
-       "tipo": "Internship",
-       "inicio": "2023-05",
-       "fim": "2024-05",
-       "duracao": "1 ano 1 mês",
-       "local": "Serra, Espírito Santo, Brazil · On-site"
-      },
-      {
-       "cargo": "Instrutor de Ensino",
-       "empresa": "CNA Idiomas | Oficial",
-       "tipo": "Full-time",
-       "inicio": "2022-02",
-       "fim": "2022-12",
-       "duracao": "11 meses",
-       "local": "Vitória, Espírito Santo, Brazil · Hybrid"
       }
      ]
     },
@@ -25688,8 +25720,8 @@
     }
    ],
    "cargos_no_tempo": {
-    "pessoas": 99,
-    "cargos_distintos": 355,
+    "pessoas": 98,
+    "cargos_distintos": 354,
     "cargos": [
      {
       "texto": "Estagiário de engenharia",
@@ -25705,9 +25737,9 @@
      },
      {
       "texto": "Estagiário",
-      "ocuparam": 9,
+      "ocuparam": 8,
       "primeiro": 5,
-      "atual": 2
+      "atual": 1
      },
      {
       "texto": "Técnico de automação",
@@ -27120,12 +27152,6 @@
       "atual": 0
      },
      {
-      "texto": "Instrutor de Ensino",
-      "ocuparam": 1,
-      "primeiro": 1,
-      "atual": 0
-     },
-     {
       "texto": "Instrutor de Robótica e Programação",
       "ocuparam": 1,
       "primeiro": 0,
@@ -28489,26 +28515,6 @@
        {
         "ano": "2023",
         "cargo": "Prof. Petrobras de Nível Técnico",
-        "em_curso": true
-       }
-      ]
-     },
-     {
-      "nome": "Eduardo Lemos Loureiro",
-      "passos": [
-       {
-        "ano": "2022",
-        "cargo": "Instrutor de Ensino",
-        "em_curso": false
-       },
-       {
-        "ano": "2023",
-        "cargo": "Estagiário",
-        "em_curso": false
-       },
-       {
-        "ano": "2024",
-        "cargo": "Estagiário",
         "em_curso": true
        }
       ]
@@ -30777,11 +30783,6 @@
      "hoje": 2
     },
     {
-     "texto": "Vixteam Consultoria & Sistemas",
-     "pessoas": 2,
-     "hoje": 2
-    },
-    {
      "texto": "Autoglass - Brasil",
      "pessoas": 2,
      "hoje": 1
@@ -31137,6 +31138,11 @@
      "hoje": 1
     },
     {
+     "texto": "Vixteam Consultoria & Sistemas",
+     "pessoas": 1,
+     "hoje": 1
+    },
+    {
      "texto": "Vortex Security",
      "pessoas": 1,
      "hoje": 1
@@ -31163,11 +31169,6 @@
     },
     {
      "texto": "Acta Engenharia Ltda",
-     "pessoas": 1,
-     "hoje": 0
-    },
-    {
-     "texto": "Alimentos Trigomais",
      "pessoas": 1,
      "hoje": 0
     },
@@ -31238,11 +31239,6 @@
     },
     {
      "texto": "CI&T",
-     "pessoas": 1,
-     "hoje": 0
-    },
-    {
-     "texto": "CNA Idiomas | Oficial",
      "pessoas": 1,
      "hoje": 0
     },

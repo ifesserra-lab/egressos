@@ -24,7 +24,7 @@ from __future__ import annotations
 import json
 import sys
 
-from egressos_core import analise, dados, deflator
+from egressos_core import analise, bolsa, dados, deflator
 from egressos_core.deflator import Competencia
 from egressos_core.paths import ROOT
 
@@ -55,6 +55,15 @@ def _outros_labs() -> dict | None:
         return None
 
 
+def _decisoes_bolsa() -> dict:
+    """As decisões humanas sobre os casos duvidosos de bolsa. Entrada inválida é ignorada COM aviso, e o aviso
+    aparece aqui, no build: decisão que não vale não pode sumir em silêncio."""
+    decisoes, avisos = bolsa.le_decisoes_de_bolsa(dados.ler("decisoes_bolsa"))
+    for aviso in avisos:
+        print(f"[aviso] decisoes_bolsa: {aviso}", file=sys.stderr)
+    return decisoes
+
+
 def insumos(*, hoje: Competencia) -> dict:
     """Tudo o que `analise.montar` precisa, já lido. É a metade "buscar o dado" da casca.
 
@@ -75,6 +84,7 @@ def insumos(*, hoje: Competencia) -> dict:
         "outros_labs": _outros_labs(),
         "cobertura": {chave: _linhas_de_levantamento(arquivo)
                       for chave, arquivo in ARQUIVOS_DE_COBERTURA.items()},
+        "decisoes_bolsa": _decisoes_bolsa(),
         "hoje": REFERENCIA_ANOS_CARREIRA,
         "ano_corrente": hoje.ano,
     }

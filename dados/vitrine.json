@@ -3,14 +3,14 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 167,
+  "n": 168,
   "exterior_hoje": 11,
   "ja_atuaram_fora": 16,
   "empresas": 131,
   "bigtech": 15,
   "lideranca": 16,
-  "da_extensao": 44,
-  "da_pesquisa": 20
+  "bolsistas": 46,
+  "com_formacao": 151
  },
  "perfis": [
   {
@@ -15458,6 +15458,71 @@
    "inicio_carreira": "2022-01"
   },
   {
+   "rotulo": "FL",
+   "nome": "Eduardo Pitanga Loureiro",
+   "monograma": "EL",
+   "tom": 172,
+   "curso": "bsi",
+   "cargo": "Estagiário",
+   "empresa": "Vixteam Consultoria & Sistemas",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Início de carreira",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Estagiário",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "de": "2024-06",
+     "ate": null,
+     "duracao": "2 anos 7 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Alimentos Trigomais",
+     "tipo": "Estágio",
+     "de": "2023-05",
+     "ate": "2024-05",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brazil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Instrutor de Ensino",
+     "empresa": "CNA Idiomas | Oficial",
+     "tipo": "Full-time",
+     "de": "2022-02",
+     "ate": "2022-12",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Média",
+   "setor_do_empregador": "consultoria/TI",
+   "origem_do_empregador": "Nacional",
+   "inicio_carreira": "2023-05"
+  },
+  {
    "rotulo": "BE",
    "nome": "Guilherme Gomes",
    "monograma": "GG",
@@ -16966,7 +17031,7 @@
     "ano": 2022,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 45,
+     "Vitória, ES": 46,
      "Armonk, NY": 1,
      "Nova York": 2,
      "Oeiras": 1,
@@ -16988,7 +17053,7 @@
      "Rio de Janeiro": 1,
      "Chile": 1
     },
-    "total": 137,
+    "total": 138,
     "sem": 5,
     "exterior": 13
    },
@@ -17006,7 +17071,7 @@
      "Santiago": 2,
      "Vila Velha, ES": 13,
      "São Paulo": 16,
-     "Serra, ES": 16,
+     "Serra, ES": 17,
      "Florianópolis": 4,
      "Buenos Aires": 1,
      "Curitiba": 4,
@@ -17020,7 +17085,7 @@
      "Cariacica, ES": 3,
      "Chile": 2
     },
-    "total": 152,
+    "total": 153,
     "sem": 5,
     "exterior": 15
    },
@@ -17033,7 +17098,7 @@
      "Nova York": 2,
      "Oeiras": 1,
      "São Paulo": 18,
-     "Vitória, ES": 59,
+     "Vitória, ES": 60,
      "Santiago": 1,
      "Vila Velha, ES": 12,
      "Serra, ES": 17,
@@ -17051,7 +17116,7 @@
      "Porto": 1,
      "Chile": 2
     },
-    "total": 158,
+    "total": 159,
     "sem": 5,
     "exterior": 15
    },
@@ -17064,7 +17129,7 @@
      "Vila Velha, ES": 17,
      "Nova York": 2,
      "Oeiras": 1,
-     "Vitória, ES": 55,
+     "Vitória, ES": 56,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 17,
@@ -17081,7 +17146,7 @@
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 156,
+    "total": 157,
     "sem": 8,
     "exterior": 13
    },
@@ -17094,7 +17159,7 @@
      "Vila Velha, ES": 16,
      "Nova York": 2,
      "Oeiras": 1,
-     "Vitória, ES": 58,
+     "Vitória, ES": 59,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 15,
@@ -17112,7 +17177,7 @@
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 153,
+    "total": 154,
     "sem": 11,
     "exterior": 15
    }
@@ -19584,13 +19649,13 @@
   },
   {
    "porte": "Média nacional",
-   "n": 14
+   "n": 15
   }
  ],
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 120
+   "n": 121
   },
   {
    "setor": "Produto / scale-up / startup",
@@ -19628,7 +19693,7 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 107
+   "n": 108
   },
   {
    "regiao": "Remoto / não-declarado",

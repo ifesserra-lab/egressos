@@ -152,7 +152,7 @@
   },
   {
    "ano": 2023,
-   "n": 148,
+   "n": 149,
    "med_real": 5784,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -165,7 +165,7 @@
   },
   {
    "ano": 2024,
-   "n": 151,
+   "n": 152,
    "med_real": 7972,
    "med_nominal": 7289,
    "sm_ano": 1412.0,
@@ -178,7 +178,7 @@
   },
   {
    "ano": 2025,
-   "n": 152,
+   "n": 153,
    "med_real": 11118,
    "med_nominal": 10675,
    "sm_ano": 1518.0,
@@ -191,16 +191,16 @@
   },
   {
    "ano": 2026,
-   "n": 148,
-   "med_real": 11554,
-   "med_nominal": 11554,
+   "n": 149,
+   "med_real": 11589,
+   "med_nominal": 11589,
    "sm_ano": 1621.0,
-   "em_sm": 7.13,
-   "acima_sm_nominal": 9933,
-   "p25_sm": 4.84,
-   "p75_sm": 10.97,
+   "em_sm": 7.15,
+   "acima_sm_nominal": 9968,
+   "p25_sm": 4.86,
+   "p75_sm": 10.76,
    "usd": 2232,
-   "acima_usd": 1919
+   "acima_usd": 1920
   }
  ],
  "bolsa": {
@@ -209,7 +209,7 @@
   "em_sm": 0.8385744234800838,
   "sm_do_ano": 954.0,
   "abaixo_do_piso": 154,
-  "acima_do_piso_hoje": 9933,
+  "acima_do_piso_hoje": 9968,
   "fonte": "Bolsa nível VI, projeto Prodest/FAPES (valor documentado)"
  },
  "trajetoria": [
@@ -376,45 +376,45 @@
   {
    "ano": 2026,
    "exp": 6,
-   "fx": 5.1772,
+   "fx": 5.1928,
    "n": 14,
    "empresa": "Empresa internacional",
-   "p25": 10175,
-   "med": 14880,
-   "p75": 18424,
+   "p25": 10206,
+   "med": 14925,
+   "p75": 18480,
    "mkt": null,
-   "real": 14880,
+   "real": 14925,
    "usd": 2874,
    "ex": true,
    "bolsa": false,
-   "sm": 9.18
+   "sm": 9.21
   }
  ],
  "trajetoria_indicadores": {
   "anos": 13,
-  "mult": 37.2,
-  "mult_real": 18.190709046454767,
-  "cagr_pct": 25.00043081516172,
-  "anos_para_dobrar": 2.772540944132772
+  "mult": 37.3125,
+  "mult_real": 18.24572127139364,
+  "cagr_pct": 25.029469190238075,
+  "anos_para_dobrar": 2.7693243324164647
  },
  "trajetoria_extremos": {
   "inicio_brl": 400,
-  "fim_brl": 14880,
+  "fim_brl": 14925,
   "de": 2013,
   "ate": 2026
  },
  "trajetoria_coorte": [
-  2637,
-  2637,
-  2637,
-  2637,
-  2637,
-  4470,
-  5536,
-  7779,
-  10414,
-  11983,
-  12896
+  2632,
+  2632,
+  2632,
+  2632,
+  2632,
+  4472,
+  5538,
+  7780,
+  10419,
+  11994,
+  12904
  ],
  "salario_minimo": {
   "nominal_pct": 160.61093247588425,
@@ -642,7 +642,7 @@
   },
   {
    "rotulo": "Sênior BR (Código Fonte)",
-   "usd": 2822,
+   "usd": 2813,
    "papel": "referencia"
   },
   {
@@ -694,12 +694,12 @@
   },
   {
    "rotulo": "Brasil — Stack Overflow (2 a 6 anos)",
-   "brl": 9603.706,
+   "brl": 9632.644,
    "papel": "referencia"
   },
   {
    "rotulo": "Egressos IFES (mediana do coorte)",
-   "brl": 11554,
+   "brl": 11589,
    "papel": "coorte"
   },
   {
@@ -714,17 +714,17 @@
   },
   {
    "rotulo": "Mediana global — Stack Overflow",
-   "brl": 23525.1968,
+   "brl": 23596.0832,
    "papel": "referencia"
   },
   {
    "rotulo": "Brasileiro pago em US$ — Stack Overflow *",
-   "brl": 42282.1924,
+   "brl": 42409.5976,
    "papel": "cenario"
   },
   {
    "rotulo": "Estados Unidos — Stack Overflow",
-   "brl": 51772.0,
+   "brl": 51928.0,
    "papel": "referencia"
   }
  ],
@@ -732,8 +732,8 @@
   "global_usd": 4544,
   "eua_usd": 10000,
   "egressos_usd": 2232,
-  "egressos_brl": 11554,
-  "egressos_em_sm": 7.13,
+  "egressos_brl": 11589,
+  "egressos_em_sm": 7.15,
   "pct_do_global": 49,
   "pct_dos_eua": 22,
   "faixa_de_experiencia": "2 a 6 anos"
@@ -749,7 +749,7 @@
  "por_origem_do_empregador": [
   {
    "senioridade": "Júnior",
-   "nacional": 47,
+   "nacional": 48,
    "internacional": 0
   },
   {
@@ -770,7 +770,7 @@
  ],
  "internacional": {
   "hoje": 17,
-  "total": 167,
+  "total": 168,
   "senior_ou_acima": 14
  },
  "fontes": {
@@ -794,11 +794,11 @@
   },
   {
    "faixa": "6–9×",
-   "n": 35
+   "n": 34
   },
   {
    "faixa": "9–12×",
-   "n": 8
+   "n": 9
   },
   {
    "faixa": "12–15×",
@@ -854,8 +854,8 @@
   "por_que_e_artefato": "Os dois grupos são precificados na MESMA tabela brasileira: o modelo estima cada egresso pela mediana de mercado da faixa de experiência dele, e não sabe em que moeda ele recebe. O prêmio que sobra é resíduo de composição, não diferença de remuneração.",
   "cenario": {
    "usd_mes": 8167,
-   "brl_mes": 42282,
-   "em_sm": 26.1,
+   "brl_mes": 42410,
+   "em_sm": 26.2,
    "n_egressos": 17,
    "o_que_e": "Se os egressos com empregador internacional fossem pagos no padrão OBSERVADO de brasileiros que recebem em dólar."
   }

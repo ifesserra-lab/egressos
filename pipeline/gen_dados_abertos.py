@@ -43,6 +43,7 @@ SAFE = [
     ("vitrine.json",           "Onde estão os egressos (nomeado)","Os perfis NOMEADOS da vitrine — nome, cargo, empresa, lugar, trilha, nível e jornada —, as empresas com dado público verificado do LinkedIn (tamanho, sede, setor, vagas) e o mapa ano a ano. Página nomeada por decisão da coordenação; dado de nível LinkedIn, que a própria pessoa publica. NÃO contém renda por pessoa em nenhuma profundidade."),
     ("panorama.json",          "Panorama da coorte (anonimizado)","Uma linha por egresso, identificado só por rótulo (A–AX): cargo atual, empregador como categoria (nacional, internacional, setor público, autônomo ou instituição pública de fomento), modalidade de trabalho, anos de carreira e a jornada completa, posição por posição. Mais o salto de cada um, do ponto de partida à renda estimada de hoje. Nome, empresa privada e cidade NÃO estão aqui."),
     ("impacto.json",           "Painel de impacto na carreira","Tudo o que a página de entrada mostra, já calculado: indicadores de impacto, renda estimada por anos de experiência (faixa p25–p75 e mediana), dispersão por trilha e por origem do empregador, fluxo formação→trilha→destino, referência do mercado brasileiro (Código Fonte), empresas por região/setor/porte, gênero e extensão. Agregado — nenhum indivíduo identificável."),
+    ("marcos_de_carreira.json","Primeiro emprego por grupo de formação","Do início do curso ao primeiro emprego, por grupo (bolsa, formação sem bolsa, direto ao mercado): curva de Kaplan–Meier com intervalo de 95%, mediana, proporção já empregada na formatura, cobertura (quem tem o curso datado no perfil e por que os demais ficaram de fora) e as ressalvas. Agregado — nenhum indivíduo identificável; grupo pequeno aparece só como contagem."),
     ("trajetoria.json",        "Trajetória salarial, ano a ano","Tudo o que a página de trajetória mostra, já calculado: a série do coorte em R$, US$ e salários mínimos da época; uma trajetória individual anonimizada contra a mediana do coorte na mesma experiência; a régua internacional; e o recorte por moeda do contracheque, com a corroboração entre edições do survey. Anonimizado — nenhuma pessoa é identificável."),
     ("so_benchmarks.json",     "Benchmarks internacionais","Medianas salariais em US$/mês por país na faixa de experiência do coorte, mediana global, série por edição do survey e — o mais relevante — respondentes do Brasil separados pela MOEDA do contracheque (R$ x US$)."),
     ("codigofonte_2026.json",  "Benchmark de mercado 2026","Faixas salariais por senioridade (Pesquisa Código Fonte)."),
@@ -56,7 +57,7 @@ SAFE = [
 ]
 # código publicado (sanitizado)
 CODE_FILES = ["build_report.py","ibge_series.py","so_benchmarks.py","compute_all.py","analise.py",
-              "genero.py","fapes_fomento.py","horizon_ic.py","src_extensao.py","gen_panorama.py","gen_impacto.py",
+              "genero.py","fapes_fomento.py","horizon_ic.py","src_extensao.py","gen_panorama.py","gen_impacto.py","gen_marcos.py",
               "mapa_base.py","gen_perfis.py","gen_vitrine.py","gen_curadoria.py","gen_trajetoria.py","gen_api.py",
               "gen_dados_abertos.py","gen_cursos.py",
               "norm_empresas.py","enrich_empresas.py","classify_empresas.py",
@@ -117,6 +118,15 @@ FIELDS = {
    "derivado do dado; a página antiga o tinha cravado e recortava 13 experiências anteriores "
    "a 2012 sem avisar. `salto[]`: do ponto de partida à renda estimada de hoje, ordenado pelo "
    "multiplicador, com `salto_fora` dizendo quantos ficaram de fora e por quê.",
+ "marcos_de_carreira.json": "Objeto com os marcos de carreira por grupo. `corte`: mês de referência "
+   "(AAAA-MM). `limites`: n mínimo do grupo, célula mínima, mínimo em risco e método. `grupos[]`: "
+   "quantas pessoas há em cada grupo (o `pendente` só conta, não entra em comparação). "
+   "`ressalvas[]`: `codigo`, `titulo` e `texto` de cada ressalva. `primeiro_emprego`: `cobertura[]` "
+   "(do grupo, quantas têm o curso datado no perfil e quantas ficaram de fora, por motivo), "
+   "`por_grupo[]` (curva mensal de quem já chegou ao primeiro emprego, com IC 95%, mediana em meses, "
+   "censurados e quem já trabalhava antes do curso; grupo pequeno traz só `motivo` e `n`), "
+   "`na_formatura[]` (quantos já trabalhavam na formatura, com IC de Wilson) e "
+   "`efeito_minimo_detectavel_pp[]` (a menor diferença que o tamanho dos grupos permite distinguir).",
  "impacto.json": "Objeto com o que a página de entrada publica. `indicadores[]`: valor e "
    "rótulo de cada indicador de topo — o rótulo é parte do dado, porque o número sozinho fica "
    "sem unidade e sem ressalva. `por_experiencia[]`: por ano de carreira, `lo`/`hi` (p25–p75), "
@@ -361,6 +371,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
      "fapes_fomento.py": "agrega fomento de bolsas FAPES → fapes_fomento.json",
      "horizon_ic.py": "cruza a coorte com as orientações com bolsa do Horizon (SigPesq) e agrega → bolsas_ic_horizon.json (só contagens)",
      "src_extensao.py": "cruza egressos × base oficial de extensão SRC/IFES (privado, por nome)",
+     "gen_marcos.py": "monta o dataset dos marcos de carreira por grupo de formação: tempo do início do curso ao primeiro emprego (Kaplan–Meier), proporção empregada na formatura, cobertura e ressalvas. A conta vem de egressos_core.marcos; quem mostra é a página em Astro",
      "gen_impacto.py": "monta o dataset do painel de impacto: indicadores, renda por experiência, dispersão, fluxo de formação, referência nacional, empresas, gênero e extensão. Projeção do consolidado + análise; quem mostra é a página em Astro",
      "gen_panorama.py": "monta o panorama anonimizado da coorte (A–AX): rótulo no lugar do nome, empregador como categoria, cidade reduzida a modalidade. A anonimização em si vive em egressos_core.panorama, com teste de vazamento",
      "gen_perfis.py": "vitrine nomeada (sem renda) e faixa de renda por cargo (sem nome), em dois arquivos",

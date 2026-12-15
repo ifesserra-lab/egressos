@@ -2,8 +2,8 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 167,
-  "em_tech": 167,
+  "n": 168,
+  "em_tech": 168,
   "anos_media": 8.0,
   "anos_mediana": 7.9
  },
@@ -49,7 +49,7 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 654
+   "n": 656
   },
   {
    "familia": "dados",
@@ -64,7 +64,7 @@
   {
    "familia": "fora",
    "nome": "Acadêmico e outros",
-   "n": 48
+   "n": 49
   }
  ],
  "areas": [
@@ -72,7 +72,7 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 403
+   "n": 405
   },
   {
    "area": "backend",
@@ -102,7 +102,7 @@
    "area": "academico",
    "nome": "Acadêmico",
    "familia": "fora",
-   "n": 48
+   "n": 49
   },
   {
    "area": "frontend",
@@ -15226,167 +15226,224 @@
      "familia": "desenvolvimento"
     }
    ]
+  },
+  {
+   "rotulo": "FL",
+   "cargo_atual": "Estagiário",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2023-05",
+   "anos_de_carreira": 3.5,
+   "em_tech": true,
+   "n_experiencias": 3,
+   "experiencias": [
+    {
+     "cargo": "Instrutor de Ensino",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-02",
+     "ate": "2022-12",
+     "em_curso": false,
+     "de_extenso": "fev/2022",
+     "ate_extenso": "dez/2022",
+     "duracao": "10m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-05",
+     "ate": "2024-05",
+     "em_curso": false,
+     "de_extenso": "mai/2023",
+     "ate_extenso": "mai/2024",
+     "duracao": "1a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2024-06",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "jun/2024",
+     "ate_extenso": null,
+     "duracao": "2a 5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
   }
  ],
  "salto": [
   {
    "rotulo": "C",
    "inicio": 818,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 18.2,
    "trilha": "Dados"
   },
   {
    "rotulo": "N",
    "inicio": 1325,
-   "atual": 20478,
+   "atual": 20540,
    "multiplicador": 15.5,
    "trilha": "Dados"
   },
   {
    "rotulo": "U",
    "inicio": 1196,
-   "atual": 17505,
-   "multiplicador": 14.6,
+   "atual": 17558,
+   "multiplicador": 14.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DZ",
    "inicio": 1179,
-   "atual": 15755,
+   "atual": 15803,
    "multiplicador": 13.4,
    "trilha": "Dados"
   },
   {
    "rotulo": "E",
    "inicio": 1325,
-   "atual": 17505,
-   "multiplicador": 13.2,
+   "atual": 17558,
+   "multiplicador": 13.3,
    "trilha": "Dados"
   },
   {
    "rotulo": "O",
    "inicio": 1325,
-   "atual": 17505,
-   "multiplicador": 13.2,
+   "atual": 17558,
+   "multiplicador": 13.3,
    "trilha": "Software"
   },
   {
    "rotulo": "D",
    "inicio": 1210,
-   "atual": 15755,
-   "multiplicador": 13.0,
+   "atual": 15803,
+   "multiplicador": 13.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "V",
    "inicio": 1377,
-   "atual": 17505,
-   "multiplicador": 12.7,
+   "atual": 17558,
+   "multiplicador": 12.8,
    "trilha": "Software"
   },
   {
    "rotulo": "FG",
    "inicio": 1377,
-   "atual": 17155,
+   "atual": 17207,
    "multiplicador": 12.5,
    "trilha": "Software"
   },
   {
    "rotulo": "AF",
    "inicio": 1412,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 12.4,
    "trilha": "Software"
   },
   {
    "rotulo": "F",
    "inicio": 1325,
-   "atual": 14880,
-   "multiplicador": 11.2,
+   "atual": 14925,
+   "multiplicador": 11.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DH",
    "inicio": 1412,
-   "atual": 14880,
-   "multiplicador": 10.5,
+   "atual": 14925,
+   "multiplicador": 10.6,
    "trilha": "Software"
   },
   {
    "rotulo": "B",
    "inicio": 1210,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 10.4,
    "trilha": "Software"
   },
   {
    "rotulo": "I",
    "inicio": 1210,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 10.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DW",
    "inicio": 1562,
-   "atual": 15755,
+   "atual": 15803,
    "multiplicador": 10.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "A",
    "inicio": 1210,
-   "atual": 11554,
-   "multiplicador": 9.5,
+   "atual": 11589,
+   "multiplicador": 9.6,
    "trilha": "Software"
   },
   {
    "rotulo": "DI",
    "inicio": 1834,
-   "atual": 17505,
-   "multiplicador": 9.5,
-   "trilha": "Software"
-  },
-  {
-   "rotulo": "CD",
-   "inicio": 1767,
-   "atual": 15930,
-   "multiplicador": 9.0,
+   "atual": 17558,
+   "multiplicador": 9.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BJ",
    "inicio": 1412,
-   "atual": 12604,
-   "multiplicador": 8.9,
+   "atual": 12642,
+   "multiplicador": 9.0,
+   "trilha": "Software"
+  },
+  {
+   "rotulo": "CD",
+   "inicio": 1767,
+   "atual": 15978,
+   "multiplicador": 9.0,
    "trilha": "Software"
   },
   {
    "rotulo": "DE",
    "inicio": 1767,
-   "atual": 15755,
+   "atual": 15803,
    "multiplicador": 8.9,
    "trilha": "Dados"
   },
   {
    "rotulo": "K",
    "inicio": 1834,
-   "atual": 15930,
+   "atual": 15978,
    "multiplicador": 8.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AG",
    "inicio": 1834,
-   "atual": 15930,
+   "atual": 15978,
    "multiplicador": 8.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AE",
    "inicio": 2393,
-   "atual": 20478,
+   "atual": 20540,
    "multiplicador": 8.6,
    "trilha": "Dados"
   },
@@ -15400,63 +15457,63 @@
   {
    "rotulo": "FD",
    "inicio": 1767,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 8.5,
    "trilha": "Software"
   },
   {
    "rotulo": "FK",
    "inicio": 1767,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 8.5,
    "trilha": "Software"
   },
   {
    "rotulo": "CU",
    "inicio": 2393,
-   "atual": 20132,
+   "atual": 20192,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DF",
    "inicio": 1377,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DK",
    "inicio": 1767,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EP",
    "inicio": 2393,
-   "atual": 20044,
+   "atual": 20104,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EU",
    "inicio": 1767,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "Y",
    "inicio": 1562,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 8.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CX",
    "inicio": 1562,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 8.1,
    "trilha": "Software"
   },
@@ -15477,42 +15534,42 @@
   {
    "rotulo": "AT",
    "inicio": 1571,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CF",
    "inicio": 1571,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CJ",
    "inicio": 1571,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AB",
    "inicio": 1725,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
   {
    "rotulo": "BH",
    "inicio": 1725,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DY",
    "inicio": 1725,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
@@ -15526,42 +15583,42 @@
   {
    "rotulo": "H",
    "inicio": 1725,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DG",
    "inicio": 1725,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EQ",
    "inicio": 1725,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EW",
    "inicio": 1725,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AC",
    "inicio": 2649,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 6.6,
    "trilha": "Software"
   },
   {
    "rotulo": "AP",
    "inicio": 2649,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 6.6,
    "trilha": "Software"
   },
@@ -15575,105 +15632,105 @@
   {
    "rotulo": "DA",
    "inicio": 1571,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 6.3,
    "trilha": "Software"
   },
   {
    "rotulo": "EN",
    "inicio": 1571,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 6.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CB",
    "inicio": 2171,
-   "atual": 13392,
+   "atual": 13432,
    "multiplicador": 6.2,
    "trilha": "Dados"
   },
   {
    "rotulo": "T",
    "inicio": 2825,
-   "atual": 17155,
+   "atual": 17207,
    "multiplicador": 6.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CA",
    "inicio": 1725,
-   "atual": 9891,
-   "multiplicador": 5.7,
+   "atual": 9920,
+   "multiplicador": 5.8,
    "trilha": "Software"
   },
   {
    "rotulo": "DT",
    "inicio": 1725,
-   "atual": 9891,
-   "multiplicador": 5.7,
+   "atual": 9920,
+   "multiplicador": 5.8,
    "trilha": "Software"
   },
   {
    "rotulo": "DV",
    "inicio": 1725,
-   "atual": 9891,
-   "multiplicador": 5.7,
+   "atual": 9920,
+   "multiplicador": 5.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EZ",
    "inicio": 1725,
-   "atual": 9891,
-   "multiplicador": 5.7,
+   "atual": 9920,
+   "multiplicador": 5.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AS",
    "inicio": 2825,
-   "atual": 15755,
+   "atual": 15803,
    "multiplicador": 5.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "DL",
    "inicio": 1834,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 5.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AJ",
    "inicio": 2825,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CV",
    "inicio": 2171,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DU",
    "inicio": 2171,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "EE",
    "inicio": 2171,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CL",
    "inicio": 2215,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 5.2,
    "trilha": "Software"
   },
@@ -15687,42 +15744,42 @@
   {
    "rotulo": "G",
    "inicio": 3124,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AK",
    "inicio": 3667,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AR",
    "inicio": 3667,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AX",
    "inicio": 2393,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EA",
    "inicio": 3124,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "FB",
    "inicio": 3667,
-   "atual": 17505,
+   "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
@@ -15736,56 +15793,56 @@
   {
    "rotulo": "AU",
    "inicio": 3450,
-   "atual": 15755,
+   "atual": 15803,
    "multiplicador": 4.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "W",
    "inicio": 3533,
-   "atual": 15930,
+   "atual": 15978,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "BG",
    "inicio": 2215,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "BZ",
    "inicio": 2215,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "CH",
    "inicio": 2215,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "DB",
    "inicio": 2215,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "DC",
    "inicio": 1562,
-   "atual": 7002,
+   "atual": 7023,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "ES",
    "inicio": 2215,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
@@ -15797,86 +15854,86 @@
    "trilha": "Software"
   },
   {
+   "rotulo": "AD",
+   "inicio": 3667,
+   "atual": 15978,
+   "multiplicador": 4.4,
+   "trilha": "Software"
+  },
+  {
    "rotulo": "AO",
    "inicio": 3450,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 4.4,
    "trilha": "Software"
   },
   {
    "rotulo": "J",
    "inicio": 3533,
-   "atual": 15055,
-   "multiplicador": 4.3,
-   "trilha": "Software"
-  },
-  {
-   "rotulo": "AD",
-   "inicio": 3667,
-   "atual": 15930,
+   "atual": 15100,
    "multiplicador": 4.3,
    "trilha": "Software"
   },
   {
    "rotulo": "S",
    "inicio": 2753,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "AH",
    "inicio": 3533,
-   "atual": 14880,
+   "atual": 14925,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "DQ",
    "inicio": 2730,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "AI",
    "inicio": 3667,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "AN",
    "inicio": 3667,
-   "atual": 15055,
+   "atual": 15100,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CZ",
    "inicio": 4556,
-   "atual": 18818,
+   "atual": 18875,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "EG",
    "inicio": 3450,
-   "atual": 14004,
+   "atual": 14047,
    "multiplicador": 4.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "AW",
    "inicio": 3141,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 3.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EF",
    "inicio": 3450,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 3.7,
    "trilha": "Software"
   },
@@ -15890,14 +15947,14 @@
   {
    "rotulo": "FC",
    "inicio": 1562,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 3.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AM",
    "inicio": 4945,
-   "atual": 15930,
+   "atual": 15978,
    "multiplicador": 3.2,
    "trilha": "Software"
   },
@@ -15911,21 +15968,21 @@
   {
    "rotulo": "EJ",
    "inicio": 1725,
-   "atual": 5252,
-   "multiplicador": 3.0,
+   "atual": 5268,
+   "multiplicador": 3.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CW",
    "inicio": 4342,
-   "atual": 12604,
+   "atual": 12642,
    "multiplicador": 2.9,
    "trilha": "Software"
   },
   {
    "rotulo": "ET",
    "inicio": 1834,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.9,
    "trilha": "Software"
   },
@@ -15939,119 +15996,119 @@
   {
    "rotulo": "AL",
    "inicio": 5461,
-   "atual": 14004,
+   "atual": 14047,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "AZ",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BC",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BM",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BR",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "BS",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "BY",
    "inicio": 1996,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "CC",
    "inicio": 4431,
-   "atual": 11554,
+   "atual": 11589,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "EL",
    "inicio": 2754,
-   "atual": 7002,
-   "multiplicador": 2.5,
+   "atual": 7023,
+   "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BN",
    "inicio": 2215,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DP",
    "inicio": 2947,
-   "atual": 7002,
+   "atual": 7023,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EB",
    "inicio": 2215,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EX",
    "inicio": 2215,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "FH",
    "inicio": 2947,
-   "atual": 7002,
+   "atual": 7023,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AY",
    "inicio": 1996,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "BW",
    "inicio": 1996,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CO",
    "inicio": 1996,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
@@ -16065,14 +16122,14 @@
   {
    "rotulo": "ED",
    "inicio": 2037,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "BL",
    "inicio": 2063,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 2.0,
    "trilha": "Software"
   },
@@ -16086,126 +16143,126 @@
   {
    "rotulo": "CQ",
    "inicio": 2215,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "DR",
    "inicio": 2215,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "EH",
    "inicio": 2215,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BA",
    "inicio": 3992,
-   "atual": 7002,
+   "atual": 7023,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "BV",
    "inicio": 2947,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CE",
    "inicio": 2063,
-   "atual": 3624,
+   "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CG",
    "inicio": 2389,
-   "atual": 4197,
+   "atual": 4210,
    "multiplicador": 1.8,
    "trilha": "Dados"
   },
   {
    "rotulo": "CP",
    "inicio": 2063,
-   "atual": 3624,
+   "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CR",
    "inicio": 2947,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CT",
    "inicio": 2947,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "DN",
    "inicio": 1996,
-   "atual": 3624,
+   "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EY",
    "inicio": 2947,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "BO",
    "inicio": 3141,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "CN",
    "inicio": 5895,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DM",
    "inicio": 5895,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "FJ",
    "inicio": 5895,
-   "atual": 9891,
+   "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "BP",
    "inicio": 3203,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "CS",
    "inicio": 2311,
-   "atual": 3624,
+   "atual": 3635,
    "multiplicador": 1.6,
    "trilha": "Software"
   },
@@ -16226,84 +16283,84 @@
   {
    "rotulo": "EK",
    "inicio": 4342,
-   "atual": 6302,
+   "atual": 6321,
    "multiplicador": 1.5,
    "trilha": "Dados"
   },
   {
    "rotulo": "BK",
    "inicio": 2947,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CY",
    "inicio": 4622,
-   "atual": 6302,
+   "atual": 6321,
    "multiplicador": 1.4,
    "trilha": "Dados"
   },
   {
    "rotulo": "DJ",
    "inicio": 2947,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EO",
    "inicio": 2947,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CM",
    "inicio": 3203,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DO",
    "inicio": 3992,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DS",
    "inicio": 4431,
-   "atual": 5252,
+   "atual": 5268,
    "multiplicador": 1.2,
    "trilha": "Software"
   },
   {
    "rotulo": "DX",
    "inicio": 5895,
-   "atual": 7002,
+   "atual": 7023,
    "multiplicador": 1.2,
    "trilha": "Software"
   },
   {
    "rotulo": "BB",
    "inicio": 3203,
-   "atual": 3624,
+   "atual": 3635,
    "multiplicador": 1.1,
    "trilha": "Software"
   },
   {
    "rotulo": "FE",
    "inicio": 1996,
-   "atual": 2098,
+   "atual": 2105,
    "multiplicador": 1.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "BD",
-   "inicio": 3624,
-   "atual": 3624,
+   "inicio": 3635,
+   "atual": 3635,
    "multiplicador": 1.0,
    "trilha": "Software"
   },
@@ -16317,21 +16374,21 @@
   {
    "rotulo": "FA",
    "inicio": 4127,
-   "atual": 4201,
+   "atual": 4214,
    "multiplicador": 1.0,
    "trilha": "Software"
   },
   {
    "rotulo": "FF",
-   "inicio": 3624,
-   "atual": 3624,
+   "inicio": 3635,
+   "atual": 3635,
    "multiplicador": 1.0,
    "trilha": "Software"
   },
   {
    "rotulo": "BE",
    "inicio": 2063,
-   "atual": 1812,
+   "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
@@ -16345,35 +16402,42 @@
   {
    "rotulo": "BU",
    "inicio": 2037,
-   "atual": 1812,
+   "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BX",
    "inicio": 1996,
-   "atual": 1812,
+   "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "CK",
    "inicio": 1996,
-   "atual": 1812,
+   "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "EV",
    "inicio": 1996,
-   "atual": 1812,
+   "atual": 1818,
+   "multiplicador": 0.9,
+   "trilha": "Software"
+  },
+  {
+   "rotulo": "FL",
+   "inicio": 1996,
+   "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BQ",
    "inicio": 2359,
-   "atual": 1812,
+   "atual": 1818,
    "multiplicador": 0.8,
    "trilha": "Software"
   },
@@ -16387,7 +16451,7 @@
   {
    "rotulo": "ER",
    "inicio": 4127,
-   "atual": 2101,
+   "atual": 2107,
    "multiplicador": 0.5,
    "trilha": "Software"
   }

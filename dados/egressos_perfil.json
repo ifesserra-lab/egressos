@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 167
+   "n_egressos": 168
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -38,7 +38,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -185,7 +185,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Engenheiro de Software Sênior",
@@ -334,7 +334,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Consulting Engineer",
@@ -429,7 +429,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de Dados",
@@ -553,7 +553,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Consulting Engineer",
@@ -698,7 +698,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Android Developer",
@@ -814,7 +814,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "IT Analyst",
@@ -973,7 +973,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Coordenador Técnico / Tech Lead",
@@ -1064,7 +1064,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor Full Stack",
@@ -1156,7 +1156,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Tech Lead",
@@ -1270,7 +1270,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Frontend Developer / Tech Lead",
@@ -1387,7 +1387,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Developer",
@@ -1444,7 +1444,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Career break (pós FIAP + intercâmbio Irlanda)",
@@ -1528,7 +1528,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro de Dados",
@@ -1621,7 +1621,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Gerente",
@@ -1723,7 +1723,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Gerente de TI",
@@ -1789,7 +1789,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de Sistemas",
@@ -1855,7 +1855,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Career break (Health and well-being)",
@@ -1966,7 +1966,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedora Salesforce",
@@ -2050,7 +2050,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Tech Leader",
@@ -2143,7 +2143,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Staff Software Engineer",
@@ -2218,7 +2218,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -2311,7 +2311,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Backend Engineer",
@@ -2368,7 +2368,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedora web full stack",
@@ -2470,7 +2470,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Programador RPA",
@@ -2554,7 +2554,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Staff Software Engineer",
@@ -2629,7 +2629,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Gerente de projetos",
@@ -2677,7 +2677,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de TI",
@@ -2761,7 +2761,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Backend Python Sênior",
@@ -2863,7 +2863,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Technical Leader",
@@ -2956,7 +2956,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro de dados",
@@ -3067,7 +3067,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -3178,7 +3178,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Designer de produtos",
@@ -3217,7 +3217,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -3319,7 +3319,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor Frontend",
@@ -3394,7 +3394,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Researcher/Data scientist",
@@ -3478,7 +3478,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro de software",
@@ -3553,7 +3553,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Staff Data Engineer",
@@ -3637,7 +3637,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista Desenvolvedor Sênior",
@@ -3712,7 +3712,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Backend Developer",
@@ -3769,7 +3769,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor",
@@ -3835,7 +3835,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Arquiteto de soluções",
@@ -3955,7 +3955,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Product Manager Sr.",
@@ -4012,7 +4012,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "DevOps Engineer",
@@ -4096,7 +4096,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Engenheiro de dados",
@@ -4171,7 +4171,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Líder técnico",
@@ -4242,7 +4242,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Engenheiro de dados Pleno",
@@ -4308,7 +4308,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Professor de Educação Profissional e Tecnológica",
@@ -4437,7 +4437,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Front-end Sênior",
@@ -4530,7 +4530,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista Funcional Senior",
@@ -4632,7 +4632,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software",
@@ -4673,7 +4673,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de TI",
@@ -4734,7 +4734,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedora Android",
@@ -4795,7 +4795,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor Fullstack",
@@ -4886,7 +4886,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro DevOps",
@@ -4947,7 +4947,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Associate Developer",
@@ -4998,7 +4998,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software júnior",
@@ -5049,7 +5049,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Information Technology Analyst",
@@ -5110,7 +5110,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedora Front-end OCC Pleno",
@@ -5171,7 +5171,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -5262,7 +5262,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de negócios",
@@ -5333,7 +5333,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Engenheira De Software Pl",
@@ -5454,7 +5454,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor SAP ABAP Junior",
@@ -5515,7 +5515,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "DevOps Team Lead",
@@ -5556,7 +5556,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de TI",
@@ -5607,7 +5607,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista Desenvolvedor",
@@ -5658,7 +5658,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de Cibersegurança - Blue Team",
@@ -5719,7 +5719,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro analítico",
@@ -5770,7 +5770,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor Fullstack Júnior",
@@ -5821,7 +5821,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Trainee Data Scientist",
@@ -5882,7 +5882,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de dados",
@@ -5923,7 +5923,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Marketing Pleno",
@@ -6004,7 +6004,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedora Full Stack",
@@ -6055,7 +6055,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor líder de projeto",
@@ -6106,7 +6106,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software júnior",
@@ -6157,7 +6157,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Back-end",
@@ -6198,7 +6198,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Engenheiro de dados",
@@ -6269,7 +6269,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor full stack",
@@ -6310,7 +6310,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor FullStack Pleno",
@@ -6391,7 +6391,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Machine Learning Engineer",
@@ -6472,7 +6472,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Front-end Developer",
@@ -6533,7 +6533,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -6624,7 +6624,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Junior I",
@@ -6675,7 +6675,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Engineer Senior",
@@ -6746,7 +6746,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de Dados",
@@ -6817,7 +6817,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Backend (.NET / Python)",
@@ -6868,7 +6868,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Assistente administrativo III",
@@ -6949,7 +6949,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor full stack",
@@ -7010,7 +7010,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Full Stack",
@@ -7051,7 +7051,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Frontend Developer(Angular)",
@@ -7132,7 +7132,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "DevOps Engineer II",
@@ -7203,7 +7203,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software",
@@ -7234,7 +7234,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de TI",
@@ -7285,7 +7285,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor full stack",
@@ -7346,7 +7346,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de TI",
@@ -7397,7 +7397,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Sistemas Pleno",
@@ -7468,7 +7468,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Full Stack Developer — AGERH (State Water Resources Agency of Espírito Santo)",
@@ -7519,7 +7519,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Backend Developer",
@@ -7560,7 +7560,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Developer Analyst",
@@ -7641,7 +7641,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Developer II (Fullstack)",
@@ -7722,7 +7722,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor full stack",
@@ -7783,7 +7783,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de suporte de TI",
@@ -7844,7 +7844,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Dados & Inteligência Artificial",
@@ -7895,7 +7895,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Tech Lead / GIS Specialist",
@@ -7983,7 +7983,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Líder técnico",
@@ -8084,7 +8084,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Backend Software Engineer",
@@ -8185,7 +8185,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de processos",
@@ -8286,7 +8286,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Endpoint Management",
@@ -8357,7 +8357,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro de dados",
@@ -8438,7 +8438,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Mobile & Backend Developer",
@@ -8594,7 +8594,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Engineer II",
@@ -8665,7 +8665,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Backend Specialist",
@@ -8786,7 +8786,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Engineer",
@@ -8867,7 +8867,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Junior Software Developer",
@@ -8948,7 +8948,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -9059,7 +9059,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de sistemas",
@@ -9120,7 +9120,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Developer II",
@@ -9181,7 +9181,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Game Designer & Programadora",
@@ -9262,7 +9262,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -9327,7 +9327,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software",
@@ -9368,7 +9368,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista Desenvolvedor",
@@ -9429,7 +9429,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor backend",
@@ -9532,7 +9532,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Mid Python Developer",
@@ -9613,7 +9613,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Quality Test Engineer III",
@@ -9684,7 +9684,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Developer",
@@ -9755,7 +9755,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de software",
@@ -9826,7 +9826,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Métricas Software Pleno",
@@ -9907,7 +9907,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Web Developer | React • Next.js • Node.js • TypeScript • Nest.js • Docker",
@@ -9968,7 +9968,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Front-end",
@@ -10039,7 +10039,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Business Intelligence Analyst",
@@ -10120,7 +10120,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Chief Technology Officer & Principal Consultant",
@@ -10191,7 +10191,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Assistente júnior",
@@ -10251,7 +10251,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Redes PL",
@@ -10332,7 +10332,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor BackEnd Jr",
@@ -10383,7 +10383,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedora Front-End Pleno",
@@ -10434,7 +10434,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor php",
@@ -10515,7 +10515,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de banco de dados",
@@ -10556,7 +10556,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Jr",
@@ -10607,7 +10607,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Instrutora de desenvolvimento de sistema",
@@ -10689,7 +10689,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Analista de automação Senior III",
@@ -10780,7 +10780,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Business Intelligence Analyst",
@@ -10861,7 +10861,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Pleno",
@@ -10922,7 +10922,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Product Manager",
@@ -10992,7 +10992,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Consultor em Eficiência Operacional e Simulações",
@@ -11042,7 +11042,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor júnior",
@@ -11093,7 +11093,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Engineer | Squad de Seguros",
@@ -11164,7 +11164,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Information Security Consultant",
@@ -11304,7 +11304,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor de jogos",
@@ -11356,7 +11356,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Engenheiro de software",
@@ -11437,7 +11437,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Instrutora de Educação Profissional",
@@ -11508,7 +11508,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",
@@ -11599,7 +11599,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor web",
@@ -11630,7 +11630,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": true,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Architect",
@@ -11721,7 +11721,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Tecnologia da Informação",
@@ -11772,7 +11772,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Sistemas Pleno",
@@ -11823,7 +11823,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "IT Analyst",
@@ -11894,7 +11894,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "QA Engineer | Callink Call Center",
@@ -11974,7 +11974,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de implantação",
@@ -12015,7 +12015,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista Desenvolvedor",
@@ -12096,7 +12096,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Tech Lead - Senior Software Engineer | Core Banking Wallets",
@@ -12196,7 +12196,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Estagiário em Análise de Dados",
@@ -12267,7 +12267,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Desenvolvedor",
@@ -12318,7 +12318,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Coordenador de desenvolvimento",
@@ -12379,7 +12379,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": true,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Tech Lead",
@@ -12450,7 +12450,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Analista de Infraestrutura",
@@ -12521,7 +12521,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": false,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Desenvolvedor Full Stack (GIS) e Responsável por TI",
@@ -12573,7 +12573,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "comecou_com_bolsa": true,
+   "bolsista": false,
    "jornada": [
     {
      "cargo": "Software Engineer",
@@ -12624,6 +12624,57 @@
      "duracao": "2 anos 1 mês",
      "local": "Vitória e Região, Brasil",
      "area": "dev"
+    }
+   ]
+  },
+  {
+   "label": "FL",
+   "nome": "Eduardo Pitanga Loureiro",
+   "monograma": "EL",
+   "curso": "bsi",
+   "cargo_atual": "Estagiário",
+   "empresa_atual": "Vixteam Consultoria & Sistemas",
+   "local_atual": "Vitória, Espírito Santo, Brazil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/eduardo-pitanga-loureiro/",
+   "na_empresa_atual_desde": "2024-06",
+   "senioridade": "Júnior",
+   "anos_de_carreira": null,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Estagiário",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2024-06",
+     "fim": null,
+     "duracao": "2 anos 7 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Alimentos Trigomais",
+     "tipo": "Estágio",
+     "inicio": "2023-05",
+     "fim": "2024-05",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Instrutor de Ensino",
+     "empresa": "CNA Idiomas | Oficial",
+     "tipo": "Full-time",
+     "inicio": "2022-02",
+     "fim": "2022-12",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "academico"
     }
    ]
   }

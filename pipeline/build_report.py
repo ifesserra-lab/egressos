@@ -40,6 +40,7 @@ import gen_api
 import gen_curadoria
 import gen_dados_abertos
 import gen_impacto
+import gen_marcos
 import gen_panorama
 import gen_perfis
 import gen_trajetoria
@@ -94,6 +95,7 @@ ETAPAS = [
     # Depois dos perfis: a vitrine nomeada cruza cada egresso com o rótulo de egressos_perfil (sem ele, para).
     ("Vitrine nomeada",           gen_vitrine.executar),
     ("Impacto (dataset)",         gen_impacto.executar),
+    ("Marcos de carreira (dataset)", gen_marcos.executar),
     ("Panorama (dataset)",        gen_panorama.executar),
     ("Trajetória (dataset)",      gen_trajetoria.executar),
     ("Dados abertos",             gen_dados_abertos.executar),

@@ -1,14 +1,14 @@
 {
  "kpi": {
-  "n": 166,
-  "em_tech": 166,
+  "n": 167,
+  "em_tech": 167,
   "cresc_medio": 4.9,
   "cresc_max": 18.2,
-  "faixa_inicial_med": 2487,
-  "faixa_atual_lo": 1812,
-  "faixa_atual_hi": 20478,
-  "med_atual": 10043,
-  "med_atual_sm": 6.2,
+  "faixa_inicial_med": 2484,
+  "faixa_atual_lo": 1818,
+  "faixa_atual_hi": 20540,
+  "med_atual": 10021,
+  "med_atual_sm": 6.18,
   "sm_ano_base": 1621.0
  },
  "perfis": [
@@ -19,8 +19,8 @@
    "anos": 5,
    "bolsa": 1210,
    "med_ini": 1210,
-   "med_atual": 11554,
-   "cresc": 9.5
+   "med_atual": 11589,
+   "cresc": 9.6
   },
   {
    "perfil": "Perfil B",
@@ -29,7 +29,7 @@
    "anos": 6,
    "bolsa": 1210,
    "med_ini": 1210,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 10.4
   },
   {
@@ -39,7 +39,7 @@
    "anos": 6,
    "bolsa": 818,
    "med_ini": 818,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 18.2
   },
   {
@@ -49,8 +49,8 @@
    "anos": 5,
    "bolsa": 1210,
    "med_ini": 1210,
-   "med_atual": 15755,
-   "cresc": 13.0
+   "med_atual": 15803,
+   "cresc": 13.1
   },
   {
    "perfil": "Perfil E",
@@ -59,8 +59,8 @@
    "anos": 9,
    "bolsa": 1325,
    "med_ini": 1325,
-   "med_atual": 17505,
-   "cresc": 13.2
+   "med_atual": 17558,
+   "cresc": 13.3
   },
   {
    "perfil": "Perfil F",
@@ -69,8 +69,8 @@
    "anos": 8,
    "bolsa": 1325,
    "med_ini": 1325,
-   "med_atual": 14880,
-   "cresc": 11.2
+   "med_atual": 14925,
+   "cresc": 11.3
   },
   {
    "perfil": "Perfil G",
@@ -79,7 +79,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3124,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 4.8
   },
   {
@@ -89,7 +89,7 @@
    "anos": 5,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 6.7
   },
   {
@@ -99,7 +99,7 @@
    "anos": 6,
    "bolsa": 1210,
    "med_ini": 1210,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 10.4
   },
   {
@@ -109,7 +109,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3533,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 4.3
   },
   {
@@ -119,7 +119,7 @@
    "anos": 9,
    "bolsa": 1834,
    "med_ini": 1834,
-   "med_atual": 15930,
+   "med_atual": 15978,
    "cresc": 8.7
   },
   {
@@ -149,7 +149,7 @@
    "anos": 10,
    "bolsa": 1325,
    "med_ini": 1325,
-   "med_atual": 20478,
+   "med_atual": 20540,
    "cresc": 15.5
   },
   {
@@ -159,8 +159,8 @@
    "anos": 13,
    "bolsa": 1325,
    "med_ini": 1325,
-   "med_atual": 17505,
-   "cresc": 13.2
+   "med_atual": 17558,
+   "cresc": 13.3
   },
   {
    "perfil": "Perfil P",
@@ -199,7 +199,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 2753,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 4.2
   },
   {
@@ -209,7 +209,7 @@
    "anos": 12,
    "bolsa": null,
    "med_ini": 2825,
-   "med_atual": 17155,
+   "med_atual": 17207,
    "cresc": 6.1
   },
   {
@@ -219,8 +219,8 @@
    "anos": 10,
    "bolsa": 1196,
    "med_ini": 1196,
-   "med_atual": 17505,
-   "cresc": 14.6
+   "med_atual": 17558,
+   "cresc": 14.7
   },
   {
    "perfil": "Perfil V",
@@ -229,8 +229,8 @@
    "anos": 10,
    "bolsa": 1377,
    "med_ini": 1377,
-   "med_atual": 17505,
-   "cresc": 12.7
+   "med_atual": 17558,
+   "cresc": 12.8
   },
   {
    "perfil": "Perfil W",
@@ -239,7 +239,7 @@
    "anos": 9,
    "bolsa": null,
    "med_ini": 3533,
-   "med_atual": 15930,
+   "med_atual": 15978,
    "cresc": 4.5
   },
   {
@@ -259,7 +259,7 @@
    "anos": 6,
    "bolsa": 1562,
    "med_ini": 1562,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 8.1
   },
   {
@@ -289,7 +289,7 @@
    "anos": 6,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 7.3
   },
   {
@@ -299,7 +299,7 @@
    "anos": 11,
    "bolsa": null,
    "med_ini": 2649,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 6.6
   },
   {
@@ -309,8 +309,8 @@
    "anos": 9,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 15930,
-   "cresc": 4.3
+   "med_atual": 15978,
+   "cresc": 4.4
   },
   {
    "perfil": "Perfil AE",
@@ -319,7 +319,7 @@
    "anos": 11,
    "bolsa": null,
    "med_ini": 2393,
-   "med_atual": 20478,
+   "med_atual": 20540,
    "cresc": 8.6
   },
   {
@@ -329,7 +329,7 @@
    "anos": 11,
    "bolsa": 1412,
    "med_ini": 1412,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 12.4
   },
   {
@@ -339,7 +339,7 @@
    "anos": 9,
    "bolsa": 1834,
    "med_ini": 1834,
-   "med_atual": 15930,
+   "med_atual": 15978,
    "cresc": 8.7
   },
   {
@@ -349,7 +349,7 @@
    "anos": 8,
    "bolsa": null,
    "med_ini": 3533,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 4.2
   },
   {
@@ -359,7 +359,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 4.1
   },
   {
@@ -369,7 +369,7 @@
    "anos": 8,
    "bolsa": null,
    "med_ini": 2825,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 5.3
   },
   {
@@ -379,7 +379,7 @@
    "anos": 10,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 4.8
   },
   {
@@ -389,7 +389,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 5461,
-   "med_atual": 14004,
+   "med_atual": 14047,
    "cresc": 2.6
   },
   {
@@ -399,7 +399,7 @@
    "anos": 9,
    "bolsa": null,
    "med_ini": 4945,
-   "med_atual": 15930,
+   "med_atual": 15978,
    "cresc": 3.2
   },
   {
@@ -409,7 +409,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 4.1
   },
   {
@@ -419,7 +419,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3450,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 4.4
   },
   {
@@ -429,7 +429,7 @@
    "anos": 13,
    "bolsa": null,
    "med_ini": 2649,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 6.6
   },
   {
@@ -439,7 +439,7 @@
    "anos": 11,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 4.8
   },
   {
@@ -449,7 +449,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 2825,
-   "med_atual": 15755,
+   "med_atual": 15803,
    "cresc": 5.6
   },
   {
@@ -459,7 +459,7 @@
    "anos": 5,
    "bolsa": 1571,
    "med_ini": 1571,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 7.4
   },
   {
@@ -469,7 +469,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 3450,
-   "med_atual": 15755,
+   "med_atual": 15803,
    "cresc": 4.6
   },
   {
@@ -489,7 +489,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 3141,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 3.7
   },
   {
@@ -499,7 +499,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 2393,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 4.8
   },
   {
@@ -509,7 +509,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 2.1
   },
   {
@@ -519,7 +519,7 @@
    "anos": 2,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -529,7 +529,7 @@
    "anos": 3,
    "bolsa": null,
    "med_ini": 3992,
-   "med_atual": 7002,
+   "med_atual": 7023,
    "cresc": 1.8
   },
   {
@@ -539,7 +539,7 @@
    "anos": 0,
    "bolsa": 3203,
    "med_ini": 3203,
-   "med_atual": 3624,
+   "med_atual": 3635,
    "cresc": 1.1
   },
   {
@@ -549,7 +549,7 @@
    "anos": 2,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -558,8 +558,8 @@
    "em_tech": true,
    "anos": 0,
    "bolsa": null,
-   "med_ini": 3624,
-   "med_atual": 3624,
+   "med_ini": 3635,
+   "med_atual": 3635,
    "cresc": 1.0
   },
   {
@@ -569,7 +569,7 @@
    "anos": 0,
    "bolsa": 2063,
    "med_ini": 2063,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.9
   },
   {
@@ -589,7 +589,7 @@
    "anos": 4,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 4.5
   },
   {
@@ -599,7 +599,7 @@
    "anos": 6,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 7.3
   },
   {
@@ -619,8 +619,8 @@
    "anos": 6,
    "bolsa": 1412,
    "med_ini": 1412,
-   "med_atual": 12604,
-   "cresc": 8.9
+   "med_atual": 12642,
+   "cresc": 9.0
   },
   {
    "perfil": "Perfil BK",
@@ -629,7 +629,7 @@
    "anos": 1,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.4
   },
   {
@@ -639,7 +639,7 @@
    "anos": 1,
    "bolsa": 2063,
    "med_ini": 2063,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 2.0
   },
   {
@@ -649,7 +649,7 @@
    "anos": 2,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -659,7 +659,7 @@
    "anos": 2,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.4
   },
   {
@@ -669,7 +669,7 @@
    "anos": 2,
    "bolsa": null,
    "med_ini": 3141,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.7
   },
   {
@@ -679,7 +679,7 @@
    "anos": 1,
    "bolsa": 3203,
    "med_ini": 3203,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.6
   },
   {
@@ -689,7 +689,7 @@
    "anos": 0,
    "bolsa": 2359,
    "med_ini": 2359,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.8
   },
   {
@@ -699,7 +699,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -709,7 +709,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -729,7 +729,7 @@
    "anos": 0,
    "bolsa": 2037,
    "med_ini": 2037,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.9
   },
   {
@@ -739,7 +739,7 @@
    "anos": 2,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.8
   },
   {
@@ -749,7 +749,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 2.1
   },
   {
@@ -759,7 +759,7 @@
    "anos": 0,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.9
   },
   {
@@ -769,7 +769,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.6
   },
   {
@@ -779,7 +779,7 @@
    "anos": 4,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 4.5
   },
   {
@@ -789,8 +789,8 @@
    "anos": 4,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 9891,
-   "cresc": 5.7
+   "med_atual": 9920,
+   "cresc": 5.8
   },
   {
    "perfil": "Perfil CB",
@@ -799,7 +799,7 @@
    "anos": 4,
    "bolsa": 2171,
    "med_ini": 2171,
-   "med_atual": 13392,
+   "med_atual": 13432,
    "cresc": 6.2
   },
   {
@@ -809,7 +809,7 @@
    "anos": 5,
    "bolsa": null,
    "med_ini": 4431,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 2.6
   },
   {
@@ -819,7 +819,7 @@
    "anos": 9,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 15930,
+   "med_atual": 15978,
    "cresc": 9.0
   },
   {
@@ -829,7 +829,7 @@
    "anos": 0,
    "bolsa": 2063,
    "med_ini": 2063,
-   "med_atual": 3624,
+   "med_atual": 3635,
    "cresc": 1.8
   },
   {
@@ -839,7 +839,7 @@
    "anos": 5,
    "bolsa": 1571,
    "med_ini": 1571,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 7.4
   },
   {
@@ -849,7 +849,7 @@
    "anos": 0,
    "bolsa": 2389,
    "med_ini": 2389,
-   "med_atual": 4197,
+   "med_atual": 4210,
    "cresc": 1.8
   },
   {
@@ -859,7 +859,7 @@
    "anos": 4,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 4.5
   },
   {
@@ -879,7 +879,7 @@
    "anos": 5,
    "bolsa": 1571,
    "med_ini": 1571,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 7.4
   },
   {
@@ -889,7 +889,7 @@
    "anos": 0,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.9
   },
   {
@@ -899,7 +899,7 @@
    "anos": 5,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 5.2
   },
   {
@@ -909,7 +909,7 @@
    "anos": 1,
    "bolsa": 3203,
    "med_ini": 3203,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.3
   },
   {
@@ -919,7 +919,7 @@
    "anos": 4,
    "bolsa": null,
    "med_ini": 5895,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 1.7
   },
   {
@@ -929,7 +929,7 @@
    "anos": 1,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 2.1
   },
   {
@@ -939,7 +939,7 @@
    "anos": 0,
    "bolsa": 2063,
    "med_ini": 2063,
-   "med_atual": 3624,
+   "med_atual": 3635,
    "cresc": 1.8
   },
   {
@@ -949,7 +949,7 @@
    "anos": 1,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.9
   },
   {
@@ -959,7 +959,7 @@
    "anos": 2,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.8
   },
   {
@@ -969,7 +969,7 @@
    "anos": 0,
    "bolsa": 2311,
    "med_ini": 2311,
-   "med_atual": 3624,
+   "med_atual": 3635,
    "cresc": 1.6
   },
   {
@@ -979,7 +979,7 @@
    "anos": 2,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.8
   },
   {
@@ -989,7 +989,7 @@
    "anos": 15,
    "bolsa": null,
    "med_ini": 2393,
-   "med_atual": 20132,
+   "med_atual": 20192,
    "cresc": 8.4
   },
   {
@@ -999,7 +999,7 @@
    "anos": 5,
    "bolsa": 2171,
    "med_ini": 2171,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 5.3
   },
   {
@@ -1009,7 +1009,7 @@
    "anos": 6,
    "bolsa": null,
    "med_ini": 4342,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 2.9
   },
   {
@@ -1019,7 +1019,7 @@
    "anos": 6,
    "bolsa": 1562,
    "med_ini": 1562,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 8.1
   },
   {
@@ -1029,7 +1029,7 @@
    "anos": 2,
    "bolsa": null,
    "med_ini": 4622,
-   "med_atual": 6302,
+   "med_atual": 6321,
    "cresc": 1.4
   },
   {
@@ -1039,7 +1039,7 @@
    "anos": 17,
    "bolsa": null,
    "med_ini": 4556,
-   "med_atual": 18818,
+   "med_atual": 18875,
    "cresc": 4.1
   },
   {
@@ -1049,7 +1049,7 @@
    "anos": 4,
    "bolsa": 1571,
    "med_ini": 1571,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 6.3
   },
   {
@@ -1059,7 +1059,7 @@
    "anos": 4,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 4.5
   },
   {
@@ -1069,7 +1069,7 @@
    "anos": 3,
    "bolsa": 1562,
    "med_ini": 1562,
-   "med_atual": 7002,
+   "med_atual": 7023,
    "cresc": 4.5
   },
   {
@@ -1089,7 +1089,7 @@
    "anos": 5,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 15755,
+   "med_atual": 15803,
    "cresc": 8.9
   },
   {
@@ -1099,7 +1099,7 @@
    "anos": 5,
    "bolsa": 1377,
    "med_ini": 1377,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 8.4
   },
   {
@@ -1109,7 +1109,7 @@
    "anos": 5,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 6.7
   },
   {
@@ -1119,8 +1119,8 @@
    "anos": 8,
    "bolsa": 1412,
    "med_ini": 1412,
-   "med_atual": 14880,
-   "cresc": 10.5
+   "med_atual": 14925,
+   "cresc": 10.6
   },
   {
    "perfil": "Perfil DI",
@@ -1129,8 +1129,8 @@
    "anos": 10,
    "bolsa": 1834,
    "med_ini": 1834,
-   "med_atual": 17505,
-   "cresc": 9.5
+   "med_atual": 17558,
+   "cresc": 9.6
   },
   {
    "perfil": "Perfil DJ",
@@ -1139,7 +1139,7 @@
    "anos": 1,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.4
   },
   {
@@ -1149,7 +1149,7 @@
    "anos": 8,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 8.4
   },
   {
@@ -1159,7 +1159,7 @@
    "anos": 4,
    "bolsa": 1834,
    "med_ini": 1834,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 5.4
   },
   {
@@ -1169,7 +1169,7 @@
    "anos": 4,
    "bolsa": null,
    "med_ini": 5895,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 1.7
   },
   {
@@ -1179,7 +1179,7 @@
    "anos": 0,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 3624,
+   "med_atual": 3635,
    "cresc": 1.8
   },
   {
@@ -1189,7 +1189,7 @@
    "anos": 2,
    "bolsa": null,
    "med_ini": 3992,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.3
   },
   {
@@ -1199,7 +1199,7 @@
    "anos": 3,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 7002,
+   "med_atual": 7023,
    "cresc": 2.4
   },
   {
@@ -1209,7 +1209,7 @@
    "anos": 5,
    "bolsa": 2730,
    "med_ini": 2730,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 4.2
   },
   {
@@ -1219,7 +1219,7 @@
    "anos": 1,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.9
   },
   {
@@ -1229,7 +1229,7 @@
    "anos": 2,
    "bolsa": null,
    "med_ini": 4431,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.2
   },
   {
@@ -1239,8 +1239,8 @@
    "anos": 4,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 9891,
-   "cresc": 5.7
+   "med_atual": 9920,
+   "cresc": 5.8
   },
   {
    "perfil": "Perfil DU",
@@ -1249,7 +1249,7 @@
    "anos": 5,
    "bolsa": 2171,
    "med_ini": 2171,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 5.3
   },
   {
@@ -1259,8 +1259,8 @@
    "anos": 4,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 9891,
-   "cresc": 5.7
+   "med_atual": 9920,
+   "cresc": 5.8
   },
   {
    "perfil": "Perfil DW",
@@ -1269,7 +1269,7 @@
    "anos": 5,
    "bolsa": 1562,
    "med_ini": 1562,
-   "med_atual": 15755,
+   "med_atual": 15803,
    "cresc": 10.1
   },
   {
@@ -1279,7 +1279,7 @@
    "anos": 3,
    "bolsa": null,
    "med_ini": 5895,
-   "med_atual": 7002,
+   "med_atual": 7023,
    "cresc": 1.2
   },
   {
@@ -1289,7 +1289,7 @@
    "anos": 6,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 7.3
   },
   {
@@ -1299,7 +1299,7 @@
    "anos": 5,
    "bolsa": 1179,
    "med_ini": 1179,
-   "med_atual": 15755,
+   "med_atual": 15803,
    "cresc": 13.4
   },
   {
@@ -1309,7 +1309,7 @@
    "anos": 8,
    "bolsa": null,
    "med_ini": 3124,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 4.8
   },
   {
@@ -1319,7 +1319,7 @@
    "anos": 2,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.4
   },
   {
@@ -1339,7 +1339,7 @@
    "anos": 1,
    "bolsa": 2037,
    "med_ini": 2037,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 2.1
   },
   {
@@ -1349,7 +1349,7 @@
    "anos": 5,
    "bolsa": 2171,
    "med_ini": 2171,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 5.3
   },
   {
@@ -1359,7 +1359,7 @@
    "anos": 6,
    "bolsa": null,
    "med_ini": 3450,
-   "med_atual": 12604,
+   "med_atual": 12642,
    "cresc": 3.7
   },
   {
@@ -1369,7 +1369,7 @@
    "anos": 7,
    "bolsa": null,
    "med_ini": 3450,
-   "med_atual": 14004,
+   "med_atual": 14047,
    "cresc": 4.1
   },
   {
@@ -1379,7 +1379,7 @@
    "anos": 1,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.9
   },
   {
@@ -1399,8 +1399,8 @@
    "anos": 2,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 5252,
-   "cresc": 3.0
+   "med_atual": 5268,
+   "cresc": 3.1
   },
   {
    "perfil": "Perfil EK",
@@ -1409,7 +1409,7 @@
    "anos": 2,
    "bolsa": null,
    "med_ini": 4342,
-   "med_atual": 6302,
+   "med_atual": 6321,
    "cresc": 1.5
   },
   {
@@ -1419,8 +1419,8 @@
    "anos": 3,
    "bolsa": 2754,
    "med_ini": 2754,
-   "med_atual": 7002,
-   "cresc": 2.5
+   "med_atual": 7023,
+   "cresc": 2.6
   },
   {
    "perfil": "Perfil EM",
@@ -1439,7 +1439,7 @@
    "anos": 4,
    "bolsa": 1571,
    "med_ini": 1571,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 6.3
   },
   {
@@ -1449,7 +1449,7 @@
    "anos": 1,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.4
   },
   {
@@ -1459,7 +1459,7 @@
    "anos": 14,
    "bolsa": null,
    "med_ini": 2393,
-   "med_atual": 20044,
+   "med_atual": 20104,
    "cresc": 8.4
   },
   {
@@ -1469,7 +1469,7 @@
    "anos": 5,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 6.7
   },
   {
@@ -1479,7 +1479,7 @@
    "anos": 1,
    "bolsa": null,
    "med_ini": 4127,
-   "med_atual": 2101,
+   "med_atual": 2107,
    "cresc": 0.5
   },
   {
@@ -1489,7 +1489,7 @@
    "anos": 4,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 4.5
   },
   {
@@ -1499,7 +1499,7 @@
    "anos": 2,
    "bolsa": 1834,
    "med_ini": 1834,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.9
   },
   {
@@ -1509,7 +1509,7 @@
    "anos": 8,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 14880,
+   "med_atual": 14925,
    "cresc": 8.4
   },
   {
@@ -1519,7 +1519,7 @@
    "anos": 0,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 1812,
+   "med_atual": 1818,
    "cresc": 0.9
   },
   {
@@ -1529,7 +1529,7 @@
    "anos": 5,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 11554,
+   "med_atual": 11589,
    "cresc": 6.7
   },
   {
@@ -1539,7 +1539,7 @@
    "anos": 2,
    "bolsa": 2215,
    "med_ini": 2215,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 2.4
   },
   {
@@ -1549,7 +1549,7 @@
    "anos": 2,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 1.8
   },
   {
@@ -1559,8 +1559,8 @@
    "anos": 4,
    "bolsa": 1725,
    "med_ini": 1725,
-   "med_atual": 9891,
-   "cresc": 5.7
+   "med_atual": 9920,
+   "cresc": 5.8
   },
   {
    "perfil": "Perfil FA",
@@ -1569,7 +1569,7 @@
    "anos": 1,
    "bolsa": null,
    "med_ini": 4127,
-   "med_atual": 4201,
+   "med_atual": 4214,
    "cresc": 1.0
   },
   {
@@ -1579,7 +1579,7 @@
    "anos": 11,
    "bolsa": null,
    "med_ini": 3667,
-   "med_atual": 17505,
+   "med_atual": 17558,
    "cresc": 4.8
   },
   {
@@ -1589,7 +1589,7 @@
    "anos": 2,
    "bolsa": 1562,
    "med_ini": 1562,
-   "med_atual": 5252,
+   "med_atual": 5268,
    "cresc": 3.4
   },
   {
@@ -1599,7 +1599,7 @@
    "anos": 7,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 8.5
   },
   {
@@ -1609,7 +1609,7 @@
    "anos": 0,
    "bolsa": 1996,
    "med_ini": 1996,
-   "med_atual": 2098,
+   "med_atual": 2105,
    "cresc": 1.1
   },
   {
@@ -1618,8 +1618,8 @@
    "em_tech": true,
    "anos": 0,
    "bolsa": null,
-   "med_ini": 3624,
-   "med_atual": 3624,
+   "med_ini": 3635,
+   "med_atual": 3635,
    "cresc": 1.0
   },
   {
@@ -1629,7 +1629,7 @@
    "anos": 12,
    "bolsa": 1377,
    "med_ini": 1377,
-   "med_atual": 17155,
+   "med_atual": 17207,
    "cresc": 12.5
   },
   {
@@ -1639,7 +1639,7 @@
    "anos": 3,
    "bolsa": 2947,
    "med_ini": 2947,
-   "med_atual": 7002,
+   "med_atual": 7023,
    "cresc": 2.4
   },
   {
@@ -1659,7 +1659,7 @@
    "anos": 4,
    "bolsa": null,
    "med_ini": 5895,
-   "med_atual": 9891,
+   "med_atual": 9920,
    "cresc": 1.7
   },
   {
@@ -1669,8 +1669,18 @@
    "anos": 7,
    "bolsa": 1767,
    "med_ini": 1767,
-   "med_atual": 15055,
+   "med_atual": 15100,
    "cresc": 8.5
+  },
+  {
+   "perfil": "Perfil FL",
+   "trilha": "Software",
+   "em_tech": true,
+   "anos": 0,
+   "bolsa": 1996,
+   "med_ini": 1996,
+   "med_atual": 1818,
+   "cresc": 0.9
   }
  ],
  "agregado": [
@@ -1678,112 +1688,112 @@
    "exp": 0,
    "lo": 769,
    "hi": 14514,
-   "med": 2637,
-   "n": 488
+   "med": 2632,
+   "n": 492
   },
   {
    "exp": 1,
    "lo": 1059,
    "hi": 14142,
-   "med": 4470,
+   "med": 4472,
    "n": 164
   },
   {
    "exp": 2,
    "lo": 1729,
    "hi": 14142,
-   "med": 5536,
+   "med": 5538,
    "n": 143
   },
   {
    "exp": 3,
    "lo": 3579,
    "hi": 16443,
-   "med": 7779,
+   "med": 7780,
    "n": 113
   },
   {
    "exp": 4,
    "lo": 3110,
    "hi": 20705,
-   "med": 10414,
+   "med": 10419,
    "n": 102
   },
   {
    "exp": 5,
    "lo": 3110,
    "hi": 21127,
-   "med": 11983,
+   "med": 11994,
    "n": 83
   },
   {
    "exp": 6,
    "lo": 5298,
    "hi": 24186,
-   "med": 12896,
+   "med": 12904,
    "n": 55
   },
   {
    "exp": 7,
    "lo": 6599,
    "hi": 25536,
-   "med": 15199,
+   "med": 15209,
    "n": 40
   },
   {
    "exp": 8,
    "lo": 6248,
    "hi": 25910,
-   "med": 15583,
+   "med": 15594,
    "n": 31
   },
   {
    "exp": 9,
    "lo": 10010,
    "hi": 29298,
-   "med": 17223,
+   "med": 17237,
    "n": 24
   },
   {
    "exp": 10,
-   "lo": 10766,
+   "lo": 10798,
    "hi": 35377,
-   "med": 19172,
+   "med": 19188,
    "n": 17
   },
   {
    "exp": 11,
-   "lo": 10503,
+   "lo": 10535,
    "hi": 34505,
-   "med": 18928,
+   "med": 18953,
    "n": 11
   },
   {
    "exp": 12,
-   "lo": 9847,
+   "lo": 9876,
    "hi": 38372,
-   "med": 18849,
+   "med": 18864,
    "n": 7
   },
   {
    "exp": 13,
-   "lo": 10503,
+   "lo": 10535,
    "hi": 37271,
-   "med": 19478,
+   "med": 19499,
    "n": 5
   },
   {
    "exp": 14,
-   "lo": 12166,
+   "lo": 12203,
    "hi": 36602,
-   "med": 21550,
+   "med": 21570,
    "n": 3
   },
   {
    "exp": 15,
-   "lo": 12035,
+   "lo": 12071,
    "hi": 35621,
-   "med": 21526,
+   "med": 21556,
    "n": 2
   },
   {
@@ -1795,84 +1805,84 @@
   },
   {
    "exp": 17,
-   "lo": 12691,
-   "hi": 31510,
-   "med": 18818,
+   "lo": 12730,
+   "hi": 31605,
+   "med": 18875,
    "n": 1
   }
  ],
  "pv": [
   {
    "exp": 0,
-   "med": 3689
+   "med": 3699
   },
   {
    "exp": 1,
-   "med": 4316
+   "med": 4330
   },
   {
    "exp": 2,
-   "med": 5377
+   "med": 5393
   },
   {
    "exp": 3,
-   "med": 7405
+   "med": 7427
   },
   {
    "exp": 4,
-   "med": 10406
+   "med": 10436
   },
   {
    "exp": 5,
-   "med": 12263
+   "med": 12300
   },
   {
    "exp": 6,
-   "med": 12852
+   "med": 12891
   },
   {
    "exp": 7,
-   "med": 14897
+   "med": 14942
   },
   {
    "exp": 8,
-   "med": 15039
+   "med": 15084
   },
   {
    "exp": 9,
-   "med": 16127
+   "med": 16176
   },
   {
    "exp": 10,
-   "med": 17855
+   "med": 17909
   },
   {
    "exp": 11,
-   "med": 17775
+   "med": 17829
   },
   {
    "exp": 12,
-   "med": 17155
+   "med": 17207
   },
   {
    "exp": 13,
-   "med": 17505
+   "med": 17558
   },
   {
    "exp": 14,
-   "med": 20044
+   "med": 20104
   },
   {
    "exp": 15,
-   "med": 20132
+   "med": 20192
   },
   {
    "exp": 16,
-   "med": 20044
+   "med": 20104
   },
   {
    "exp": 17,
-   "med": 18818
+   "med": 18875
   }
  ],
  "por_ano_sm": [
@@ -2010,7 +2020,7 @@
   },
   {
    "ano": 2023,
-   "n": 148,
+   "n": 149,
    "med_real": 5784,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -2021,7 +2031,7 @@
   },
   {
    "ano": 2024,
-   "n": 151,
+   "n": 152,
    "med_real": 7972,
    "med_nominal": 7289,
    "sm_ano": 1412.0,
@@ -2032,7 +2042,7 @@
   },
   {
    "ano": 2025,
-   "n": 152,
+   "n": 153,
    "med_real": 11118,
    "med_nominal": 10675,
    "sm_ano": 1518.0,
@@ -2043,14 +2053,14 @@
   },
   {
    "ano": 2026,
-   "n": 148,
-   "med_real": 11554,
-   "med_nominal": 11554,
+   "n": 149,
+   "med_real": 11589,
+   "med_nominal": 11589,
    "sm_ano": 1621.0,
-   "em_sm": 7.13,
-   "acima_sm_nominal": 9933,
-   "p25_sm": 4.84,
-   "p75_sm": 10.97
+   "em_sm": 7.15,
+   "acima_sm_nominal": 9968,
+   "p25_sm": 4.86,
+   "p75_sm": 10.76
   }
  ],
  "series_por_perfil": {
@@ -2162,9 +2172,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -2281,9 +2291,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -2400,9 +2410,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -2545,9 +2555,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 14880,
-    "p25": 10175,
-    "p75": 18424,
+    "med": 14925,
+    "p25": 10206,
+    "p75": 18480,
     "n": 14,
     "intern": false,
     "bolsa_doc": false,
@@ -2742,9 +2752,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 17505,
-    "p25": 14004,
-    "p75": 20478,
+    "med": 17558,
+    "p25": 14047,
+    "p75": 20540,
     "n": 13,
     "intern": false,
     "bolsa_doc": false,
@@ -2939,9 +2949,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -3071,9 +3081,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -3190,9 +3200,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -3309,9 +3319,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -3454,9 +3464,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -3612,9 +3622,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -4047,9 +4057,9 @@
    {
     "ano": 2026,
     "exp": 10,
-    "med": 20478,
-    "p25": 18270,
-    "p75": 29322,
+    "med": 20540,
+    "p25": 18325,
+    "p75": 29410,
     "n": 11,
     "intern": false,
     "bolsa_doc": false,
@@ -4244,9 +4254,9 @@
    {
     "ano": 2026,
     "exp": 13,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 32735,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 32834,
     "n": 95,
     "intern": false,
     "bolsa_doc": false,
@@ -4707,9 +4717,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -4878,9 +4888,9 @@
    {
     "ano": 2026,
     "exp": 12,
-    "med": 17155,
-    "p25": 9847,
-    "p75": 29212,
+    "med": 17207,
+    "p25": 9876,
+    "p75": 29300,
     "n": 98,
     "intern": false,
     "bolsa_doc": false,
@@ -5049,9 +5059,9 @@
    {
     "ano": 2026,
     "exp": 10,
-    "med": 17505,
-    "p25": 10766,
-    "p75": 31072,
+    "med": 17558,
+    "p25": 10798,
+    "p75": 31166,
     "n": 119,
     "intern": false,
     "bolsa_doc": false,
@@ -5233,9 +5243,9 @@
    {
     "ano": 2026,
     "exp": 10,
-    "med": 17505,
-    "p25": 10766,
-    "p75": 31072,
+    "med": 17558,
+    "p25": 10798,
+    "p75": 31166,
     "n": 119,
     "intern": false,
     "bolsa_doc": false,
@@ -5378,9 +5388,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -5655,9 +5665,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -5947,9 +5957,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -6105,9 +6115,9 @@
    {
     "ano": 2026,
     "exp": 11,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 30306,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 30398,
     "n": 120,
     "intern": false,
     "bolsa_doc": false,
@@ -6250,9 +6260,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -6447,9 +6457,9 @@
    {
     "ano": 2026,
     "exp": 11,
-    "med": 20478,
-    "p25": 19256,
-    "p75": 28009,
+    "med": 20540,
+    "p25": 19314,
+    "p75": 28093,
     "n": 9,
     "intern": false,
     "bolsa_doc": false,
@@ -6618,9 +6628,9 @@
    {
     "ano": 2026,
     "exp": 11,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 30306,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 30398,
     "n": 120,
     "intern": false,
     "bolsa_doc": false,
@@ -6776,9 +6786,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -6921,9 +6931,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -7040,9 +7050,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -7211,9 +7221,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -7369,9 +7379,9 @@
    {
     "ano": 2026,
     "exp": 10,
-    "med": 17505,
-    "p25": 10766,
-    "p75": 31072,
+    "med": 17558,
+    "p25": 10798,
+    "p75": 31166,
     "n": 119,
     "intern": false,
     "bolsa_doc": false,
@@ -7488,9 +7498,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 14004,
-    "p25": 9847,
-    "p75": 17394,
+    "med": 14047,
+    "p25": 9876,
+    "p75": 17447,
     "n": 11,
     "intern": false,
     "bolsa_doc": false,
@@ -7620,9 +7630,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -7752,9 +7762,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -7871,9 +7881,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -8068,9 +8078,9 @@
    {
     "ano": 2026,
     "exp": 13,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 32735,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 32834,
     "n": 95,
     "intern": false,
     "bolsa_doc": false,
@@ -8226,9 +8236,9 @@
    {
     "ano": 2026,
     "exp": 11,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 30306,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 30398,
     "n": 120,
     "intern": false,
     "bolsa_doc": false,
@@ -8358,9 +8368,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -8464,9 +8474,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -8583,9 +8593,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -8847,9 +8857,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -9018,9 +9028,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -9072,9 +9082,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -9126,9 +9136,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -9180,9 +9190,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -9247,9 +9257,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -9301,9 +9311,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -9316,9 +9326,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -9357,9 +9367,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -9478,9 +9488,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -9597,9 +9607,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -9822,9 +9832,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -9889,9 +9899,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -9930,9 +9940,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -9984,9 +9994,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -10064,9 +10074,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -10144,9 +10154,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -10211,9 +10221,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 5252,
-    "p25": 2437,
-    "p75": 6302,
+    "med": 5268,
+    "p25": 2444,
+    "p75": 6321,
     "n": 17,
     "intern": false,
     "bolsa_doc": false,
@@ -10239,9 +10249,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -10293,9 +10303,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 5252,
-    "p25": 2437,
-    "p75": 6302,
+    "med": 5268,
+    "p25": 2444,
+    "p75": 6321,
     "n": 17,
     "intern": false,
     "bolsa_doc": false,
@@ -10347,9 +10357,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 5252,
-    "p25": 2437,
-    "p75": 6302,
+    "med": 5268,
+    "p25": 2444,
+    "p75": 6321,
     "n": 17,
     "intern": false,
     "bolsa_doc": false,
@@ -10416,9 +10426,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -10483,9 +10493,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -10537,9 +10547,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -10591,9 +10601,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -10645,9 +10655,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 5252,
-    "p25": 2437,
-    "p75": 6302,
+    "med": 5268,
+    "p25": 2444,
+    "p75": 6321,
     "n": 17,
     "intern": false,
     "bolsa_doc": false,
@@ -10725,9 +10735,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -10844,9 +10854,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -10937,9 +10947,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 13392,
-    "p25": 9857,
-    "p75": 18185,
+    "med": 13432,
+    "p25": 9886,
+    "p75": 18240,
     "n": 16,
     "intern": false,
     "bolsa_doc": false,
@@ -11017,9 +11027,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -11162,9 +11172,9 @@
    {
     "ano": 2026,
     "exp": 9,
-    "med": 15930,
-    "p25": 10503,
-    "p75": 25733,
+    "med": 15978,
+    "p25": 10535,
+    "p75": 25811,
     "n": 131,
     "intern": false,
     "bolsa_doc": false,
@@ -11203,9 +11213,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -11309,9 +11319,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -11350,9 +11360,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 4197,
-    "p25": 2254,
-    "p75": 6302,
+    "med": 4210,
+    "p25": 2261,
+    "p75": 6321,
     "n": 12,
     "intern": false,
     "bolsa_doc": false,
@@ -11430,9 +11440,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -11603,9 +11613,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -11657,9 +11667,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -11737,9 +11747,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -11804,9 +11814,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -11871,9 +11881,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -11925,9 +11935,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -11966,9 +11976,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -12046,9 +12056,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -12113,9 +12123,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -12167,9 +12177,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -12234,9 +12244,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -12444,9 +12454,9 @@
    {
     "ano": 2026,
     "exp": 15,
-    "med": 20132,
-    "p25": 12035,
-    "p75": 31286,
+    "med": 20192,
+    "p25": 12071,
+    "p75": 31381,
     "n": 83,
     "intern": false,
     "bolsa_doc": false,
@@ -12537,9 +12547,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -12630,9 +12640,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -12762,9 +12772,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -12816,9 +12826,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 6302,
-    "p25": 5307,
-    "p75": 10241,
+    "med": 6321,
+    "p25": 5323,
+    "p75": 10272,
     "n": 18,
     "intern": false,
     "bolsa_doc": false,
@@ -12974,9 +12984,9 @@
    {
     "ano": 2026,
     "exp": 17,
-    "med": 18818,
-    "p25": 12691,
-    "p75": 31510,
+    "med": 18875,
+    "p25": 12730,
+    "p75": 31605,
     "n": 53,
     "intern": false,
     "bolsa_doc": false,
@@ -13080,9 +13090,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -13160,9 +13170,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -13227,9 +13237,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -13452,9 +13462,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -13610,9 +13620,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -13716,9 +13726,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -13887,9 +13897,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -14045,9 +14055,9 @@
    {
     "ano": 2026,
     "exp": 10,
-    "med": 17505,
-    "p25": 10766,
-    "p75": 31072,
+    "med": 17558,
+    "p25": 10798,
+    "p75": 31166,
     "n": 119,
     "intern": false,
     "bolsa_doc": false,
@@ -14112,9 +14122,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -14257,9 +14267,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -14376,9 +14386,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -14443,9 +14453,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -14497,9 +14507,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -14551,9 +14561,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -14618,9 +14628,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -14737,9 +14747,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -14817,9 +14827,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -14897,9 +14907,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -15016,9 +15026,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -15109,9 +15119,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -15228,9 +15238,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -15360,9 +15370,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -15427,9 +15437,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -15546,9 +15556,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -15652,9 +15662,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 15755,
-    "p25": 10022,
-    "p75": 18556,
+    "med": 15803,
+    "p25": 10052,
+    "p75": 18612,
     "n": 15,
     "intern": false,
     "bolsa_doc": false,
@@ -15784,9 +15794,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -15864,9 +15874,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -15959,9 +15969,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -16052,9 +16062,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -16171,9 +16181,9 @@
    {
     "ano": 2026,
     "exp": 6,
-    "med": 12604,
-    "p25": 8753,
-    "p75": 20132,
+    "med": 12642,
+    "p25": 8779,
+    "p75": 20192,
     "n": 191,
     "intern": false,
     "bolsa_doc": false,
@@ -16290,9 +16300,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 14004,
-    "p25": 9847,
-    "p75": 17394,
+    "med": 14047,
+    "p25": 9876,
+    "p75": 17447,
     "n": 11,
     "intern": false,
     "bolsa_doc": false,
@@ -16370,9 +16380,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -16504,9 +16514,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -16571,9 +16581,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 6302,
-    "p25": 5307,
-    "p75": 10241,
+    "med": 6321,
+    "p25": 5323,
+    "p75": 10272,
     "n": 18,
     "intern": false,
     "bolsa_doc": false,
@@ -16664,9 +16674,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -16863,9 +16873,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -16930,9 +16940,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -17140,9 +17150,9 @@
    {
     "ano": 2026,
     "exp": 14,
-    "med": 20044,
-    "p25": 12166,
-    "p75": 32560,
+    "med": 20104,
+    "p25": 12203,
+    "p75": 32658,
     "n": 92,
     "intern": false,
     "bolsa_doc": false,
@@ -17259,9 +17269,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -17300,9 +17310,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 2101,
-    "p25": 1576,
-    "p75": 3282,
+    "med": 2107,
+    "p25": 1580,
+    "p75": 3292,
     "n": 97,
     "intern": true,
     "bolsa_doc": false,
@@ -17380,9 +17390,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -17460,9 +17470,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -17605,9 +17615,9 @@
    {
     "ano": 2026,
     "exp": 8,
-    "med": 14880,
-    "p25": 10503,
-    "p75": 22757,
+    "med": 14925,
+    "p25": 10535,
+    "p75": 22826,
     "n": 127,
     "intern": false,
     "bolsa_doc": false,
@@ -17659,9 +17669,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 1812,
-    "p25": 1425,
-    "p75": 2783,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
     "n": 44,
     "intern": true,
     "bolsa_doc": false,
@@ -17778,9 +17788,9 @@
    {
     "ano": 2026,
     "exp": 5,
-    "med": 11554,
-    "p25": 7848,
-    "p75": 18403,
+    "med": 11589,
+    "p25": 7872,
+    "p75": 18458,
     "n": 208,
     "intern": false,
     "bolsa_doc": false,
@@ -17858,9 +17868,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -17925,9 +17935,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -18044,9 +18054,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -18085,9 +18095,9 @@
    {
     "ano": 2026,
     "exp": 1,
-    "med": 4201,
-    "p25": 3151,
-    "p75": 6565,
+    "med": 4214,
+    "p25": 3161,
+    "p75": 6584,
     "n": 97,
     "intern": false,
     "bolsa_doc": false,
@@ -18243,9 +18253,9 @@
    {
     "ano": 2026,
     "exp": 11,
-    "med": 17505,
-    "p25": 10503,
-    "p75": 30306,
+    "med": 17558,
+    "p25": 10535,
+    "p75": 30398,
     "n": 120,
     "intern": false,
     "bolsa_doc": false,
@@ -18375,9 +18385,9 @@
    {
     "ano": 2026,
     "exp": 2,
-    "med": 5252,
-    "p25": 3466,
-    "p75": 8403,
+    "med": 5268,
+    "p25": 3477,
+    "p75": 8428,
     "n": 145,
     "intern": false,
     "bolsa_doc": false,
@@ -18520,9 +18530,9 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
     "bolsa_doc": false,
@@ -18561,9 +18571,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 2098,
-    "p25": 1127,
-    "p75": 3151,
+    "med": 2105,
+    "p25": 1130,
+    "p75": 3160,
     "n": 12,
     "intern": true,
     "bolsa_doc": false,
@@ -18576,9 +18586,9 @@
    {
     "ano": 2026,
     "exp": 0,
-    "med": 3624,
-    "p25": 2849,
-    "p75": 5565,
+    "med": 3635,
+    "p25": 2858,
+    "p75": 5582,
     "n": 44,
     "intern": false,
     "bolsa_doc": false,
@@ -18760,9 +18770,9 @@
    {
     "ano": 2026,
     "exp": 12,
-    "med": 17155,
-    "p25": 9847,
-    "p75": 29212,
+    "med": 17207,
+    "p25": 9876,
+    "p75": 29300,
     "n": 98,
     "intern": false,
     "bolsa_doc": false,
@@ -18827,9 +18837,9 @@
    {
     "ano": 2026,
     "exp": 3,
-    "med": 7002,
-    "p25": 4376,
-    "p75": 11751,
+    "med": 7023,
+    "p25": 4390,
+    "p75": 11786,
     "n": 176,
     "intern": false,
     "bolsa_doc": false,
@@ -19000,9 +19010,9 @@
    {
     "ano": 2026,
     "exp": 4,
-    "med": 9891,
-    "p25": 6138,
-    "p75": 14880,
+    "med": 9920,
+    "p25": 6156,
+    "p75": 14925,
     "n": 210,
     "intern": false,
     "bolsa_doc": false,
@@ -19145,11 +19155,65 @@
    {
     "ano": 2026,
     "exp": 7,
-    "med": 15055,
-    "p25": 10438,
-    "p75": 22429,
+    "med": 15100,
+    "p25": 10469,
+    "p75": 22496,
     "n": 152,
     "intern": false,
+    "bolsa_doc": false,
+    "mkt_p25": null,
+    "mkt_med": null,
+    "mkt_p75": null
+   }
+  ],
+  "Perfil FL": [
+   {
+    "ano": 2023,
+    "exp": 0,
+    "med": 1996,
+    "p25": 1569,
+    "p75": 3065,
+    "n": 44,
+    "intern": true,
+    "bolsa_doc": false,
+    "mkt_p25": null,
+    "mkt_med": null,
+    "mkt_p75": null
+   },
+   {
+    "ano": 2024,
+    "exp": 0,
+    "med": 2063,
+    "p25": 1622,
+    "p75": 3168,
+    "n": 44,
+    "intern": true,
+    "bolsa_doc": false,
+    "mkt_p25": null,
+    "mkt_med": null,
+    "mkt_p75": null
+   },
+   {
+    "ano": 2025,
+    "exp": 0,
+    "med": 2037,
+    "p25": 1601,
+    "p75": 3128,
+    "n": 44,
+    "intern": true,
+    "bolsa_doc": false,
+    "mkt_p25": null,
+    "mkt_med": null,
+    "mkt_p75": null
+   },
+   {
+    "ano": 2026,
+    "exp": 0,
+    "med": 1818,
+    "p25": 1429,
+    "p75": 2791,
+    "n": 44,
+    "intern": true,
     "bolsa_doc": false,
     "mkt_p25": null,
     "mkt_med": null,
@@ -19173,7 +19237,7 @@
   "2023": 4.995,
   "2024": 5.3895,
   "2025": 5.5879,
-  "2026": 5.1772
+  "2026": 5.1928
  },
  "deflator_ipca_por_ano": {
   "2011": 2.2894,
@@ -19193,5 +19257,5 @@
   "2025": 1.0415,
   "2026": 1.0
  },
- "nota_cambio": "Cada ano usa o câmbio DAQUELE ano — nunca uma taxa única aplicada à série. Consequência de 2024 em diante: a edição do survey está congelada na de 2023, então a variação ano a ano nesses anos carrega o CÂMBIO, e não uma mudança de mercado medida. Nesse intervalo o câmbio variou 7.9%, e isso está dentro dos valores."
+ "nota_cambio": "Cada ano usa o câmbio DAQUELE ano — nunca uma taxa única aplicada à série. Consequência de 2024 em diante: a edição do survey está congelada na de 2023, então a variação ano a ano nesses anos carrega o CÂMBIO, e não uma mudança de mercado medida. Nesse intervalo o câmbio variou 7.6%, e isso está dentro dos valores."
 }

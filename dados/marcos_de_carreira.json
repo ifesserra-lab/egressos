@@ -1,0 +1,3447 @@
+{
+ "versao": 1,
+ "corte": "2026-07",
+ "limites": {
+  "n_minimo_grupo": 10,
+  "celula_minima": 5,
+  "em_risco_minimo": 5,
+  "confianca": 0.95,
+  "metodo_curva": "Kaplan–Meier; IC 95% log-log (Greenwood); mediana por inversão da banda",
+  "metodo_proporcao": "Wilson 95%"
+ },
+ "grupos": [
+  {
+   "grupo": "bolsa",
+   "rotulo": "Bolsa (pesquisa, extensão ou monitoria)",
+   "n": 46
+  },
+  {
+   "grupo": "formacao_sem_bolsa",
+   "rotulo": "Estágio ou outra formação, sem bolsa",
+   "n": 105
+  },
+  {
+   "grupo": "direto",
+   "rotulo": "Direto ao mercado",
+   "n": 17
+  },
+  {
+   "grupo": "pendente",
+   "rotulo": "Pendente de decisão",
+   "n": 0,
+   "comparado": false
+  }
+ ],
+ "ressalvas": [
+  {
+   "codigo": "associacao_nao_causa",
+   "titulo": "Associação, não causa",
+   "texto": "Mostra associação, não causa: quem fez bolsa pode ser diferente de quem não fez em muita coisa que não medimos."
+  },
+  {
+   "codigo": "so_localizados_no_linkedin",
+   "titulo": "Só quem foi achado no LinkedIn",
+   "texto": "Só entram egressos localizados no LinkedIn. O que a pessoa não pôs no perfil não existe aqui."
+  },
+  {
+   "codigo": "origem_no_texto_do_perfil",
+   "titulo": "Início do curso lido do perfil",
+   "texto": "O início e o fim do curso vêm do texto de formação do próprio perfil, e só entra quem tem o curso do Ifes datado nele. Pessoas com o curso datado, por grupo: Bolsa (pesquisa, extensão ou monitoria): 22 de 46; Estágio ou outra formação, sem bolsa: 83 de 105; Direto ao mercado: 7 de 17. Quase todas são de turmas recentes. Quando o perfil só traz o ano, o início conta como janeiro e o fim como julho."
+  },
+  {
+   "codigo": "tamanho_e_efeito_minimo",
+   "titulo": "Grupos pequenos",
+   "texto": "Com grupos deste tamanho, diferenças menores que 34 pontos percentuais entre Bolsa (pesquisa, extensão ou monitoria) e Estágio ou outra formação, sem bolsa podem ser acaso (na porta de entrada, o grupo inteiro conta: 25 pontos). Nada aqui é \"significativo\": são descrições do que o grupo mostra, não testes."
+  },
+  {
+   "codigo": "renda_nao_compara",
+   "titulo": "Por que não comparamos renda",
+   "texto": "A renda estimada não compara grupos: ela é calculada pelos anos de experiência, então mediria o modelo, não a carreira."
+  },
+  {
+   "codigo": "quem_conta_como_bolsista",
+   "titulo": "Quem conta como bolsista",
+   "texto": "Bolsista é quem teve, na formação, ao menos um vínculo pago por bolsa de pesquisa, extensão ou monitoria. Casos duvidosos foram decididos um a um, e se parte deles foi bolsa registrada como estágio, os bolsistas estão subcontados."
+  },
+  {
+   "codigo": "direto_e_estrutural",
+   "titulo": "Direto ao mercado",
+   "texto": "O grupo direto não tem vínculo de formação por definição: o primeiro vínculo dele é o primeiro emprego."
+  },
+  {
+   "codigo": "retrato_da_coleta",
+   "titulo": "Retrato da coleta",
+   "texto": "O perfil conta como estava na coleta; a data de corte é julho de 2026. Quem ainda não tinha o primeiro emprego nessa data aparece como \"ainda não chegou\", não como \"nunca chegará\"."
+  },
+  {
+   "codigo": "nivel_so_pelo_titulo",
+   "titulo": "Nível lido só do título",
+   "texto": "O nível vem só das palavras do título do cargo (sênior, pleno, júnior, especialista, \"lead\", coordenação e parecidas), como palavra inteira; os anos de carreira não entram. \"Gerente\", \"líder\" e \"manager\" não estão na lista, então parte da liderança de gestão não aparece. O marco de primeiro cargo sênior ou de liderança só enxerga as palavras de sênior e de especialista dessa lista."
+  },
+  {
+   "codigo": "permanencia_nao_medida",
+   "titulo": "Permanência em tecnologia não é medida",
+   "texto": "O cadastro só tem quem está em tecnologia; permanência não é medida. Quem saiu da área não aparece, então não dá para dizer quanto tempo cada grupo ficou nela."
+  }
+ ],
+ "primeiro_emprego": {
+  "desde": "inicio_da_formacao",
+  "ressalvas": [
+   "associacao_nao_causa",
+   "so_localizados_no_linkedin",
+   "origem_no_texto_do_perfil",
+   "tamanho_e_efeito_minimo",
+   "renda_nao_compara",
+   "quem_conta_como_bolsista",
+   "direto_e_estrutural",
+   "retrato_da_coleta"
+  ],
+  "cobertura": [
+   {
+    "grupo": "bolsa",
+    "n_grupo": 46,
+    "com_origem": 22,
+    "origem_so_com_ano": 4,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "n_grupo": 105,
+    "com_origem": 83,
+    "origem_so_com_ano": 35,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 18
+     },
+     {
+      "motivo": "sem_datas",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "grupo": "direto",
+    "n_grupo": 17,
+    "com_origem": 7,
+    "origem_so_com_ano": 4,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 9
+     },
+     {
+      "motivo": "sem_datas",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "por_grupo": [
+   {
+    "grupo": "bolsa",
+    "publicado": true,
+    "n": 22,
+    "eventos": 19,
+    "censurados": 3,
+    "tempo_zero": 1,
+    "mediana_meses": 57,
+    "mediana_ic95": [
+     42,
+     66
+    ],
+    "curva": [
+     {
+      "mes": 0,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 22
+     },
+     {
+      "mes": 1,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 2,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 3,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 4,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 5,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 6,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 7,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 8,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 9,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 10,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 11,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 12,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 13,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 14,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 15,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 16,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 17,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 18,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 19,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 20,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 21,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 22,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 23,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 24,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 25,
+      "proporcao": 0.045,
+      "ic_inf": 0.007,
+      "ic_sup": 0.281,
+      "em_risco": 21
+     },
+     {
+      "mes": 26,
+      "proporcao": 0.091,
+      "ic_inf": 0.024,
+      "ic_sup": 0.317,
+      "em_risco": 21
+     },
+     {
+      "mes": 27,
+      "proporcao": 0.091,
+      "ic_inf": 0.024,
+      "ic_sup": 0.317,
+      "em_risco": 20
+     },
+     {
+      "mes": 28,
+      "proporcao": 0.091,
+      "ic_inf": 0.024,
+      "ic_sup": 0.317,
+      "em_risco": 20
+     },
+     {
+      "mes": 29,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 20
+     },
+     {
+      "mes": 30,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 31,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 32,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 33,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 34,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 35,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 36,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 37,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 38,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 39,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 40,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 19
+     },
+     {
+      "mes": 41,
+      "proporcao": 0.136,
+      "ic_inf": 0.046,
+      "ic_sup": 0.366,
+      "em_risco": 18
+     },
+     {
+      "mes": 42,
+      "proporcao": 0.28,
+      "ic_inf": 0.137,
+      "ic_sup": 0.521,
+      "em_risco": 18
+     },
+     {
+      "mes": 43,
+      "proporcao": 0.328,
+      "ic_inf": 0.172,
+      "ic_sup": 0.569,
+      "em_risco": 15
+     },
+     {
+      "mes": 44,
+      "proporcao": 0.328,
+      "ic_inf": 0.172,
+      "ic_sup": 0.569,
+      "em_risco": 14
+     },
+     {
+      "mes": 45,
+      "proporcao": 0.376,
+      "ic_inf": 0.209,
+      "ic_sup": 0.614,
+      "em_risco": 14
+     },
+     {
+      "mes": 46,
+      "proporcao": 0.376,
+      "ic_inf": 0.209,
+      "ic_sup": 0.614,
+      "em_risco": 13
+     },
+     {
+      "mes": 47,
+      "proporcao": 0.376,
+      "ic_inf": 0.209,
+      "ic_sup": 0.614,
+      "em_risco": 13
+     },
+     {
+      "mes": 48,
+      "proporcao": 0.376,
+      "ic_inf": 0.209,
+      "ic_sup": 0.614,
+      "em_risco": 13
+     },
+     {
+      "mes": 49,
+      "proporcao": 0.424,
+      "ic_inf": 0.247,
+      "ic_sup": 0.658,
+      "em_risco": 13
+     },
+     {
+      "mes": 50,
+      "proporcao": 0.424,
+      "ic_inf": 0.247,
+      "ic_sup": 0.658,
+      "em_risco": 12
+     },
+     {
+      "mes": 51,
+      "proporcao": 0.424,
+      "ic_inf": 0.247,
+      "ic_sup": 0.658,
+      "em_risco": 12
+     },
+     {
+      "mes": 52,
+      "proporcao": 0.472,
+      "ic_inf": 0.288,
+      "ic_sup": 0.7,
+      "em_risco": 12
+     },
+     {
+      "mes": 53,
+      "proporcao": 0.472,
+      "ic_inf": 0.288,
+      "ic_sup": 0.7,
+      "em_risco": 10
+     },
+     {
+      "mes": 54,
+      "proporcao": 0.472,
+      "ic_inf": 0.288,
+      "ic_sup": 0.7,
+      "em_risco": 10
+     },
+     {
+      "mes": 55,
+      "proporcao": 0.472,
+      "ic_inf": 0.288,
+      "ic_sup": 0.7,
+      "em_risco": 10
+     },
+     {
+      "mes": 56,
+      "proporcao": 0.472,
+      "ic_inf": 0.288,
+      "ic_sup": 0.7,
+      "em_risco": 10
+     },
+     {
+      "mes": 57,
+      "proporcao": 0.525,
+      "ic_inf": 0.333,
+      "ic_sup": 0.746,
+      "em_risco": 10
+     },
+     {
+      "mes": 58,
+      "proporcao": 0.525,
+      "ic_inf": 0.333,
+      "ic_sup": 0.746,
+      "em_risco": 9
+     },
+     {
+      "mes": 59,
+      "proporcao": 0.525,
+      "ic_inf": 0.333,
+      "ic_sup": 0.746,
+      "em_risco": 9
+     },
+     {
+      "mes": 60,
+      "proporcao": 0.525,
+      "ic_inf": 0.333,
+      "ic_sup": 0.746,
+      "em_risco": 9
+     },
+     {
+      "mes": 61,
+      "proporcao": 0.631,
+      "ic_inf": 0.429,
+      "ic_sup": 0.83,
+      "em_risco": 9
+     },
+     {
+      "mes": 62,
+      "proporcao": 0.631,
+      "ic_inf": 0.429,
+      "ic_sup": 0.83,
+      "em_risco": 7
+     },
+     {
+      "mes": 63,
+      "proporcao": 0.631,
+      "ic_inf": 0.429,
+      "ic_sup": 0.83,
+      "em_risco": 7
+     },
+     {
+      "mes": 64,
+      "proporcao": 0.683,
+      "ic_inf": 0.48,
+      "ic_sup": 0.867,
+      "em_risco": 7
+     },
+     {
+      "mes": 65,
+      "proporcao": 0.683,
+      "ic_inf": 0.48,
+      "ic_sup": 0.867,
+      "em_risco": 6
+     },
+     {
+      "mes": 66,
+      "proporcao": 0.736,
+      "ic_inf": 0.534,
+      "ic_sup": 0.902,
+      "em_risco": 6
+     },
+     {
+      "mes": 67,
+      "proporcao": 0.736,
+      "ic_inf": 0.534,
+      "ic_sup": 0.902,
+      "em_risco": 5
+     },
+     {
+      "mes": 68,
+      "proporcao": 0.736,
+      "ic_inf": 0.534,
+      "ic_sup": 0.902,
+      "em_risco": 5
+     },
+     {
+      "mes": 69,
+      "proporcao": 0.736,
+      "ic_inf": 0.534,
+      "ic_sup": 0.902,
+      "em_risco": 5
+     }
+    ]
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "publicado": true,
+    "n": 83,
+    "eventos": 80,
+    "censurados": 3,
+    "tempo_zero": 4,
+    "mediana_meses": 47,
+    "mediana_ic95": [
+     39,
+     51
+    ],
+    "curva": [
+     {
+      "mes": 0,
+      "proporcao": 0.048,
+      "ic_inf": 0.018,
+      "ic_sup": 0.123,
+      "em_risco": 83
+     },
+     {
+      "mes": 1,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 79
+     },
+     {
+      "mes": 2,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 78
+     },
+     {
+      "mes": 3,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 78
+     },
+     {
+      "mes": 4,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 78
+     },
+     {
+      "mes": 5,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 78
+     },
+     {
+      "mes": 6,
+      "proporcao": 0.06,
+      "ic_inf": 0.026,
+      "ic_sup": 0.139,
+      "em_risco": 78
+     },
+     {
+      "mes": 7,
+      "proporcao": 0.084,
+      "ic_inf": 0.041,
+      "ic_sup": 0.169,
+      "em_risco": 78
+     },
+     {
+      "mes": 8,
+      "proporcao": 0.084,
+      "ic_inf": 0.041,
+      "ic_sup": 0.169,
+      "em_risco": 76
+     },
+     {
+      "mes": 9,
+      "proporcao": 0.084,
+      "ic_inf": 0.041,
+      "ic_sup": 0.169,
+      "em_risco": 76
+     },
+     {
+      "mes": 10,
+      "proporcao": 0.084,
+      "ic_inf": 0.041,
+      "ic_sup": 0.169,
+      "em_risco": 76
+     },
+     {
+      "mes": 11,
+      "proporcao": 0.084,
+      "ic_inf": 0.041,
+      "ic_sup": 0.169,
+      "em_risco": 76
+     },
+     {
+      "mes": 12,
+      "proporcao": 0.096,
+      "ic_inf": 0.049,
+      "ic_sup": 0.183,
+      "em_risco": 76
+     },
+     {
+      "mes": 13,
+      "proporcao": 0.096,
+      "ic_inf": 0.049,
+      "ic_sup": 0.183,
+      "em_risco": 75
+     },
+     {
+      "mes": 14,
+      "proporcao": 0.12,
+      "ic_inf": 0.067,
+      "ic_sup": 0.212,
+      "em_risco": 75
+     },
+     {
+      "mes": 15,
+      "proporcao": 0.12,
+      "ic_inf": 0.067,
+      "ic_sup": 0.212,
+      "em_risco": 73
+     },
+     {
+      "mes": 16,
+      "proporcao": 0.133,
+      "ic_inf": 0.076,
+      "ic_sup": 0.227,
+      "em_risco": 73
+     },
+     {
+      "mes": 17,
+      "proporcao": 0.133,
+      "ic_inf": 0.076,
+      "ic_sup": 0.227,
+      "em_risco": 72
+     },
+     {
+      "mes": 18,
+      "proporcao": 0.133,
+      "ic_inf": 0.076,
+      "ic_sup": 0.227,
+      "em_risco": 72
+     },
+     {
+      "mes": 19,
+      "proporcao": 0.133,
+      "ic_inf": 0.076,
+      "ic_sup": 0.227,
+      "em_risco": 72
+     },
+     {
+      "mes": 20,
+      "proporcao": 0.157,
+      "ic_inf": 0.094,
+      "ic_sup": 0.254,
+      "em_risco": 72
+     },
+     {
+      "mes": 21,
+      "proporcao": 0.157,
+      "ic_inf": 0.094,
+      "ic_sup": 0.254,
+      "em_risco": 70
+     },
+     {
+      "mes": 22,
+      "proporcao": 0.157,
+      "ic_inf": 0.094,
+      "ic_sup": 0.254,
+      "em_risco": 70
+     },
+     {
+      "mes": 23,
+      "proporcao": 0.157,
+      "ic_inf": 0.094,
+      "ic_sup": 0.254,
+      "em_risco": 70
+     },
+     {
+      "mes": 24,
+      "proporcao": 0.157,
+      "ic_inf": 0.094,
+      "ic_sup": 0.254,
+      "em_risco": 70
+     },
+     {
+      "mes": 25,
+      "proporcao": 0.169,
+      "ic_inf": 0.104,
+      "ic_sup": 0.268,
+      "em_risco": 70
+     },
+     {
+      "mes": 26,
+      "proporcao": 0.181,
+      "ic_inf": 0.113,
+      "ic_sup": 0.282,
+      "em_risco": 69
+     },
+     {
+      "mes": 27,
+      "proporcao": 0.193,
+      "ic_inf": 0.123,
+      "ic_sup": 0.295,
+      "em_risco": 68
+     },
+     {
+      "mes": 28,
+      "proporcao": 0.229,
+      "ic_inf": 0.153,
+      "ic_sup": 0.335,
+      "em_risco": 67
+     },
+     {
+      "mes": 29,
+      "proporcao": 0.253,
+      "ic_inf": 0.173,
+      "ic_sup": 0.361,
+      "em_risco": 64
+     },
+     {
+      "mes": 30,
+      "proporcao": 0.265,
+      "ic_inf": 0.183,
+      "ic_sup": 0.374,
+      "em_risco": 62
+     },
+     {
+      "mes": 31,
+      "proporcao": 0.277,
+      "ic_inf": 0.194,
+      "ic_sup": 0.387,
+      "em_risco": 61
+     },
+     {
+      "mes": 32,
+      "proporcao": 0.277,
+      "ic_inf": 0.194,
+      "ic_sup": 0.387,
+      "em_risco": 60
+     },
+     {
+      "mes": 33,
+      "proporcao": 0.301,
+      "ic_inf": 0.215,
+      "ic_sup": 0.412,
+      "em_risco": 60
+     },
+     {
+      "mes": 34,
+      "proporcao": 0.313,
+      "ic_inf": 0.225,
+      "ic_sup": 0.425,
+      "em_risco": 58
+     },
+     {
+      "mes": 35,
+      "proporcao": 0.325,
+      "ic_inf": 0.236,
+      "ic_sup": 0.437,
+      "em_risco": 57
+     },
+     {
+      "mes": 36,
+      "proporcao": 0.349,
+      "ic_inf": 0.258,
+      "ic_sup": 0.462,
+      "em_risco": 56
+     },
+     {
+      "mes": 37,
+      "proporcao": 0.386,
+      "ic_inf": 0.291,
+      "ic_sup": 0.499,
+      "em_risco": 54
+     },
+     {
+      "mes": 38,
+      "proporcao": 0.386,
+      "ic_inf": 0.291,
+      "ic_sup": 0.499,
+      "em_risco": 51
+     },
+     {
+      "mes": 39,
+      "proporcao": 0.398,
+      "ic_inf": 0.302,
+      "ic_sup": 0.511,
+      "em_risco": 51
+     },
+     {
+      "mes": 40,
+      "proporcao": 0.398,
+      "ic_inf": 0.302,
+      "ic_sup": 0.511,
+      "em_risco": 50
+     },
+     {
+      "mes": 41,
+      "proporcao": 0.41,
+      "ic_inf": 0.313,
+      "ic_sup": 0.523,
+      "em_risco": 50
+     },
+     {
+      "mes": 42,
+      "proporcao": 0.422,
+      "ic_inf": 0.324,
+      "ic_sup": 0.535,
+      "em_risco": 49
+     },
+     {
+      "mes": 43,
+      "proporcao": 0.434,
+      "ic_inf": 0.335,
+      "ic_sup": 0.547,
+      "em_risco": 47
+     },
+     {
+      "mes": 44,
+      "proporcao": 0.446,
+      "ic_inf": 0.347,
+      "ic_sup": 0.559,
+      "em_risco": 46
+     },
+     {
+      "mes": 45,
+      "proporcao": 0.459,
+      "ic_inf": 0.359,
+      "ic_sup": 0.572,
+      "em_risco": 45
+     },
+     {
+      "mes": 46,
+      "proporcao": 0.483,
+      "ic_inf": 0.382,
+      "ic_sup": 0.596,
+      "em_risco": 44
+     },
+     {
+      "mes": 47,
+      "proporcao": 0.508,
+      "ic_inf": 0.406,
+      "ic_sup": 0.619,
+      "em_risco": 42
+     },
+     {
+      "mes": 48,
+      "proporcao": 0.569,
+      "ic_inf": 0.466,
+      "ic_sup": 0.677,
+      "em_risco": 40
+     },
+     {
+      "mes": 49,
+      "proporcao": 0.594,
+      "ic_inf": 0.49,
+      "ic_sup": 0.7,
+      "em_risco": 35
+     },
+     {
+      "mes": 50,
+      "proporcao": 0.594,
+      "ic_inf": 0.49,
+      "ic_sup": 0.7,
+      "em_risco": 33
+     },
+     {
+      "mes": 51,
+      "proporcao": 0.606,
+      "ic_inf": 0.503,
+      "ic_sup": 0.712,
+      "em_risco": 33
+     },
+     {
+      "mes": 52,
+      "proporcao": 0.619,
+      "ic_inf": 0.515,
+      "ic_sup": 0.723,
+      "em_risco": 32
+     },
+     {
+      "mes": 53,
+      "proporcao": 0.619,
+      "ic_inf": 0.515,
+      "ic_sup": 0.723,
+      "em_risco": 30
+     },
+     {
+      "mes": 54,
+      "proporcao": 0.644,
+      "ic_inf": 0.541,
+      "ic_sup": 0.746,
+      "em_risco": 30
+     },
+     {
+      "mes": 55,
+      "proporcao": 0.67,
+      "ic_inf": 0.568,
+      "ic_sup": 0.77,
+      "em_risco": 27
+     },
+     {
+      "mes": 56,
+      "proporcao": 0.67,
+      "ic_inf": 0.568,
+      "ic_sup": 0.77,
+      "em_risco": 25
+     },
+     {
+      "mes": 57,
+      "proporcao": 0.697,
+      "ic_inf": 0.595,
+      "ic_sup": 0.793,
+      "em_risco": 25
+     },
+     {
+      "mes": 58,
+      "proporcao": 0.71,
+      "ic_inf": 0.609,
+      "ic_sup": 0.805,
+      "em_risco": 23
+     },
+     {
+      "mes": 59,
+      "proporcao": 0.723,
+      "ic_inf": 0.623,
+      "ic_sup": 0.816,
+      "em_risco": 22
+     },
+     {
+      "mes": 60,
+      "proporcao": 0.763,
+      "ic_inf": 0.665,
+      "ic_sup": 0.849,
+      "em_risco": 21
+     },
+     {
+      "mes": 61,
+      "proporcao": 0.815,
+      "ic_inf": 0.723,
+      "ic_sup": 0.892,
+      "em_risco": 18
+     },
+     {
+      "mes": 62,
+      "proporcao": 0.829,
+      "ic_inf": 0.737,
+      "ic_sup": 0.902,
+      "em_risco": 14
+     },
+     {
+      "mes": 63,
+      "proporcao": 0.829,
+      "ic_inf": 0.737,
+      "ic_sup": 0.902,
+      "em_risco": 13
+     },
+     {
+      "mes": 64,
+      "proporcao": 0.855,
+      "ic_inf": 0.768,
+      "ic_sup": 0.922,
+      "em_risco": 13
+     },
+     {
+      "mes": 65,
+      "proporcao": 0.881,
+      "ic_inf": 0.799,
+      "ic_sup": 0.941,
+      "em_risco": 11
+     },
+     {
+      "mes": 66,
+      "proporcao": 0.881,
+      "ic_inf": 0.799,
+      "ic_sup": 0.941,
+      "em_risco": 9
+     },
+     {
+      "mes": 67,
+      "proporcao": 0.908,
+      "ic_inf": 0.831,
+      "ic_sup": 0.959,
+      "em_risco": 9
+     },
+     {
+      "mes": 68,
+      "proporcao": 0.908,
+      "ic_inf": 0.831,
+      "ic_sup": 0.959,
+      "em_risco": 7
+     },
+     {
+      "mes": 69,
+      "proporcao": 0.921,
+      "ic_inf": 0.847,
+      "ic_sup": 0.968,
+      "em_risco": 7
+     },
+     {
+      "mes": 70,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 6
+     },
+     {
+      "mes": 71,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 72,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 73,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 74,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 75,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 76,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 77,
+      "proporcao": 0.934,
+      "ic_inf": 0.864,
+      "ic_sup": 0.975,
+      "em_risco": 5
+     },
+     {
+      "mes": 78,
+      "proporcao": 0.947,
+      "ic_inf": 0.881,
+      "ic_sup": 0.983,
+      "em_risco": 5
+     }
+    ]
+   },
+   {
+    "grupo": "direto",
+    "publicado": false,
+    "motivo": "grupo_pequeno",
+    "n": 7
+   }
+  ],
+  "na_formatura": [
+   {
+    "grupo": "bolsa",
+    "publicado": true,
+    "formados": 19,
+    "ainda_cursando": 3,
+    "empregados": 11,
+    "proporcao": 0.579,
+    "ic95": [
+     0.363,
+     0.769
+    ]
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "publicado": true,
+    "formados": 77,
+    "ainda_cursando": 6,
+    "empregados": 64,
+    "proporcao": 0.831,
+    "ic95": [
+     0.732,
+     0.899
+    ]
+   },
+   {
+    "grupo": "direto",
+    "publicado": false,
+    "motivo": "grupo_pequeno",
+    "formados": 6
+   }
+  ],
+  "efeito_minimo_detectavel_pp": [
+   {
+    "entre": [
+     "bolsa",
+     "formacao_sem_bolsa"
+    ],
+    "pp": 34
+   }
+  ]
+ },
+ "porta_de_entrada": {
+  "ressalvas": [
+   "associacao_nao_causa",
+   "so_localizados_no_linkedin",
+   "tamanho_e_efeito_minimo",
+   "nivel_so_pelo_titulo",
+   "quem_conta_como_bolsista",
+   "direto_e_estrutural",
+   "retrato_da_coleta"
+  ],
+  "dimensoes": [
+   {
+    "dimensao": "tipo",
+    "rotulo": "Tipo de vínculo"
+   },
+   {
+    "dimensao": "nivel_no_titulo",
+    "rotulo": "Nível escrito no título"
+   },
+   {
+    "dimensao": "empregador",
+    "rotulo": "Empregador"
+   }
+  ],
+  "por_grupo": [
+   {
+    "grupo": "bolsa",
+    "publicado": true,
+    "n_grupo": 46,
+    "com_primeiro_emprego": 43,
+    "sem_primeiro_emprego": 3,
+    "dimensoes": {
+     "tipo": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "emprego",
+        "n": 36,
+        "proporcao": 0.837,
+        "ic95": [
+         0.7,
+         0.919
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 7,
+        "proporcao": 0.163,
+        "ic95": [
+         0.081,
+         0.3
+        ]
+       }
+      ]
+     },
+     "nivel_no_titulo": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "outros_ou_nao_identificado",
+        "n": 37,
+        "proporcao": 0.86,
+        "ic95": [
+         0.727,
+         0.934
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 6,
+        "proporcao": 0.14,
+        "ic95": [
+         0.066,
+         0.273
+        ]
+       }
+      ]
+     },
+     "empregador": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "privado",
+        "n": 23,
+        "proporcao": 0.535,
+        "ic95": [
+         0.389,
+         0.675
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 20,
+        "proporcao": 0.465,
+        "ic95": [
+         0.325,
+         0.611
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "publicado": true,
+    "n_grupo": 105,
+    "com_primeiro_emprego": 102,
+    "sem_primeiro_emprego": 3,
+    "dimensoes": {
+     "tipo": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "emprego",
+        "n": 89,
+        "proporcao": 0.873,
+        "ic95": [
+         0.794,
+         0.924
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 13,
+        "proporcao": 0.127,
+        "ic95": [
+         0.076,
+         0.206
+        ]
+       }
+      ]
+     },
+     "nivel_no_titulo": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "outros_ou_nao_identificado",
+        "n": 88,
+        "proporcao": 0.863,
+        "ic95": [
+         0.783,
+         0.916
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 14,
+        "proporcao": 0.137,
+        "ic95": [
+         0.084,
+         0.217
+        ]
+       }
+      ]
+     },
+     "empregador": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "nao_classificado",
+        "n": 58,
+        "proporcao": 0.569,
+        "ic95": [
+         0.472,
+         0.661
+        ]
+       },
+       {
+        "categoria": "privado",
+        "n": 30,
+        "proporcao": 0.294,
+        "ic95": [
+         0.214,
+         0.389
+        ]
+       },
+       {
+        "categoria": "publico",
+        "n": 14,
+        "proporcao": 0.137,
+        "ic95": [
+         0.084,
+         0.217
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "grupo": "direto",
+    "publicado": true,
+    "n_grupo": 17,
+    "com_primeiro_emprego": 17,
+    "sem_primeiro_emprego": 0,
+    "dimensoes": {
+     "tipo": {
+      "publicado": false,
+      "motivo": "sem_categoria_publicavel"
+     },
+     "nivel_no_titulo": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "outros_ou_nao_identificado",
+        "n": 17,
+        "proporcao": 1.0,
+        "ic95": [
+         0.816,
+         1.0
+        ]
+       }
+      ]
+     },
+     "empregador": {
+      "publicado": true,
+      "categorias": [
+       {
+        "categoria": "privado",
+        "n": 11,
+        "proporcao": 0.647,
+        "ic95": [
+         0.413,
+         0.827
+        ]
+       },
+       {
+        "categoria": "outros",
+        "n": 6,
+        "proporcao": 0.353,
+        "ic95": [
+         0.173,
+         0.587
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "efeito_minimo_detectavel_pp": [
+   {
+    "entre": [
+     "bolsa",
+     "formacao_sem_bolsa"
+    ],
+    "pp": 25
+   },
+   {
+    "entre": [
+     "bolsa",
+     "direto"
+    ],
+    "pp": 40
+   }
+  ]
+ },
+ "senior_ou_lideranca": {
+  "desde": "inicio_da_formacao",
+  "termos": [
+   "sênior",
+   "senior",
+   "lead",
+   "coorden",
+   "principal",
+   "staff",
+   "especialista"
+  ],
+  "ressalvas": [
+   "associacao_nao_causa",
+   "so_localizados_no_linkedin",
+   "origem_no_texto_do_perfil",
+   "tamanho_e_efeito_minimo",
+   "nivel_so_pelo_titulo",
+   "permanencia_nao_medida",
+   "quem_conta_como_bolsista",
+   "retrato_da_coleta"
+  ],
+  "cobertura": [
+   {
+    "grupo": "bolsa",
+    "n_grupo": 46,
+    "com_origem": 22,
+    "origem_so_com_ano": 4,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "n_grupo": 105,
+    "com_origem": 83,
+    "origem_so_com_ano": 35,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 18
+     },
+     {
+      "motivo": "sem_datas",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "grupo": "direto",
+    "n_grupo": 17,
+    "com_origem": 7,
+    "origem_so_com_ano": 4,
+    "fora": [
+     {
+      "motivo": "sem_registro",
+      "n": 9
+     },
+     {
+      "motivo": "sem_datas",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "por_grupo": [
+   {
+    "grupo": "bolsa",
+    "publicado": true,
+    "n": 22,
+    "eventos": 5,
+    "censurados": 17,
+    "tempo_zero": 0,
+    "mediana_meses": null,
+    "mediana_ic95": [
+     null,
+     null
+    ],
+    "curva": [
+     {
+      "mes": 0,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 1,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 2,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 3,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 4,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 5,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 6,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 7,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 8,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 9,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 10,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 11,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 12,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 13,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 14,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 15,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 16,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 17,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 18,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 19,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 20,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 21,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 22,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 23,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 24,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 25,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 26,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 27,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 28,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 29,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 30,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 31,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 32,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 33,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 34,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 35,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 36,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 37,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 38,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 39,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 22
+     },
+     {
+      "mes": 40,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 21
+     },
+     {
+      "mes": 41,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 42,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 43,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 44,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 45,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 46,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 47,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 48,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 49,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 50,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 51,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 52,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 20
+     },
+     {
+      "mes": 53,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 18
+     },
+     {
+      "mes": 54,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 17
+     },
+     {
+      "mes": 55,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 17
+     },
+     {
+      "mes": 56,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 17
+     },
+     {
+      "mes": 57,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 17
+     },
+     {
+      "mes": 58,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 16
+     },
+     {
+      "mes": 59,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 16
+     },
+     {
+      "mes": 60,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 16
+     },
+     {
+      "mes": 61,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 16
+     },
+     {
+      "mes": 62,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 16
+     },
+     {
+      "mes": 63,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 14
+     },
+     {
+      "mes": 64,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 13
+     },
+     {
+      "mes": 65,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 13
+     },
+     {
+      "mes": 66,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 12
+     },
+     {
+      "mes": 67,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 12
+     },
+     {
+      "mes": 68,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 12
+     },
+     {
+      "mes": 69,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 12
+     },
+     {
+      "mes": 70,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 71,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 72,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 73,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 74,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 75,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 76,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 77,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 78,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 79,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 80,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 81,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 82,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 83,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 84,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 10
+     },
+     {
+      "mes": 85,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 86,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 87,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 88,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 89,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 90,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 91,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 92,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 93,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 94,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 95,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 96,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 97,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 98,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 99,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 100,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 101,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 102,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 103,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 104,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 105,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 106,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 107,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 108,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 109,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 110,
+      "proporcao": 0.059,
+      "ic_inf": 0.009,
+      "ic_sup": 0.35,
+      "em_risco": 9
+     },
+     {
+      "mes": 111,
+      "proporcao": 0.163,
+      "ic_inf": 0.041,
+      "ic_sup": 0.535,
+      "em_risco": 9
+     },
+     {
+      "mes": 112,
+      "proporcao": 0.163,
+      "ic_inf": 0.041,
+      "ic_sup": 0.535,
+      "em_risco": 8
+     },
+     {
+      "mes": 113,
+      "proporcao": 0.163,
+      "ic_inf": 0.041,
+      "ic_sup": 0.535,
+      "em_risco": 8
+     },
+     {
+      "mes": 114,
+      "proporcao": 0.163,
+      "ic_inf": 0.041,
+      "ic_sup": 0.535,
+      "em_risco": 7
+     },
+     {
+      "mes": 115,
+      "proporcao": 0.331,
+      "ic_inf": 0.107,
+      "ic_sup": 0.76,
+      "em_risco": 5
+     }
+    ]
+   },
+   {
+    "grupo": "formacao_sem_bolsa",
+    "publicado": true,
+    "n": 83,
+    "eventos": 14,
+    "censurados": 69,
+    "tempo_zero": 0,
+    "mediana_meses": null,
+    "mediana_ic95": [
+     null,
+     null
+    ],
+    "curva": [
+     {
+      "mes": 0,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 1,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 2,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 3,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 4,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 5,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 6,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 7,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 8,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 9,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 10,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 11,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 12,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 13,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 14,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 15,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 16,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 17,
+      "proporcao": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.0,
+      "em_risco": 83
+     },
+     {
+      "mes": 18,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 83
+     },
+     {
+      "mes": 19,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 20,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 21,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 22,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 23,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 24,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 25,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 26,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 27,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 28,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 29,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 30,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 31,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 32,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 33,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 34,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 35,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 36,
+      "proporcao": 0.012,
+      "ic_inf": 0.002,
+      "ic_sup": 0.082,
+      "em_risco": 82
+     },
+     {
+      "mes": 37,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 82
+     },
+     {
+      "mes": 38,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 81
+     },
+     {
+      "mes": 39,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 81
+     },
+     {
+      "mes": 40,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 81
+     },
+     {
+      "mes": 41,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 80
+     },
+     {
+      "mes": 42,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 78
+     },
+     {
+      "mes": 43,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 77
+     },
+     {
+      "mes": 44,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 77
+     },
+     {
+      "mes": 45,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 77
+     },
+     {
+      "mes": 46,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 77
+     },
+     {
+      "mes": 47,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 77
+     },
+     {
+      "mes": 48,
+      "proporcao": 0.024,
+      "ic_inf": 0.006,
+      "ic_sup": 0.093,
+      "em_risco": 75
+     },
+     {
+      "mes": 49,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 73
+     },
+     {
+      "mes": 50,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 72
+     },
+     {
+      "mes": 51,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 72
+     },
+     {
+      "mes": 52,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 70
+     },
+     {
+      "mes": 53,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 68
+     },
+     {
+      "mes": 54,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 66
+     },
+     {
+      "mes": 55,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 61
+     },
+     {
+      "mes": 56,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 61
+     },
+     {
+      "mes": 57,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 61
+     },
+     {
+      "mes": 58,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 61
+     },
+     {
+      "mes": 59,
+      "proporcao": 0.037,
+      "ic_inf": 0.012,
+      "ic_sup": 0.112,
+      "em_risco": 61
+     },
+     {
+      "mes": 60,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 61
+     },
+     {
+      "mes": 61,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 60
+     },
+     {
+      "mes": 62,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 60
+     },
+     {
+      "mes": 63,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 58
+     },
+     {
+      "mes": 64,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 58
+     },
+     {
+      "mes": 65,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 58
+     },
+     {
+      "mes": 66,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 56
+     },
+     {
+      "mes": 67,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 50
+     },
+     {
+      "mes": 68,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 50
+     },
+     {
+      "mes": 69,
+      "proporcao": 0.053,
+      "ic_inf": 0.02,
+      "ic_sup": 0.137,
+      "em_risco": 50
+     },
+     {
+      "mes": 70,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 49
+     },
+     {
+      "mes": 71,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 48
+     },
+     {
+      "mes": 72,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 73,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 74,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 75,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 76,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 77,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 47
+     },
+     {
+      "mes": 78,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 46
+     },
+     {
+      "mes": 79,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 80,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 81,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 82,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 83,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 84,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 85,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 44
+     },
+     {
+      "mes": 86,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 43
+     },
+     {
+      "mes": 87,
+      "proporcao": 0.073,
+      "ic_inf": 0.03,
+      "ic_sup": 0.169,
+      "em_risco": 43
+     },
+     {
+      "mes": 88,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 43
+     },
+     {
+      "mes": 89,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 42
+     },
+     {
+      "mes": 90,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 41
+     },
+     {
+      "mes": 91,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 33
+     },
+     {
+      "mes": 92,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 33
+     },
+     {
+      "mes": 93,
+      "proporcao": 0.094,
+      "ic_inf": 0.042,
+      "ic_sup": 0.202,
+      "em_risco": 33
+     },
+     {
+      "mes": 94,
+      "proporcao": 0.122,
+      "ic_inf": 0.057,
+      "ic_sup": 0.247,
+      "em_risco": 33
+     },
+     {
+      "mes": 95,
+      "proporcao": 0.122,
+      "ic_inf": 0.057,
+      "ic_sup": 0.247,
+      "em_risco": 32
+     },
+     {
+      "mes": 96,
+      "proporcao": 0.15,
+      "ic_inf": 0.075,
+      "ic_sup": 0.289,
+      "em_risco": 31
+     },
+     {
+      "mes": 97,
+      "proporcao": 0.15,
+      "ic_inf": 0.075,
+      "ic_sup": 0.289,
+      "em_risco": 29
+     },
+     {
+      "mes": 98,
+      "proporcao": 0.15,
+      "ic_inf": 0.075,
+      "ic_sup": 0.289,
+      "em_risco": 29
+     },
+     {
+      "mes": 99,
+      "proporcao": 0.179,
+      "ic_inf": 0.093,
+      "ic_sup": 0.328,
+      "em_risco": 29
+     },
+     {
+      "mes": 100,
+      "proporcao": 0.179,
+      "ic_inf": 0.093,
+      "ic_sup": 0.328,
+      "em_risco": 28
+     },
+     {
+      "mes": 101,
+      "proporcao": 0.21,
+      "ic_inf": 0.114,
+      "ic_sup": 0.368,
+      "em_risco": 27
+     },
+     {
+      "mes": 102,
+      "proporcao": 0.21,
+      "ic_inf": 0.114,
+      "ic_sup": 0.368,
+      "em_risco": 25
+     },
+     {
+      "mes": 103,
+      "proporcao": 0.21,
+      "ic_inf": 0.114,
+      "ic_sup": 0.368,
+      "em_risco": 21
+     },
+     {
+      "mes": 104,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 21
+     },
+     {
+      "mes": 105,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 106,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 107,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 108,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 109,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 110,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 111,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 112,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 20
+     },
+     {
+      "mes": 113,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 18
+     },
+     {
+      "mes": 114,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 18
+     },
+     {
+      "mes": 115,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 15
+     },
+     {
+      "mes": 116,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 15
+     },
+     {
+      "mes": 117,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 15
+     },
+     {
+      "mes": 118,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 15
+     },
+     {
+      "mes": 119,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 15
+     },
+     {
+      "mes": 120,
+      "proporcao": 0.247,
+      "ic_inf": 0.138,
+      "ic_sup": 0.419,
+      "em_risco": 13
+     },
+     {
+      "mes": 121,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 13
+     },
+     {
+      "mes": 122,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 12
+     },
+     {
+      "mes": 123,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 12
+     },
+     {
+      "mes": 124,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 12
+     },
+     {
+      "mes": 125,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 11
+     },
+     {
+      "mes": 126,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 11
+     },
+     {
+      "mes": 127,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 128,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 129,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 130,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 131,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 132,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 133,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 134,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 135,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 7
+     },
+     {
+      "mes": 136,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 6
+     },
+     {
+      "mes": 137,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 6
+     },
+     {
+      "mes": 138,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 6
+     },
+     {
+      "mes": 139,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 5
+     },
+     {
+      "mes": 140,
+      "proporcao": 0.305,
+      "ic_inf": 0.171,
+      "ic_sup": 0.507,
+      "em_risco": 5
+     },
+     {
+      "mes": 141,
+      "proporcao": 0.444,
+      "ic_inf": 0.222,
+      "ic_sup": 0.748,
+      "em_risco": 5
+     }
+    ]
+   },
+   {
+    "grupo": "direto",
+    "publicado": false,
+    "motivo": "grupo_pequeno",
+    "n": 7
+   }
+  ],
+  "efeito_minimo_detectavel_pp": [
+   {
+    "entre": [
+     "bolsa",
+     "formacao_sem_bolsa"
+    ],
+    "pp": 34
+   }
+  ]
+ }
+}

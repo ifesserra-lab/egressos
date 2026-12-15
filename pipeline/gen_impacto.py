@@ -21,7 +21,7 @@ from __future__ import annotations
 
 import sys
 
-from egressos_core import dados, deflator
+from egressos_core import analise, dados, deflator
 from egressos_core.deflator import Competencia
 
 #: Rótulo curto para porte de empresa, no eixo do mapa de calor. Nome inteiro não cabe numa
@@ -73,18 +73,18 @@ GAP_GENERO_MERCADO = {
         {"edicao": 2021, "homens": 23226, "mulheres": 19584, "gap_pct": -16},
     ],
     "medida": "mediana anual convertida para R$",
-    "por_que_externo": "O coorte tem sete mulheres e não sustentaria uma medida dessas. A "
-                       "referência grande diz que a diferença observada aqui não é "
-                       "peculiaridade local.",
 }
 
-#: As quatro vias de formação, na ordem em que a página as apresenta.
-VIAS = [
-    ("Extensão — IFES (labs)", "extensao_leds"),
-    ("Pesquisa — IC/FAPES/CAPES", "pesquisa_ic_fapes"),
-    ("Ensino — monitoria", "monitoria_ensino"),
-    ("Empresa júnior — Morpheus", "empresa_junior_morpheus"),
-]
+
+def _por_que_externo(n_mulheres: int) -> str:
+    """O número de mulheres sai do dado. Era texto fixo ("sete mulheres") e ficou para trás quando o coorte
+    cresceu para 38 — publicado assim, ao lado da tabela que mostrava 38."""
+    return (f"O coorte tem {n_mulheres} mulheres e não sustentaria uma medida dessas. A referência grande diz "
+            "que a diferença observada aqui não é peculiaridade local.")
+
+#: As vias de formação, na ordem em que a página as apresenta: os grupos da definição de bolsista
+#: (`egressos_core.bolsa`), um por pessoa. `pendente` só entra se houver caso duvidoso sem decisão.
+VIAS = ("bolsa", "formacao_sem_bolsa", "direto", "pendente")
 
 
 def _br(v: float, casas: int = 1) -> str:
@@ -110,6 +110,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                                     for f, n in ic["por_financiador_remunerada"].items())
 
     kpi, imp = cons["kpi"], an["impacto"]
+    form = imp["formacao"]
     n_coorte = an["genero"]["n_total"]
     n_modelo = kpi["n"]
 
@@ -280,8 +281,22 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
             {"titulo": "Início com valor real de bolsa",
              "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os "
                       "registros da FAPES. É por isso que o ponto de partida é tão baixo — "
-                      f'{imp["origem"]["pesquisa_ic_fapes"] + imp["origem"]["extensao_leds"]} '
-                      "passaram por bolsa de pesquisa ou extensão."},
+                      f'{form["grupos"]["bolsa"]} dos {n_coorte} foram bolsistas de pesquisa, '
+                      "extensão ou monitoria."},
+            {"titulo": "Quem conta como bolsista",
+             "texto": "Quem teve, durante a formação, ao menos um vínculo pago por bolsa de pesquisa, "
+                      "extensão ou monitoria: documentado nos registros da FAPES ou do Ifes "
+                      f'({form["evidencia_da_bolsa"]["documentada"]}) ou declarado no LinkedIn no tipo do '
+                      "vínculo ou no cargo "
+                      f'({form["evidencia_da_bolsa"]["declarada_tipo"] + form["evidencia_da_bolsa"]["declarada_cargo"]}). '
+                      "Estágio pago por empresa, empresa júnior, iniciação científica voluntária e emprego no "
+                      "LEDS ou na Prodest não contam. "
+                      f'{form["decididos_por_pessoa"]} egressos com estágio no LEDS, na Prodest, na FAPES ou '
+                      "no IFES, sem sinal de bolsa no perfil, foram conferidos por pessoa e contados como "
+                      + ("estágio" if not form["decididos_como_bolsa"] else
+                         f'bolsa em {form["decididos_como_bolsa"]} casos e estágio nos demais')
+                      + ": se parte deles foi bolsa de projeto registrada como estágio, os bolsistas "
+                      "estão subcontados."},
             {"titulo": "Bolsa de projeto, não iniciação científica comum",
              "texto": "Os egressos estavam em bolsas FAPES de PROJETO de governo "
                       f'(R$ {_br(BOLSA_FAPES, 0)}/mês) e de extensão '
@@ -307,7 +322,8 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
         ],
 
         # ---- de onde eles vieram
-        "vias_de_formacao": [{"via": rot, "n": imp["origem"][chave]} for rot, chave in VIAS],
+        "vias_de_formacao": [{"via": analise.ROTULO_DA_VIA[g], "n": form["grupos"][g]}
+                             for g in VIAS if form["grupos"][g] or g != "pendente"],
         "fluxo": {
             "colunas": [
                 [{"nome": v["nome"], "n": v["n"]} for v in an["sankey"]["vias"]],
@@ -390,6 +406,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
         #      o leitor saber que a diferença observada aqui não é peculiaridade local.
         "gap_de_genero_no_mercado": {
             **GAP_GENERO_MERCADO,
+            "por_que_externo": _por_que_externo(gen["F"]),
             "faixa": "−13% a −16%",
         },
         # O que o mercado paga a um iniciante, contra a bolsa. É a comparação que separa

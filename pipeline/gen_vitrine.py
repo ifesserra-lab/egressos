@@ -213,7 +213,6 @@ def montar() -> tuple[dict, str]:
     setores = analise["empresas"]["setor"]
     regioes = analise["empresas"]["regiao"]
     porte_agg = analise["empresas"]["porte"]
-    sankey = analise["sankey"]
     lid = analise["lideranca_gestao"]
 
     n_total = len(perfis)
@@ -223,8 +222,13 @@ def montar() -> tuple[dict, str]:
     def _porte_n(label): return next((r["n"] for r in porte_agg if r["porte"]==label),0)
     n_bigtech = _porte_n("Multinacional / BigTech")
     n_lideranca = lid["total"]
-    n_extensao = next((v["n"] for v in sankey["vias"] if "Extens" in v["nome"]),0)
-    n_pesquisa = next((v["n"] for v in sankey["vias"] if "Pesquisa" in v["nome"]),0)
+    # Pela definição de bolsista (`egressos_core.bolsa`, via `analise.impacto.formacao`). Até 2026-12-04 eram
+    # "vieram da extensão" e "passaram por pesquisa", lidos do Sankey por NOME de via — e as vias por palavra-chave
+    # contavam emprego na Prodest como pesquisa. Ler pelo grupo, e não pelo rótulo, é o que impede o número de
+    # virar 0 em silêncio quando o rótulo muda.
+    grupos = analise["impacto"]["formacao"]["grupos"]
+    n_bolsistas = grupos["bolsa"]
+    n_com_formacao = grupos["bolsa"] + grupos["formacao_sem_bolsa"]
 
     # ---------- MAPA-MÚNDI: gazetteer + série ano a ano ----------
     # Cada lugar citado nas experiências vira um ponto (lat, lon). A ordem importa:
@@ -493,8 +497,8 @@ def montar() -> tuple[dict, str]:
             "empresas": n_empresas,
             "bigtech": n_bigtech,
             "lideranca": n_lideranca,
-            "da_extensao": n_extensao,
-            "da_pesquisa": n_pesquisa,
+            "bolsistas": n_bolsistas,
+            "com_formacao": n_com_formacao,
         },
         "perfis": publicaveis,
         "trilhas": trilhas,

@@ -6,17 +6,17 @@
  "dados_brutos": "https://ifesserra-lab.github.io/egressos/dados-abertos.html",
  "ano_base": 2026,
  "aviso": "Site experimental — dados preliminares, sujeitos a revisão.",
- "coorte": 167,
- "coorte_com_serie_salarial": 166,
+ "coorte": 168,
+ "coorte_com_serie_salarial": 167,
  "empresas": 317,
  "em_empregador_internacional": 17,
- "mediana_atual_reais": 11554,
- "mediana_atual_em_salarios_minimos": 7.13,
+ "mediana_atual_reais": 11589,
+ "mediana_atual_em_salarios_minimos": 7.15,
  "endpoints": [
   {
    "endpoint": "api/coorte.json",
    "descricao": "Coorte anonimizada A–AX: trilha, anos de carreira, bolsa inicial, renda estimada e crescimento.",
-   "kb": 20.9
+   "kb": 21.0
   },
   {
    "endpoint": "api/coorte/serie-por-experiencia.json",
@@ -66,12 +66,12 @@
   {
    "endpoint": "api/analise.json",
    "descricao": "Análises agregadas: clusters, sankey, funções, gênero, internacionalização, extensão.",
-   "kb": 22.2
+   "kb": 22.3
   },
   {
    "endpoint": "api/egressos/perfis.json",
    "descricao": "Perfil público de cada egresso: nome, curso, cargo, empresa, cidade e senioridade. Sem renda — a estimativa é por senioridade, no endpoint ao lado.",
-   "kb": 251.0
+   "kb": 250.6
   },
   {
    "endpoint": "api/egressos/renda-por-senioridade.json",

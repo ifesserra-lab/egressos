@@ -171,7 +171,9 @@ def perfis_nomeados() -> dict:
             "ainda_em_tech": bool(a["ainda_em_tech"]),
             "empregador_internacional": bool(extra.get("exterior")),
             "ja_liderou": bool(extra.get("lideranca")),
-            "comecou_com_bolsa": bool(extra.get("bolsa_ini")),
+            # A definição de bolsista (`egressos_core.bolsa`). Até 2026-12-04 o selo vinha de "começou a carreira
+            # em bolsa, estágio ou extensão" e marcava 83 estagiários como bolsistas.
+            "bolsista": bool(extra.get("bolsista")),
             "jornada": [experiencia_publica(x)
                         for x in a.get("experiencias", [])],
         })

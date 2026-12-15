@@ -2,8 +2,8 @@
  "e_estimativa": true,
  "aviso": "ESTIMATIVA de mercado. Cada egresso é precificado pela mediana da faixa de experiência dele — dois com os mesmos anos recebem o mesmo valor estimado. Nenhum salário foi coletado de ninguém.",
  "coorte": {
-  "n": 167,
-  "n_no_modelo_salarial": 166,
+  "n": 168,
+  "n_no_modelo_salarial": 167,
   "por_que_dois_numeros": "O coorte tem os egressos localizados; o modelo salarial cobre os que têm trajetória suficiente para estimar renda. A diferença é declarada em vez de escondida atrás de um número só."
  },
  "indicadores": [
@@ -16,11 +16,11 @@
    "rotulo": "experiência mediana até nível Sênior ou superior"
   },
   {
-   "valor": "16/167",
+   "valor": "16/168",
    "rotulo": "lideram ou gerenciam hoje (27 já passaram por liderança)"
   },
   {
-   "valor": "17/167",
+   "valor": "17/168",
    "rotulo": "em empregador internacional — 1º emprego internacional com ~4 anos de carreira"
   },
   {
@@ -28,7 +28,7 @@
    "rotulo": "prêmio internacional vs. nacional (mediana estimada) — ver ressalva"
   },
   {
-   "valor": "167/167",
+   "valor": "168/168",
    "rotulo": "seguem em tecnologia"
   },
   {
@@ -36,7 +36,7 @@
    "rotulo": "a renda de hoje sobre a bolsa da época — 6 egressos vieram de bolsa FAPES de projeto, e todos seguem em tecnologia (outros 5 tiveram bolsa FAPES de iniciação científica)"
   },
   {
-   "valor": "23/167",
+   "valor": "23/168",
    "rotulo": "fizeram iniciação científica (Horizon/SigPesq) — 10 com bolsa remunerada (FAPES 5 · Ifes 4 · CNPq 2); 23/23 seguem em tecnologia"
   }
  ],
@@ -112,112 +112,112 @@
    "exp": 0,
    "lo": 769,
    "hi": 14514,
-   "med": 2637,
-   "n": 488
+   "med": 2632,
+   "n": 492
   },
   {
    "exp": 1,
    "lo": 1059,
    "hi": 14142,
-   "med": 4470,
+   "med": 4472,
    "n": 164
   },
   {
    "exp": 2,
    "lo": 1729,
    "hi": 14142,
-   "med": 5536,
+   "med": 5538,
    "n": 143
   },
   {
    "exp": 3,
    "lo": 3579,
    "hi": 16443,
-   "med": 7779,
+   "med": 7780,
    "n": 113
   },
   {
    "exp": 4,
    "lo": 3110,
    "hi": 20705,
-   "med": 10414,
+   "med": 10419,
    "n": 102
   },
   {
    "exp": 5,
    "lo": 3110,
    "hi": 21127,
-   "med": 11983,
+   "med": 11994,
    "n": 83
   },
   {
    "exp": 6,
    "lo": 5298,
    "hi": 24186,
-   "med": 12896,
+   "med": 12904,
    "n": 55
   },
   {
    "exp": 7,
    "lo": 6599,
    "hi": 25536,
-   "med": 15199,
+   "med": 15209,
    "n": 40
   },
   {
    "exp": 8,
    "lo": 6248,
    "hi": 25910,
-   "med": 15583,
+   "med": 15594,
    "n": 31
   },
   {
    "exp": 9,
    "lo": 10010,
    "hi": 29298,
-   "med": 17223,
+   "med": 17237,
    "n": 24
   },
   {
    "exp": 10,
-   "lo": 10766,
+   "lo": 10798,
    "hi": 35377,
-   "med": 19172,
+   "med": 19188,
    "n": 17
   },
   {
    "exp": 11,
-   "lo": 10503,
+   "lo": 10535,
    "hi": 34505,
-   "med": 18928,
+   "med": 18953,
    "n": 11
   },
   {
    "exp": 12,
-   "lo": 9847,
+   "lo": 9876,
    "hi": 38372,
-   "med": 18849,
+   "med": 18864,
    "n": 7
   },
   {
    "exp": 13,
-   "lo": 10503,
+   "lo": 10535,
    "hi": 37271,
-   "med": 19478,
+   "med": 19499,
    "n": 5
   },
   {
    "exp": 14,
-   "lo": 12166,
+   "lo": 12203,
    "hi": 36602,
-   "med": 21550,
+   "med": 21570,
    "n": 3
   },
   {
    "exp": 15,
-   "lo": 12035,
+   "lo": 12071,
    "hi": 35621,
-   "med": 21526,
+   "med": 21556,
    "n": 2
   },
   {
@@ -229,84 +229,84 @@
   },
   {
    "exp": 17,
-   "lo": 12691,
-   "hi": 31510,
-   "med": 18818,
+   "lo": 12730,
+   "hi": 31605,
+   "med": 18875,
    "n": 1
   }
  ],
  "por_experiencia_hoje": [
   {
    "exp": 0,
-   "med": 3689
+   "med": 3699
   },
   {
    "exp": 1,
-   "med": 4316
+   "med": 4330
   },
   {
    "exp": 2,
-   "med": 5377
+   "med": 5393
   },
   {
    "exp": 3,
-   "med": 7405
+   "med": 7427
   },
   {
    "exp": 4,
-   "med": 10406
+   "med": 10436
   },
   {
    "exp": 5,
-   "med": 12263
+   "med": 12300
   },
   {
    "exp": 6,
-   "med": 12852
+   "med": 12891
   },
   {
    "exp": 7,
-   "med": 14897
+   "med": 14942
   },
   {
    "exp": 8,
-   "med": 15039
+   "med": 15084
   },
   {
    "exp": 9,
-   "med": 16127
+   "med": 16176
   },
   {
    "exp": 10,
-   "med": 17855
+   "med": 17909
   },
   {
    "exp": 11,
-   "med": 17775
+   "med": 17829
   },
   {
    "exp": 12,
-   "med": 17155
+   "med": 17207
   },
   {
    "exp": 13,
-   "med": 17505
+   "med": 17558
   },
   {
    "exp": 14,
-   "med": 20044
+   "med": 20104
   },
   {
    "exp": 15,
-   "med": 20132
+   "med": 20192
   },
   {
    "exp": 16,
-   "med": 20044
+   "med": 20104
   },
   {
    "exp": 17,
-   "med": 18818
+   "med": 18875
   }
  ],
  "o_que_sao_as_duas_linhas": "A trajetória REAL é o que o coorte ganhou em cada época, corrigido para hoje. A linha `a valores de hoje` é o que o mercado de agora paga por aquela experiência. No início elas se afastam — bolsa contra salário de iniciante — e convergem conforme o grupo entra no mercado.",
@@ -521,7 +521,7 @@
   },
   {
    "titulo": "8 anos até sênior, na mediana",
-   "texto": "E 16 dos 167 lideram ou gerenciam hoje; 27 já passaram por liderança."
+   "texto": "E 16 dos 168 lideram ou gerenciam hoje; 27 já passaram por liderança."
   },
   {
    "titulo": "17 em empregador internacional",
@@ -535,7 +535,11 @@
   },
   {
    "titulo": "Início com valor real de bolsa",
-   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 83 passaram por bolsa de pesquisa ou extensão."
+   "texto": "Os anos de bolsa e estágio usam o valor documentado, cruzado com os registros da FAPES. É por isso que o ponto de partida é tão baixo — 46 dos 168 foram bolsistas de pesquisa, extensão ou monitoria."
+  },
+  {
+   "titulo": "Quem conta como bolsista",
+   "texto": "Quem teve, durante a formação, ao menos um vínculo pago por bolsa de pesquisa, extensão ou monitoria: documentado nos registros da FAPES ou do Ifes (11) ou declarado no LinkedIn no tipo do vínculo ou no cargo (35). Estágio pago por empresa, empresa júnior, iniciação científica voluntária e emprego no LEDS ou na Prodest não contam. 18 egressos com estágio no LEDS, na Prodest, na FAPES ou no IFES, sem sinal de bolsa no perfil, foram conferidos por pessoa e contados como estágio: se parte deles foi bolsa de projeto registrada como estágio, os bolsistas estão subcontados."
   },
   {
    "titulo": "Bolsa de projeto, não iniciação científica comum",
@@ -554,90 +558,78 @@
   {
    "grupo": "Software",
    "eixo": "trilha",
-   "n": 145,
-   "min": 1812,
-   "q1": 5252,
-   "med": 9891,
-   "q3": 14880,
-   "max": 20132
+   "n": 146,
+   "min": 1818,
+   "q1": 5268,
+   "med": 9920,
+   "q3": 14736,
+   "max": 20192
   },
   {
    "grupo": "Dados",
    "eixo": "trilha",
    "n": 21,
-   "min": 2098,
-   "q1": 5252,
-   "med": 14004,
-   "q3": 15755,
-   "max": 20478
+   "min": 2105,
+   "q1": 5268,
+   "med": 14047,
+   "q3": 15803,
+   "max": 20540
   },
   {
    "grupo": "Nacional",
    "eixo": "origem",
-   "n": 149,
-   "min": 1812,
-   "q1": 5252,
-   "med": 9891,
-   "q3": 14004,
-   "max": 20478
+   "n": 150,
+   "min": 1818,
+   "q1": 5268,
+   "med": 9920,
+   "q3": 14047,
+   "max": 20540
   },
   {
    "grupo": "Internacional",
    "eixo": "origem",
    "n": 17,
    "min": 11261,
-   "q1": 12604,
-   "med": 14880,
-   "q3": 15930,
-   "max": 17505
+   "q1": 12642,
+   "med": 14925,
+   "q3": 15978,
+   "max": 17558
   }
  ],
  "vias_de_formacao": [
   {
-   "via": "Extensão — IFES (labs)",
-   "n": 44
+   "via": "Bolsa (pesquisa, extensão ou monitoria)",
+   "n": 46
   },
   {
-   "via": "Pesquisa — IC/FAPES/CAPES",
-   "n": 39
+   "via": "Estágio ou outra formação, sem bolsa",
+   "n": 105
   },
   {
-   "via": "Ensino — monitoria",
-   "n": 35
-  },
-  {
-   "via": "Empresa júnior — Morpheus",
-   "n": 13
+   "via": "Direto ao mercado",
+   "n": 17
   }
  ],
  "fluxo": {
   "colunas": [
    [
     {
-     "nome": "Extensão (IFES)",
-     "n": 44
+     "nome": "Bolsa (pesquisa, extensão ou monitoria)",
+     "n": 46
     },
     {
-     "nome": "Pesquisa (IC/FAPES)",
-     "n": 20
+     "nome": "Estágio ou outra formação, sem bolsa",
+     "n": 105
     },
     {
-     "nome": "Ensino (monitoria)",
-     "n": 11
-    },
-    {
-     "nome": "Empresa júnior",
-     "n": 3
-    },
-    {
-     "nome": "Não detectada no LinkedIn",
-     "n": 89
+     "nome": "Direto ao mercado",
+     "n": 17
     }
    ],
    [
     {
      "nome": "Software",
-     "n": 146
+     "n": 147
     },
     {
      "nome": "Dados",
@@ -647,7 +639,7 @@
    [
     {
      "nome": "Nacional",
-     "n": 150
+     "n": 151
     },
     {
      "nome": "Internacional",
@@ -658,56 +650,41 @@
   "ligacoes": [
    [
     {
-     "de": "Não detectada no LinkedIn",
+     "de": "Estágio ou outra formação, sem bolsa",
      "para": "Software",
-     "n": 80
+     "n": 97
     },
     {
-     "de": "Extensão (IFES)",
+     "de": "Bolsa (pesquisa, extensão ou monitoria)",
      "para": "Software",
-     "n": 35
+     "n": 36
     },
     {
-     "de": "Pesquisa (IC/FAPES)",
+     "de": "Direto ao mercado",
      "para": "Software",
-     "n": 19
+     "n": 14
     },
     {
-     "de": "Extensão (IFES)",
+     "de": "Bolsa (pesquisa, extensão ou monitoria)",
      "para": "Dados",
-     "n": 9
+     "n": 10
     },
     {
-     "de": "Não detectada no LinkedIn",
+     "de": "Estágio ou outra formação, sem bolsa",
      "para": "Dados",
-     "n": 9
+     "n": 8
     },
     {
-     "de": "Ensino (monitoria)",
-     "para": "Software",
-     "n": 9
-    },
-    {
-     "de": "Empresa júnior",
-     "para": "Software",
+     "de": "Direto ao mercado",
+     "para": "Dados",
      "n": 3
-    },
-    {
-     "de": "Ensino (monitoria)",
-     "para": "Dados",
-     "n": 2
-    },
-    {
-     "de": "Pesquisa (IC/FAPES)",
-     "para": "Dados",
-     "n": 1
     }
    ],
    [
     {
      "de": "Software",
      "para": "Nacional",
-     "n": 131
+     "n": 132
     },
     {
      "de": "Dados",
@@ -726,7 +703,7 @@
     }
    ]
   ],
-  "total": 167
+  "total": 168
  },
  "internacional_no_tempo": [
   {
@@ -797,25 +774,25 @@
   },
   {
    "ano": 2023,
-   "ativos": 155,
+   "ativos": 156,
    "intl": 10,
    "pct": 6
   },
   {
    "ano": 2024,
-   "ativos": 162,
+   "ativos": 163,
    "intl": 11,
    "pct": 7
   },
   {
    "ano": 2025,
-   "ativos": 165,
+   "ativos": 166,
    "intl": 14,
    "pct": 8
   },
   {
    "ano": 2026,
-   "ativos": 167,
+   "ativos": 168,
    "intl": 16,
    "pct": 10
   }
@@ -824,7 +801,7 @@
   "regiao": [
    {
     "regiao": "ES — Grande Vitória",
-    "n": 107
+    "n": 108
    },
    {
     "regiao": "Remoto / não-declarado",
@@ -854,7 +831,7 @@
   "setor": [
    {
     "setor": "Outros / nacional",
-    "n": 120
+    "n": 121
    },
    {
     "setor": "Produto / scale-up / startup",
@@ -912,7 +889,7 @@
    },
    {
     "porte": "Média nacional",
-    "n": 14
+    "n": 15
    }
   ],
   "regiao_x_porte": {
@@ -934,7 +911,7 @@
     [
      4,
      11,
-     11,
+     12,
      13,
      13,
      55
@@ -968,15 +945,15 @@
  },
  "genero": {
   "f": 38,
-  "m": 129,
+  "m": 130,
   "pct_f": 23,
   "mediana": {
    "f": 7871,
-   "m": 11554
+   "m": 11589
   },
   "crescimento": {
    "f": 4.4,
-   "m": 4.3
+   "m": 4.2
   },
   "gestao": {
    "f": 4,
@@ -996,7 +973,7 @@
   },
   "n_por_grupo": {
    "f": 38,
-   "m": 129
+   "m": 130
   },
   "fapes": {
    "total": 6,
@@ -1005,20 +982,20 @@
    "pct_f": 33
   },
   "ressalva_da_fonte": "amostra pequena (38 mulheres) — leitura direcional, não estatística",
-  "leitura": "No coorte elas começaram ganhando menos e cresceram mais. Com 38 mulheres em 167 pessoas, cada uma pesa muito na mediana — o recorte indica, não mede.",
+  "leitura": "No coorte elas começaram ganhando menos e cresceram mais. Com 38 mulheres em 168 pessoas, cada uma pesa muito na mediana — o recorte indica, não mede.",
   "como_foi_inferido": "Gênero inferido do primeiro nome, offline, por base pública de nomes. Não foi declarado por ninguém, e nome não determina identidade — o recorte serve a medir representação no agregado, nunca a classificar pessoa."
  },
  "extensao": {
   "na_base": 0,
   "bolsistas": 0,
   "bolsa_documentada": 6,
-  "de": 167,
+  "de": 168,
   "funcoes": []
  },
  "funcoes": [
   {
    "funcao": "Engenharia de software",
-   "n": 127
+   "n": 128
   },
   {
    "funcao": "Tech Lead / liderança técnica",
@@ -1163,9 +1140,9 @@
  "senioridade": [
   {
    "nivel": "Júnior",
-   "nacional": 47,
+   "nacional": 48,
    "internacional": 0,
-   "total": 47
+   "total": 48
   },
   {
    "nivel": "Pleno",
@@ -1262,10 +1239,10 @@
    ]
   },
   {
-   "n": 105,
+   "n": 106,
    "trilha": "Software",
    "anos_medio": 3.3,
-   "em_tech": 105,
+   "em_tech": 106,
    "exterior": 0,
    "lideranca": 6,
    "cargos_distintos": [
@@ -1330,6 +1307,7 @@
     "Engenheiro DevOps",
     "Engenheiro analítico",
     "Engenheiro de dados",
+    "Estagiário",
     "Estagiário em Análise de Dados",
     "Front-end Developer",
     "Frontend Developer(Angular)",
@@ -1386,13 +1364,13 @@
     ],
     [
      "Acadêmico",
-     13
+     14
     ]
    ],
    [
     [
      "Software",
-     132
+     133
     ],
     [
      "Mobile",
@@ -1414,7 +1392,7 @@
    [
     [
      "Software",
-     110
+     111
     ],
     [
      "Mobile",
@@ -1446,17 +1424,17 @@
     9
    ],
    [
-    "Software",
-    "Dados",
-    8
-   ],
-   [
-    "Dados",
-    "Software",
-    8
-   ],
-   [
     "Acadêmico",
+    "Software",
+    9
+   ],
+   [
+    "Software",
+    "Dados",
+    8
+   ],
+   [
+    "Dados",
     "Software",
     8
    ],
@@ -1525,7 +1503,7 @@
    [
     "Software",
     "Software",
-    99
+    100
    ],
    [
     "Software",
@@ -1607,7 +1585,7 @@
    "entrada_software": 124,
    "atual_gestao": 30,
    "atual_dados": 21,
-   "com_transicao": 83
+   "com_transicao": 84
   }
  },
  "gap_de_genero_no_mercado": {
@@ -1627,7 +1605,7 @@
    }
   ],
   "medida": "mediana anual convertida para R$",
-  "por_que_externo": "O coorte tem sete mulheres e não sustentaria uma medida dessas. A referência grande diz que a diferença observada aqui não é peculiaridade local.",
+  "por_que_externo": "O coorte tem 38 mulheres e não sustentaria uma medida dessas. A referência grande diz que a diferença observada aqui não é peculiaridade local.",
   "faixa": "−13% a −16%"
  },
  "iniciante_no_mercado": {
@@ -1636,7 +1614,7 @@
   "leitura": "O ganho dos egressos veio da QUALIFICAÇÃO, não do valor da bolsa."
  },
  "coorte_na_escada": {
-  "mediana_do_coorte": 10043,
+  "mediana_do_coorte": 10021,
   "senior_nacional": 14607.85,
   "acima_do_senior_pct": -31
  }
