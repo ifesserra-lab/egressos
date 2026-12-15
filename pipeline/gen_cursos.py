@@ -8,10 +8,9 @@ coleta — nome, cargo, empresa, cidade e o endereço do perfil, o mesmo nível 
 egressos_perfil. A vitrine saiu daqui e voltou no mesmo dia, e as duas decisões são do Paulo
 em 2026-08-16: saiu às contagens ("não precisam saber"), voltou quando a página da ECA
 precisou mostrar quem são — a ECA não tem ninguém no estudo original, e sem esta vitrine o
-recorte dela seria só número. Duas fontes alimentam o recorte:
+recorte dela seria só número. Duas fontes alimentam o recorte, e quem está nas duas conta UMA vez:
 
-  egressos_perfil    o estudo original — 50 pessoas, todas do BSI, com cargo e empresa
-                     curados. Entra na CONTA; nenhum registro individual sai daqui.
+  egressos_perfil    o estudo — todo do BSI, com cargo e empresa curados. Entra na CONTA; nenhum registro individual sai daqui.
   perfis_linkedin    a coleta dos formandos do SIGA — só o topo do perfil, cru. Daqui contam
                      só os CONFIRMADOS (formação IFES lida, ou decisão humana registrada
                      em perfis_conferidos.json).
@@ -32,8 +31,9 @@ from __future__ import annotations
 import collections
 import sys
 
-from egressos_core import dados, jornada, vitrine
+from egressos_core import casamento, dados, jornada, vitrine
 from egressos_core.fila_coleta import perfil_url
+from egressos_core.text import strip_accents
 
 CURSOS = {
     "bsi": "Sistemas de Informação",
@@ -58,6 +58,7 @@ def _linhas_do_estudo(perfil):
     O nome entra na conta e morre aqui dentro: serve para casar o curso, nunca para sair."""
     return [{
         "nome": e["nome"],
+        "perfil": casamento.slug_de_perfil(e.get("linkedin")),
         "cargo": _limpo(e.get("cargo_atual")),
         "empresa": _limpo(e.get("empresa_atual")),
         "fonte": "estudo",
@@ -83,9 +84,25 @@ def _linhas_da_coleta(coleta):
             atual = _posicao_em_curso(p.get("experiencias"))
             if atual:
                 cargo, empresa, cargo_de = atual["cargo"], atual["empresa"], "trajetoria"
+        slug = p.get("slug")
         linhas.append({"nome": p["nome"], "cargo": cargo, "empresa": empresa,
+                       "perfil": casamento.slug_de_perfil(perfil_url(slug)) if slug else None,
                        "cargo_de": cargo_de, "fonte": "coleta"})
     return linhas
+
+
+def _so_na_coleta(do_estudo, da_coleta):
+    """As linhas da coleta de quem NÃO está no estudo, dentro de um curso.
+
+    Somar as duas listas contava duas vezes quem está nas duas: em dez/2026 o BSI anunciava 305
+    egressos, e 49 eram repetidos. É a mesma pessoa quem tem o mesmo perfil ou o mesmo nome
+    completo no mesmo curso (há quem tenha dois perfis). Vale a linha do estudo, que é curada."""
+    def nome(v):
+        return " ".join(strip_accents(v["nome"]).lower().split())
+
+    perfis = {v["perfil"] for v in do_estudo} - {None}
+    nomes = {nome(v) for v in do_estudo}
+    return [v for v in da_coleta if v["perfil"] not in perfis and nome(v) not in nomes]
 
 
 def _posicao_em_curso(experiencias):
@@ -336,10 +353,10 @@ def recorte():
 
     cursos = {}
     for curso, nome_curso in CURSOS.items():
-        linhas = (
-            [v for v in _linhas_do_estudo(perfil) if _curso_do_estudo(perfil, v["nome"]) == curso]
-            + [v for v in _linhas_da_coleta(coleta) if _curso_da_coleta(coleta, v["nome"]) == curso])
-        confirmados_coleta = sum(1 for v in linhas if v["fonte"] == "coleta")
+        do_estudo = [v for v in _linhas_do_estudo(perfil) if _curso_do_estudo(perfil, v["nome"]) == curso]
+        da_coleta = [v for v in _linhas_da_coleta(coleta) if _curso_da_coleta(coleta, v["nome"]) == curso]
+        so_na_coleta = _so_na_coleta(do_estudo, da_coleta)
+        linhas = do_estudo + so_na_coleta
         vitrine_do_curso = _vitrine_da_coleta(coleta, curso)
         cursos[curso] = {
             "curso": curso,
@@ -347,19 +364,20 @@ def recorte():
             "contagens": {
                 "formandos_na_fila": fila_por_curso.get(curso, 0),
                 "processados_pela_coleta": processados.get(curso, 0),
-                "confirmados_pela_coleta": confirmados_coleta,
+                "confirmados_pela_coleta": len(da_coleta),
                 "confirmados_a_mao": a_mao.get(curso, 0),
                 "aguardando_conferencia": aguardando.get(curso, 0),
                 "nao_identificados": nao_ident.get(curso, 0),
                 "falhou_a_rodada": falhou.get(curso, 0),
-                "no_estudo_original": sum(1 for v in linhas if v["fonte"] == "estudo"),
+                "no_estudo_original": len(do_estudo),
+                "so_na_coleta": len(so_na_coleta),
                 "identificados": len(linhas),
             },
             "cargos": _distribuicao(linhas, "cargo"),
             "cargos_todos": _distribuicao(linhas, "cargo", top=None),
             "empresas": _distribuicao(linhas, "empresa"),
             # A cobertura de cargo/empresa é sobre `linhas` (o universo das CONTAGENS: estudo
-            # + coleta). A de jornada é sobre a VITRINE, que é outro universo — só a coleta,
+            # + quem só está na coleta). A de jornada é sobre a VITRINE, que é outro universo — só a coleta,
             # e só quem tem slug. Medir as três no mesmo denominador diria que faltam
             # jornadas dos 50 do estudo, que nem passam pela vitrine.
             "cobertura": {
@@ -412,7 +430,8 @@ def main() -> int:
     for curso, r in saida["cursos"].items():
         c = r["contagens"]
         print(f"  {curso.upper()}: identificados {c['identificados']} "
-              f"(estudo {c['no_estudo_original']} + coleta {c['confirmados_pela_coleta']}), "
+              f"(estudo {c['no_estudo_original']} + só na coleta {c['so_na_coleta']}; "
+              f"confirmados na coleta {c['confirmados_pela_coleta']}), "
               f"fila {c['formandos_na_fila']}, processados {c['processados_pela_coleta']}")
     return 0
 
