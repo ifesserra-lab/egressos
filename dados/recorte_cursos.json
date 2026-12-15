@@ -10,45 +10,53 @@
    "contagens": {
     "formandos_na_fila": 212,
     "processados_pela_coleta": 209,
-    "confirmados_pela_coleta": 205,
-    "confirmados_a_mao": 31,
-    "aguardando_conferencia": 1,
+    "confirmados_pela_coleta": 206,
+    "confirmados_a_mao": 32,
+    "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 100,
-    "identificados": 305
+    "no_estudo_original": 167,
+    "identificados": 373
    },
    "cargos": [
     {
      "texto": "Senior Software Engineer",
-     "n": 12
+     "n": 15
+    },
+    {
+     "texto": "Desenvolvedor full stack",
+     "n": 10
     },
     {
      "texto": "Analista de TI",
      "n": 9
     },
     {
-     "texto": "Desenvolvedor full stack",
+     "texto": "Desenvolvedor de software",
      "n": 9
     },
     {
-     "texto": "Desenvolvedor de software",
+     "texto": "Software Engineer",
+     "n": 8
+    },
+    {
+     "texto": "Analista Desenvolvedor",
      "n": 7
     },
     {
      "texto": "Engenheiro de dados",
-     "n": 5
-    },
-    {
-     "texto": "Analista Desenvolvedor",
-     "n": 5
-    },
-    {
-     "texto": "Software Engineer",
-     "n": 5
+     "n": 6
     },
     {
      "texto": "Líder técnico",
+     "n": 5
+    },
+    {
+     "texto": "Analista de Sistemas Pleno",
+     "n": 5
+    },
+    {
+     "texto": "Engenheiro de software",
      "n": 4
     },
     {
@@ -56,49 +64,49 @@
      "n": 4
     },
     {
-     "texto": "Analista de Sistemas Pleno",
+     "texto": "Analista de sistemas",
      "n": 4
-    },
-    {
-     "texto": "Analista de Dados",
-     "n": 3
-    },
-    {
-     "texto": "Desenvolvedor Full Stack",
-     "n": 3
     }
    ],
    "cargos_todos": [
     {
      "texto": "Senior Software Engineer",
-     "n": 12
+     "n": 15
+    },
+    {
+     "texto": "Desenvolvedor full stack",
+     "n": 10
     },
     {
      "texto": "Analista de TI",
      "n": 9
     },
     {
-     "texto": "Desenvolvedor full stack",
+     "texto": "Desenvolvedor de software",
      "n": 9
     },
     {
-     "texto": "Desenvolvedor de software",
+     "texto": "Software Engineer",
+     "n": 8
+    },
+    {
+     "texto": "Analista Desenvolvedor",
      "n": 7
     },
     {
      "texto": "Engenheiro de dados",
-     "n": 5
-    },
-    {
-     "texto": "Analista Desenvolvedor",
-     "n": 5
-    },
-    {
-     "texto": "Software Engineer",
-     "n": 5
+     "n": 6
     },
     {
      "texto": "Líder técnico",
+     "n": 5
+    },
+    {
+     "texto": "Analista de Sistemas Pleno",
+     "n": 5
+    },
+    {
+     "texto": "Engenheiro de software",
      "n": 4
     },
     {
@@ -106,7 +114,11 @@
      "n": 4
     },
     {
-     "texto": "Analista de Sistemas Pleno",
+     "texto": "Analista de sistemas",
+     "n": 4
+    },
+    {
+     "texto": "Business Intelligence Analyst",
      "n": 4
     },
     {
@@ -114,20 +126,16 @@
      "n": 3
     },
     {
+     "texto": "IT Analyst",
+     "n": 3
+    },
+    {
      "texto": "Desenvolvedor Full Stack",
      "n": 3
     },
     {
-     "texto": "Engenheiro de software",
+     "texto": "Desenvolvedor",
      "n": 3
-    },
-    {
-     "texto": "Analista de sistemas",
-     "n": 3
-    },
-    {
-     "texto": "IT Analyst",
-     "n": 2
     },
     {
      "texto": "Tech Lead",
@@ -135,10 +143,6 @@
     },
     {
      "texto": "Staff Software Engineer",
-     "n": 2
-    },
-    {
-     "texto": "Desenvolvedor",
      "n": 2
     },
     {
@@ -270,7 +274,179 @@
      "n": 2
     },
     {
-     "texto": "Business Intelligence Analyst",
+     "texto": "Analista de suporte de TI",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Dados & Inteligência Artificial",
+     "n": 2
+    },
+    {
+     "texto": "Backend Software Engineer",
+     "n": 2
+    },
+    {
+     "texto": "Analista de processos",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Endpoint Management",
+     "n": 2
+    },
+    {
+     "texto": "Mobile & Backend Developer",
+     "n": 2
+    },
+    {
+     "texto": "Software Engineer II",
+     "n": 2
+    },
+    {
+     "texto": "Backend Specialist",
+     "n": 2
+    },
+    {
+     "texto": "Software Developer II",
+     "n": 2
+    },
+    {
+     "texto": "Game Designer & Programadora",
+     "n": 2
+    },
+    {
+     "texto": "Mid Python Developer",
+     "n": 2
+    },
+    {
+     "texto": "Quality Test Engineer III",
+     "n": 2
+    },
+    {
+     "texto": "Senior Software Developer",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Métricas Software Pleno",
+     "n": 2
+    },
+    {
+     "texto": "Web Developer | React • Next.js • Node.js • TypeScript • Nest.js • Docker",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor Front-end",
+     "n": 2
+    },
+    {
+     "texto": "Chief Technology Officer & Principal Consultant",
+     "n": 2
+    },
+    {
+     "texto": "Assistente júnior",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Redes PL",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor BackEnd Jr",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedora Front-End Pleno",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor php",
+     "n": 2
+    },
+    {
+     "texto": "Analista de banco de dados",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor Jr",
+     "n": 2
+    },
+    {
+     "texto": "Instrutora de desenvolvimento de sistema",
+     "n": 2
+    },
+    {
+     "texto": "Analista de automação Senior III",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor Pleno",
+     "n": 2
+    },
+    {
+     "texto": "Product Manager",
+     "n": 2
+    },
+    {
+     "texto": "Consultor em Eficiência Operacional e Simulações",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor júnior",
+     "n": 2
+    },
+    {
+     "texto": "Software Engineer | Squad de Seguros",
+     "n": 2
+    },
+    {
+     "texto": "Senior Information Security Consultant",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor de jogos",
+     "n": 2
+    },
+    {
+     "texto": "Instrutora de Educação Profissional",
+     "n": 2
+    },
+    {
+     "texto": "Desenvolvedor web",
+     "n": 2
+    },
+    {
+     "texto": "Software Architect",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Tecnologia da Informação",
+     "n": 2
+    },
+    {
+     "texto": "QA Engineer | Callink Call Center",
+     "n": 2
+    },
+    {
+     "texto": "Analista de implantação",
+     "n": 2
+    },
+    {
+     "texto": "Tech Lead - Senior Software Engineer | Core Banking Wallets",
+     "n": 2
+    },
+    {
+     "texto": "Estagiário em Análise de Dados",
+     "n": 2
+    },
+    {
+     "texto": "Coordenador de desenvolvimento",
+     "n": 2
+    },
+    {
+     "texto": "Software Tech Lead",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Infraestrutura",
      "n": 2
     },
     {
@@ -410,6 +586,22 @@
      "n": 1
     },
     {
+     "texto": "Tech Lead / GIS Specialist",
+     "n": 1
+    },
+    {
+     "texto": "Junior Software Developer",
+     "n": 1
+    },
+    {
+     "texto": "Desenvolvedor backend",
+     "n": 1
+    },
+    {
+     "texto": "Desenvolvedor Backend PHP",
+     "n": 1
+    },
+    {
      "texto": "Software Analyst Junior",
      "n": 1
     },
@@ -518,26 +710,6 @@
      "n": 1
     },
     {
-     "texto": "Backend Software Engineer",
-     "n": 1
-    },
-    {
-     "texto": "Analista de processos",
-     "n": 1
-    },
-    {
-     "texto": "Mobile & Backend Developer",
-     "n": 1
-    },
-    {
-     "texto": "Software Engineer II",
-     "n": 1
-    },
-    {
-     "texto": "Backend Specialist",
-     "n": 1
-    },
-    {
      "texto": "Analista de desenvolvimento",
      "n": 1
     },
@@ -546,75 +718,7 @@
      "n": 1
     },
     {
-     "texto": "Software Developer II",
-     "n": 1
-    },
-    {
      "texto": "Independent contractor - Remote (Brazil)",
-     "n": 1
-    },
-    {
-     "texto": "Game Designer & Programadora",
-     "n": 1
-    },
-    {
-     "texto": "Mid Python Developer",
-     "n": 1
-    },
-    {
-     "texto": "Quality Test Engineer III",
-     "n": 1
-    },
-    {
-     "texto": "Senior Software Developer",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Métricas Software Pleno",
-     "n": 1
-    },
-    {
-     "texto": "Web Developer | React • Next.js • Node.js • TypeScript • Nest.js • Docker",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor Front-end",
-     "n": 1
-    },
-    {
-     "texto": "Chief Technology Officer & Principal Consultant",
-     "n": 1
-    },
-    {
-     "texto": "Assistente júnior",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Redes PL",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedora Front-End Pleno",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor php",
-     "n": 1
-    },
-    {
-     "texto": "Analista de banco de dados",
-     "n": 1
-    },
-    {
-     "texto": "Analista de automação Senior III",
-     "n": 1
-    },
-    {
-     "texto": "Instrutora de desenvolvimento de sistema",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor Pleno",
      "n": 1
     },
     {
@@ -630,47 +734,7 @@
      "n": 1
     },
     {
-     "texto": "Product Manager",
-     "n": 1
-    },
-    {
-     "texto": "Consultor em Eficiência Operacional e Simulações",
-     "n": 1
-    },
-    {
      "texto": "Secretário auxiliar",
-     "n": 1
-    },
-    {
-     "texto": "Software Engineer | Squad de Seguros",
-     "n": 1
-    },
-    {
-     "texto": "Senior Information Security Consultant",
-     "n": 1
-    },
-    {
-     "texto": "Instrutora de Educação Profissional",
-     "n": 1
-    },
-    {
-     "texto": "Software Architect",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Tecnologia da Informação",
-     "n": 1
-    },
-    {
-     "texto": "QA Engineer | Callink Call Center",
-     "n": 1
-    },
-    {
-     "texto": "Analista de implantação",
-     "n": 1
-    },
-    {
-     "texto": "Tech Lead - Senior Software Engineer | Core Banking Wallets",
      "n": 1
     },
     {
@@ -678,19 +742,7 @@
      "n": 1
     },
     {
-     "texto": "Software Tech Lead",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Infraestrutura",
-     "n": 1
-    },
-    {
      "texto": "Desenvolvedor Full Stack (GIS) e Responsável por TI",
-     "n": 1
-    },
-    {
-     "texto": "Analista de suporte de TI",
      "n": 1
     },
     {
@@ -700,63 +752,47 @@
     {
      "texto": "Desenvolvedor de software frontend",
      "n": 1
-    },
-    {
-     "texto": "Desenvolvedor de jogos",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Dados & Inteligência Artificial",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor Jr",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Endpoint Management",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor BackEnd Jr",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor júnior",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor web",
-     "n": 1
-    },
-    {
-     "texto": "Estagiário em Análise de Dados",
-     "n": 1
-    },
-    {
-     "texto": "Coordenador de desenvolvimento",
-     "n": 1
     }
    ],
    "empresas": [
+    {
+     "texto": "Leds - Ifes",
+     "n": 10
+    },
+    {
+     "texto": "AEVO",
+     "n": 9
+    },
     {
      "texto": "Grupo Autoglass",
      "n": 9
     },
     {
-     "texto": "Leds - Ifes",
-     "n": 9
-    },
-    {
-     "texto": "AEVO",
+     "texto": "PicPay",
      "n": 6
     },
     {
-     "texto": "PicPay",
-     "n": 5
+     "texto": "PD Case Informática Ltda",
+     "n": 6
     },
     {
-     "texto": "PD Case Informática Ltda",
+     "texto": "Trustly",
+     "n": 6
+    },
+    {
+     "texto": "Tribunal de Contas do Estado do Espírito Santo - TCEES",
+     "n": 6
+    },
+    {
+     "texto": "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)",
+     "n": 6
+    },
+    {
+     "texto": "FATTO Consultoria e Sistemas",
+     "n": 6
+    },
+    {
+     "texto": "Kranio",
      "n": 5
     },
     {
@@ -764,43 +800,23 @@
      "n": 5
     },
     {
-     "texto": "Trustly",
-     "n": 4
-    },
-    {
-     "texto": "Tribunal de Contas do Estado do Espírito Santo - TCEES",
-     "n": 4
-    },
-    {
-     "texto": "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)",
-     "n": 4
-    },
-    {
      "texto": "FORTLEV",
-     "n": 4
-    },
-    {
-     "texto": "FATTO Consultoria e Sistemas",
-     "n": 4
-    },
-    {
-     "texto": "Doris",
-     "n": 3
+     "n": 5
     }
    ],
    "cobertura": {
     "cargo": {
-     "com": 266,
-     "de": 305
+     "com": 334,
+     "de": 373
     },
     "cargo_da_trajetoria": 34,
     "empresa": {
-     "com": 266,
-     "de": 305
+     "com": 334,
+     "de": 373
     },
     "jornada": {
      "com": 197,
-     "de": 205
+     "de": 206
     }
    },
    "vitrine": [
@@ -5160,6 +5176,15 @@
        "local": "Espírito Santo, Brasil"
       }
      ]
+    },
+    {
+     "nome": "José Guilherme Silva de Lima",
+     "monograma": "JL",
+     "cargo": "Software Engineer",
+     "empresa": "Stone",
+     "local": "Serra, Espírito Santo, Brazil",
+     "linkedin": "https://www.linkedin.com/in/jose-guilherme-lima/",
+     "jornada": []
     },
     {
      "nome": "João Augusto Casagrande da Silva",
