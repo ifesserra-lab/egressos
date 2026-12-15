@@ -10,7 +10,7 @@
   {
    "ano": 2012,
    "n": 15,
-   "med_real": 2649,
+   "med_real": 2653,
    "med_nominal": 1220,
    "sm_ano": 622.0,
    "em_sm": 1.96,
@@ -23,7 +23,7 @@
   {
    "ano": 2013,
    "n": 18,
-   "med_real": 2753,
+   "med_real": 2758,
    "med_nominal": 1346,
    "sm_ano": 678.0,
    "em_sm": 1.99,
@@ -36,7 +36,7 @@
   {
    "ano": 2014,
    "n": 23,
-   "med_real": 2825,
+   "med_real": 2829,
    "med_nominal": 1469,
    "sm_ano": 724.0,
    "em_sm": 2.03,
@@ -49,7 +49,7 @@
   {
    "ano": 2015,
    "n": 35,
-   "med_real": 3667,
+   "med_real": 3673,
    "med_nominal": 2079,
    "sm_ano": 788.0,
    "em_sm": 2.64,
@@ -62,7 +62,7 @@
   {
    "ano": 2016,
    "n": 48,
-   "med_real": 3533,
+   "med_real": 3539,
    "med_nominal": 2178,
    "sm_ano": 880.0,
    "em_sm": 2.47,
@@ -75,7 +75,7 @@
   {
    "ano": 2017,
    "n": 54,
-   "med_real": 3124,
+   "med_real": 3129,
    "med_nominal": 1992,
    "sm_ano": 937.0,
    "em_sm": 2.13,
@@ -87,12 +87,12 @@
   },
   {
    "ano": 2018,
-   "n": 76,
-   "med_real": 3450,
-   "med_nominal": 2281,
+   "n": 77,
+   "med_real": 3455,
+   "med_nominal": 2280,
    "sm_ano": 954.0,
    "em_sm": 2.39,
-   "acima_sm_nominal": 1327,
+   "acima_sm_nominal": 1326,
    "p25_sm": 1.79,
    "p75_sm": 3.59,
    "usd": 624,
@@ -100,8 +100,8 @@
   },
   {
    "ano": 2019,
-   "n": 86,
-   "med_real": 3141,
+   "n": 87,
+   "med_real": 3146,
    "med_nominal": 2154,
    "sm_ano": 998.0,
    "em_sm": 2.16,
@@ -113,21 +113,21 @@
   },
   {
    "ano": 2020,
-   "n": 91,
-   "med_real": 4342,
+   "n": 92,
+   "med_real": 4349,
    "med_nominal": 3073,
    "sm_ano": 1044.5,
    "em_sm": 2.94,
-   "acima_sm_nominal": 2028,
+   "acima_sm_nominal": 2029,
    "p25_sm": 1.89,
    "p75_sm": 4.07,
    "usd": 596,
-   "acima_usd": 393
+   "acima_usd": 394
   },
   {
    "ano": 2021,
-   "n": 110,
-   "med_real": 5807,
+   "n": 112,
+   "med_real": 5816,
    "med_nominal": 4451,
    "sm_ano": 1100.0,
    "em_sm": 4.05,
@@ -139,21 +139,21 @@
   },
   {
    "ano": 2022,
-   "n": 128,
-   "med_real": 6598,
-   "med_nominal": 5526,
+   "n": 131,
+   "med_real": 6158,
+   "med_nominal": 5150,
    "sm_ano": 1212.0,
-   "em_sm": 4.56,
-   "acima_sm_nominal": 4314,
-   "p25_sm": 3.32,
-   "p75_sm": 6.64,
-   "usd": 1070,
-   "acima_usd": 835
+   "em_sm": 4.25,
+   "acima_sm_nominal": 3938,
+   "p25_sm": 3.1,
+   "p75_sm": 6.2,
+   "usd": 997,
+   "acima_usd": 762
   },
   {
    "ano": 2023,
-   "n": 149,
-   "med_real": 5784,
+   "n": 152,
+   "med_real": 5793,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
    "em_sm": 3.86,
@@ -165,33 +165,33 @@
   },
   {
    "ano": 2024,
-   "n": 152,
-   "med_real": 7972,
-   "med_nominal": 7289,
+   "n": 155,
+   "med_real": 7985,
+   "med_nominal": 7290,
    "sm_ano": 1412.0,
    "em_sm": 5.16,
-   "acima_sm_nominal": 5877,
+   "acima_sm_nominal": 5878,
    "p25_sm": 3.23,
    "p75_sm": 8.66,
-   "usd": 1352,
-   "acima_usd": 1090
+   "usd": 1353,
+   "acima_usd": 1091
   },
   {
    "ano": 2025,
-   "n": 153,
-   "med_real": 11118,
+   "n": 156,
+   "med_real": 11135,
    "med_nominal": 10675,
    "sm_ano": 1518.0,
    "em_sm": 7.03,
    "acima_sm_nominal": 9157,
    "p25_sm": 4.36,
-   "p75_sm": 10.58,
+   "p75_sm": 10.42,
    "usd": 1910,
    "acima_usd": 1639
   },
   {
    "ano": 2026,
-   "n": 149,
+   "n": 152,
    "med_real": 11589,
    "med_nominal": 11589,
    "sm_ano": 1621.0,
@@ -221,9 +221,9 @@
    "empresa": "Bolsa · pesquisa/extensão",
    "p25": 1010,
    "med": 400,
-   "p75": 2019,
+   "p75": 2020,
    "mkt": 1346,
-   "real": 818,
+   "real": 819,
    "usd": 185,
    "ex": false,
    "bolsa": true,
@@ -235,11 +235,11 @@
    "fx": 2.3534,
    "n": 425,
    "empresa": "Bolsa · pesquisa/extensão",
-   "p25": 1101,
+   "p25": 1102,
    "med": 400,
    "p75": 2203,
    "mkt": 1469,
-   "real": 769,
+   "real": 771,
    "usd": 170,
    "ex": false,
    "bolsa": true,
@@ -255,7 +255,7 @@
    "med": 2178,
    "p75": 3267,
    "mkt": null,
-   "real": 3533,
+   "real": 3539,
    "usd": 624,
    "ex": false,
    "bolsa": false,
@@ -271,7 +271,7 @@
    "med": 1992,
    "p75": 2988,
    "mkt": null,
-   "real": 3124,
+   "real": 3129,
    "usd": 624,
    "ex": false,
    "bolsa": false,
@@ -287,7 +287,7 @@
    "med": 3898,
    "p75": 4723,
    "mkt": null,
-   "real": 5508,
+   "real": 5516,
    "usd": 756,
    "ex": false,
    "bolsa": false,
@@ -303,7 +303,7 @@
    "med": 5562,
    "p75": 9889,
    "mkt": null,
-   "real": 7257,
+   "real": 7268,
    "usd": 1031,
    "ex": false,
    "bolsa": false,
@@ -319,7 +319,7 @@
    "med": 7510,
    "p75": 10729,
    "mkt": null,
-   "real": 8966,
+   "real": 8980,
    "usd": 1454,
    "ex": false,
    "bolsa": false,
@@ -335,7 +335,7 @@
    "med": 10134,
    "p75": 13933,
    "mkt": null,
-   "real": 11568,
+   "real": 11586,
    "usd": 2029,
    "ex": false,
    "bolsa": false,
@@ -351,7 +351,7 @@
    "med": 13941,
    "p75": 18931,
    "mkt": null,
-   "real": 15247,
+   "real": 15271,
    "usd": 2587,
    "ex": true,
    "bolsa": false,
@@ -367,7 +367,7 @@
    "med": 17005,
    "p75": 20028,
    "mkt": null,
-   "real": 17711,
+   "real": 17738,
    "usd": 3043,
    "ex": true,
    "bolsa": false,
@@ -393,9 +393,9 @@
  "trajetoria_indicadores": {
   "anos": 13,
   "mult": 37.3125,
-  "mult_real": 18.24572127139364,
-  "cagr_pct": 25.029469190238075,
-  "anos_para_dobrar": 2.7693243324164647
+  "mult_real": 18.223443223443223,
+  "cagr_pct": 25.017719403126915,
+  "anos_para_dobrar": 2.7706249694099223
  },
  "trajetoria_extremos": {
   "inicio_brl": 400,
@@ -404,17 +404,17 @@
   "ate": 2026
  },
  "trajetoria_coorte": [
-  2632,
-  2632,
-  2632,
-  2632,
-  2632,
-  4472,
-  5538,
-  7780,
-  10419,
-  11994,
-  12904
+  2652,
+  2652,
+  2652,
+  2652,
+  2652,
+  4471,
+  5579,
+  7837,
+  10475,
+  12078,
+  12988
  ],
  "salario_minimo": {
   "nominal_pct": 160.61093247588425,
@@ -754,12 +754,12 @@
   },
   {
    "senioridade": "Pleno",
-   "nacional": 45,
+   "nacional": 46,
    "internacional": 3
   },
   {
    "senioridade": "Sênior",
-   "nacional": 40,
+   "nacional": 42,
    "internacional": 11
   },
   {
@@ -770,7 +770,7 @@
  ],
  "internacional": {
   "hoje": 17,
-  "total": 168,
+  "total": 171,
   "senior_ou_acima": 14
  },
  "fontes": {
@@ -786,7 +786,7 @@
  "multiplicadores": [
   {
    "faixa": "1–3×",
-   "n": 59
+   "n": 62
   },
   {
    "faixa": "3–6×",
@@ -794,11 +794,11 @@
   },
   {
    "faixa": "6–9×",
-   "n": 34
+   "n": 35
   },
   {
    "faixa": "9–12×",
-   "n": 9
+   "n": 8
   },
   {
    "faixa": "12–15×",
@@ -811,7 +811,7 @@
  ],
  "crescimento": {
   "minimo": 0.5,
-  "central": 4.9,
+  "central": 4.8,
   "rotulo_central": "mediana",
   "ressalva_do_rotulo": "O KPI de origem chama este valor de `cresc_medio`; a página o rotula como mediana desde a primeira versão. A mediana aritmética dos 49 perfis é 7,0. Reconciliar os dois é decisão de método, não de layout.",
   "maximo": 18.2

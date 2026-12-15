@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 168
+   "n_egressos": 171
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -12675,6 +12675,208 @@
      "duracao": "11 meses",
      "local": "Vitória, Espírito Santo, Brazil",
      "area": "academico"
+    }
+   ]
+  },
+  {
+   "label": "FM",
+   "nome": "Matheus Aguiar",
+   "monograma": "MA",
+   "curso": "bsi",
+   "cargo_atual": "Data Engineer & Integration Analyst",
+   "empresa_atual": "Triágil",
+   "local_atual": "Vitória, ES · Remoto",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/matheustxaguiar/",
+   "na_empresa_atual_desde": "2026-02",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 3,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Data Engineer & Integration Analyst",
+     "empresa": "Triágil",
+     "tipo": "Full-time",
+     "inicio": "2026-03",
+     "fim": null,
+     "duracao": "9 meses",
+     "local": "Vitória, ES · Remoto",
+     "area": "data"
+    },
+    {
+     "cargo": "Data Consultant",
+     "empresa": "Triágil",
+     "tipo": "Freelance",
+     "inicio": "2026-02",
+     "fim": "2026-03",
+     "local": "Vitória, ES · Remoto",
+     "area": "data"
+    },
+    {
+     "cargo": "Data & Strategy Analyst",
+     "empresa": "Vaz Desenvolvimento Imobiliário",
+     "tipo": "Full-time",
+     "inicio": "2024-06",
+     "fim": "2026-03",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória, Espirito Santo - Brazil",
+     "area": "data"
+    },
+    {
+     "cargo": "Data Analyst",
+     "empresa": "Grupo Tristão",
+     "tipo": "Estágio",
+     "inicio": "2023-06",
+     "fim": "2024-06",
+     "duracao": "1 ano 1 mês",
+     "local": "Viana, Brazil",
+     "area": "data"
+    },
+    {
+     "cargo": "Back End Developer",
+     "empresa": "LEDS - Federal Institute from Espírito Santo",
+     "tipo": "Full-time",
+     "inicio": "2022-06",
+     "fim": "2023-05",
+     "duracao": "1 ano",
+     "local": "Serra - ES",
+     "area": "backend"
+    },
+    {
+     "cargo": "Front-end Developer",
+     "empresa": "Federal Institute from Espírito Santo",
+     "tipo": "Aprendizagem",
+     "inicio": "2021-06",
+     "fim": "2021-12",
+     "duracao": "7 meses",
+     "local": "Serra - ES",
+     "area": "frontend"
+    }
+   ]
+  },
+  {
+   "label": "FN",
+   "nome": "Miguel Malini",
+   "monograma": "MM",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor Salesforce Sênior",
+   "empresa_atual": "NTT DATA Europe & Latam",
+   "local_atual": "Vitória, ES · Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/miguel-malini/",
+   "na_empresa_atual_desde": "2026-11",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor Salesforce Sênior",
+     "empresa": "NTT DATA Europe & Latam",
+     "tipo": "Full-time",
+     "inicio": "2026-11",
+     "fim": null,
+     "duracao": "1 mês",
+     "local": "Vitória, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Pleno",
+     "empresa": "AI/R Everymind",
+     "tipo": "Full-time",
+     "inicio": "2026-07",
+     "fim": "2026-11",
+     "duracao": "5 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Pleno",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "inicio": "2026-04",
+     "fim": "2026-07",
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Júnior",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "inicio": "2025-09",
+     "fim": "2026-03",
+     "duracao": "7 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de CRM Júnior",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "inicio": "2025-06",
+     "fim": "2025-09",
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Desenvolvedor Fullstack",
+     "empresa": "Consys Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2023-08",
+     "fim": "2024-08",
+     "duracao": "1 ano 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Suporte Técnico",
+     "empresa": "Consys Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2022-11",
+     "fim": "2023-07",
+     "duracao": "9 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "label": "FO",
+   "nome": "Thalles Vargas Ribeiro Lopes",
+   "monograma": "TL",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Métricas",
+   "empresa_atual": "FATTO Consultoria e Sistemas",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/thalles-vargas-ribeiro-lopes-0a6134165/",
+   "na_empresa_atual_desde": "2018-11",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 8,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Métricas",
+     "empresa": "FATTO Consultoria e Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2018-11",
+     "fim": null,
+     "duracao": "8 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "data"
     }
    ]
   }

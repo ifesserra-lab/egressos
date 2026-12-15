@@ -6,7 +6,7 @@
  "edicao_mais_recente_na_serie": 2025,
  "criterio_da_edicao_referencia": "amostra utilizável no recorte país × faixa de experiência × moeda, não recência: uma edição mais nova com metade da amostra derruba país da lista e esvazia a tabela por moeda. A medição das candidatas está em candidatas_a_referencia, e corroboracao mostra o que as outras edições dizem no corte que elas sustentam.",
  "excecao_ao_criterio": "Desde 25/nov/2026 a faixa de referência é 2–6 anos (\"anos\" passou a ser tempo empregado) e, nela, a edição 2022 tem amostra maior que a 2023. A 2023 foi mantida por decisão do responsável pelo estudo (2026-11-25): trocar arrastaria o modelo de renda para dado mais antigo, e a razão BRL×USD da 2022 (3,06×) diverge 31% da 2024 (4,02×), acima da tolerância de 25% da corroboração.",
- "faixa_referencia_derivada_de": "intervalo interquartil dos anos de carreira do coorte (consolidado.json): q1=2, mediana=4, q3=6, n=167. Antes era um ±2 em volta da mediana, escolhido à mão.",
+ "faixa_referencia_derivada_de": "intervalo interquartil dos anos de carreira do coorte (consolidado.json): q1=2, mediana=4, q3=6, n=170. Antes era um ±2 em volta da mediana, escolhido à mão.",
  "corroboracao": {
   "o_que_e": "O mesmo corte (Brasil, 2 anos ou mais, BRL × USD) calculado em cada edição avaliada. Responde 'o número da edição de referência ainda vale?' com dado de outra amostra, em vez de trocar a referência por uma edição que não sustenta os recortes finos.",
   "por_edicao": [

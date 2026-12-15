@@ -2,15 +2,15 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 168,
-  "em_tech": 168,
+  "n": 171,
+  "em_tech": 171,
   "anos_media": 8.0,
-  "anos_mediana": 7.9
+  "anos_mediana": 7.8
  },
  "origem_comum": [
   {
    "instituicao": "LEDS/IFES · extensão",
-   "n": 44
+   "n": 45
   },
   {
    "instituicao": "IFES · estágio",
@@ -49,17 +49,17 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 656
+   "n": 664
   },
   {
    "familia": "dados",
    "nome": "Dados e IA",
-   "n": 97
+   "n": 102
   },
   {
    "familia": "lideranca",
    "nome": "Liderança e gestão",
-   "n": 100
+   "n": 101
   },
   {
    "familia": "fora",
@@ -72,31 +72,31 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 405
+   "n": 410
   },
   {
    "area": "backend",
    "nome": "Backend",
    "familia": "desenvolvimento",
-   "n": 91
+   "n": 92
   },
   {
    "area": "fullstack",
    "nome": "Fullstack",
    "familia": "desenvolvimento",
-   "n": 88
+   "n": 89
   },
   {
    "area": "data",
    "nome": "Dados",
    "familia": "dados",
-   "n": 83
+   "n": 88
   },
   {
    "area": "gestao",
    "nome": "Gestão",
    "familia": "lideranca",
-   "n": 70
+   "n": 71
   },
   {
    "area": "academico",
@@ -108,7 +108,7 @@
    "area": "frontend",
    "nome": "Frontend",
    "familia": "desenvolvimento",
-   "n": 43
+   "n": 44
   },
   {
    "area": "lideranca",
@@ -15283,1076 +15283,1338 @@
      "familia": "desenvolvimento"
     }
    ]
+  },
+  {
+   "rotulo": "FM",
+   "cargo_atual": "Data Engineer & Integration Analyst",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Remoto",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "inicio_carreira": "2021-06",
+   "anos_de_carreira": 5.4,
+   "em_tech": true,
+   "n_experiencias": 6,
+   "experiencias": [
+    {
+     "cargo": "Front-end Developer",
+     "empregador": "Empresa nacional",
+     "tipo": "Aprendizagem",
+     "de": "2021-06",
+     "ate": "2021-12",
+     "em_curso": false,
+     "de_extenso": "jun/2021",
+     "ate_extenso": "dez/2021",
+     "duracao": "6m",
+     "area": "frontend",
+     "area_nome": "Frontend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Back End Developer",
+     "empregador": "LEDS/IFES · extensão",
+     "tipo": "Full-time",
+     "de": "2022-06",
+     "ate": "2023-05",
+     "em_curso": false,
+     "de_extenso": "jun/2022",
+     "ate_extenso": "mai/2023",
+     "duracao": "11m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Data Analyst",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-06",
+     "ate": "2024-06",
+     "em_curso": false,
+     "de_extenso": "jun/2023",
+     "ate_extenso": "jun/2024",
+     "duracao": "1a",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    },
+    {
+     "cargo": "Data & Strategy Analyst",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2024-06",
+     "ate": "2026-03",
+     "em_curso": false,
+     "de_extenso": "jun/2024",
+     "ate_extenso": "mar/2026",
+     "duracao": "1a 9m",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    },
+    {
+     "cargo": "Data Consultant",
+     "empregador": "Empresa nacional",
+     "tipo": "Freelance",
+     "de": "2026-02",
+     "ate": "2026-03",
+     "em_curso": false,
+     "de_extenso": "fev/2026",
+     "ate_extenso": "mar/2026",
+     "duracao": "1m",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    },
+    {
+     "cargo": "Data Engineer & Integration Analyst",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-03",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "mar/2026",
+     "ate_extenso": null,
+     "duracao": "8m",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    }
+   ]
+  },
+  {
+   "rotulo": "FN",
+   "cargo_atual": "Desenvolvedor Salesforce Sênior",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2022-11",
+   "anos_de_carreira": 4.0,
+   "em_tech": true,
+   "n_experiencias": 7,
+   "experiencias": [
+    {
+     "cargo": "Suporte Técnico",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2022-11",
+     "ate": "2023-07",
+     "em_curso": false,
+     "de_extenso": "nov/2022",
+     "ate_extenso": "jul/2023",
+     "duracao": "8m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Fullstack",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-08",
+     "ate": "2024-08",
+     "em_curso": false,
+     "de_extenso": "ago/2023",
+     "ate_extenso": "ago/2024",
+     "duracao": "1a",
+     "area": "fullstack",
+     "area_nome": "Fullstack",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Analista de CRM Júnior",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-09",
+     "em_curso": false,
+     "de_extenso": "jun/2025",
+     "ate_extenso": "set/2025",
+     "duracao": "3m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Júnior",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-09",
+     "ate": "2026-03",
+     "em_curso": false,
+     "de_extenso": "set/2025",
+     "ate_extenso": "mar/2026",
+     "duracao": "6m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Pleno",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-04",
+     "ate": "2026-07",
+     "em_curso": false,
+     "de_extenso": "abr/2026",
+     "ate_extenso": "jul/2026",
+     "duracao": "3m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Pleno",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-07",
+     "ate": "2026-11",
+     "em_curso": false,
+     "de_extenso": "jul/2026",
+     "ate_extenso": "nov/2026",
+     "duracao": "4m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Sênior",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-11",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "nov/2026",
+     "ate_extenso": null,
+     "duracao": "<1m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
+  },
+  {
+   "rotulo": "FO",
+   "cargo_atual": "Analista de Métricas",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "inicio_carreira": "2018-11",
+   "anos_de_carreira": 8.0,
+   "em_tech": true,
+   "n_experiencias": 1,
+   "experiencias": [
+    {
+     "cargo": "Analista de Métricas",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2018-11",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "nov/2018",
+     "ate_extenso": null,
+     "duracao": "8a",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    }
+   ]
   }
  ],
  "salto": [
   {
    "rotulo": "C",
-   "inicio": 818,
+   "inicio": 819,
    "atual": 14925,
    "multiplicador": 18.2,
    "trilha": "Dados"
   },
   {
    "rotulo": "N",
-   "inicio": 1325,
+   "inicio": 1327,
    "atual": 20540,
    "multiplicador": 15.5,
    "trilha": "Dados"
   },
   {
    "rotulo": "U",
-   "inicio": 1196,
+   "inicio": 1198,
    "atual": 17558,
    "multiplicador": 14.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DZ",
-   "inicio": 1179,
+   "inicio": 1181,
    "atual": 15803,
    "multiplicador": 13.4,
    "trilha": "Dados"
   },
   {
    "rotulo": "E",
-   "inicio": 1325,
+   "inicio": 1327,
    "atual": 17558,
-   "multiplicador": 13.3,
+   "multiplicador": 13.2,
    "trilha": "Dados"
   },
   {
    "rotulo": "O",
-   "inicio": 1325,
+   "inicio": 1327,
    "atual": 17558,
-   "multiplicador": 13.3,
+   "multiplicador": 13.2,
    "trilha": "Software"
   },
   {
    "rotulo": "D",
-   "inicio": 1210,
+   "inicio": 1212,
    "atual": 15803,
-   "multiplicador": 13.1,
+   "multiplicador": 13.0,
    "trilha": "Dados"
   },
   {
    "rotulo": "V",
-   "inicio": 1377,
+   "inicio": 1379,
    "atual": 17558,
-   "multiplicador": 12.8,
+   "multiplicador": 12.7,
    "trilha": "Software"
   },
   {
    "rotulo": "FG",
-   "inicio": 1377,
+   "inicio": 1379,
    "atual": 17207,
    "multiplicador": 12.5,
    "trilha": "Software"
   },
   {
    "rotulo": "AF",
-   "inicio": 1412,
+   "inicio": 1414,
    "atual": 17558,
    "multiplicador": 12.4,
    "trilha": "Software"
   },
   {
    "rotulo": "F",
-   "inicio": 1325,
+   "inicio": 1327,
    "atual": 14925,
-   "multiplicador": 11.3,
+   "multiplicador": 11.2,
    "trilha": "Software"
   },
   {
    "rotulo": "DH",
-   "inicio": 1412,
+   "inicio": 1414,
    "atual": 14925,
    "multiplicador": 10.6,
    "trilha": "Software"
   },
   {
    "rotulo": "B",
-   "inicio": 1210,
+   "inicio": 1212,
    "atual": 12642,
    "multiplicador": 10.4,
    "trilha": "Software"
   },
   {
    "rotulo": "I",
-   "inicio": 1210,
+   "inicio": 1212,
    "atual": 12642,
    "multiplicador": 10.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DW",
-   "inicio": 1562,
+   "inicio": 1564,
    "atual": 15803,
    "multiplicador": 10.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "A",
-   "inicio": 1210,
+   "inicio": 1212,
    "atual": 11589,
    "multiplicador": 9.6,
    "trilha": "Software"
   },
   {
    "rotulo": "DI",
-   "inicio": 1834,
+   "inicio": 1837,
    "atual": 17558,
    "multiplicador": 9.6,
    "trilha": "Software"
   },
   {
-   "rotulo": "BJ",
-   "inicio": 1412,
-   "atual": 12642,
-   "multiplicador": 9.0,
-   "trilha": "Software"
-  },
-  {
    "rotulo": "CD",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 15978,
    "multiplicador": 9.0,
    "trilha": "Software"
   },
   {
+   "rotulo": "BJ",
+   "inicio": 1414,
+   "atual": 12642,
+   "multiplicador": 8.9,
+   "trilha": "Software"
+  },
+  {
    "rotulo": "DE",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 15803,
    "multiplicador": 8.9,
    "trilha": "Dados"
   },
   {
    "rotulo": "K",
-   "inicio": 1834,
+   "inicio": 1837,
    "atual": 15978,
    "multiplicador": 8.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AG",
-   "inicio": 1834,
+   "inicio": 1837,
    "atual": 15978,
    "multiplicador": 8.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AE",
-   "inicio": 2393,
+   "inicio": 2397,
    "atual": 20540,
    "multiplicador": 8.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "R",
-   "inicio": 1325,
-   "atual": 11261,
+   "inicio": 1327,
+   "atual": 11278,
    "multiplicador": 8.5,
    "trilha": "Software"
   },
   {
    "rotulo": "FD",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 15100,
    "multiplicador": 8.5,
    "trilha": "Software"
   },
   {
    "rotulo": "FK",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 15100,
    "multiplicador": 8.5,
    "trilha": "Software"
   },
   {
    "rotulo": "CU",
-   "inicio": 2393,
+   "inicio": 2397,
    "atual": 20192,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DF",
-   "inicio": 1377,
+   "inicio": 1379,
    "atual": 11589,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DK",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 14925,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EP",
-   "inicio": 2393,
+   "inicio": 2397,
    "atual": 20104,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EU",
-   "inicio": 1767,
+   "inicio": 1769,
    "atual": 14925,
    "multiplicador": 8.4,
    "trilha": "Software"
   },
   {
    "rotulo": "Y",
-   "inicio": 1562,
+   "inicio": 1564,
    "atual": 12642,
    "multiplicador": 8.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CX",
-   "inicio": 1562,
+   "inicio": 1564,
    "atual": 12642,
    "multiplicador": 8.1,
    "trilha": "Software"
   },
   {
    "rotulo": "M",
-   "inicio": 1767,
-   "atual": 14168,
+   "inicio": 1769,
+   "atual": 14190,
    "multiplicador": 8.0,
    "trilha": "Software"
   },
   {
    "rotulo": "Z",
-   "inicio": 1767,
-   "atual": 12988,
+   "inicio": 1769,
+   "atual": 13008,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AT",
-   "inicio": 1571,
+   "inicio": 1573,
    "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CF",
-   "inicio": 1571,
+   "inicio": 1573,
    "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CJ",
-   "inicio": 1571,
+   "inicio": 1573,
    "atual": 11589,
    "multiplicador": 7.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AB",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
   {
    "rotulo": "BH",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DY",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 12642,
    "multiplicador": 7.3,
    "trilha": "Software"
   },
   {
    "rotulo": "FI",
-   "inicio": 1562,
-   "atual": 11261,
+   "inicio": 1564,
+   "atual": 11278,
    "multiplicador": 7.2,
    "trilha": "Software"
   },
   {
    "rotulo": "H",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DG",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EQ",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EW",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 11589,
    "multiplicador": 6.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AC",
-   "inicio": 2649,
+   "inicio": 2653,
    "atual": 17558,
    "multiplicador": 6.6,
    "trilha": "Software"
   },
   {
    "rotulo": "AP",
-   "inicio": 2649,
+   "inicio": 2653,
    "atual": 17558,
    "multiplicador": 6.6,
    "trilha": "Software"
   },
   {
    "rotulo": "AV",
-   "inicio": 2649,
-   "atual": 17352,
+   "inicio": 2653,
+   "atual": 17379,
    "multiplicador": 6.6,
    "trilha": "Software"
   },
   {
    "rotulo": "DA",
-   "inicio": 1571,
+   "inicio": 1573,
    "atual": 9920,
    "multiplicador": 6.3,
    "trilha": "Software"
   },
   {
    "rotulo": "EN",
-   "inicio": 1571,
+   "inicio": 1573,
    "atual": 9920,
    "multiplicador": 6.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CB",
-   "inicio": 2171,
+   "inicio": 2174,
    "atual": 13432,
    "multiplicador": 6.2,
    "trilha": "Dados"
   },
   {
    "rotulo": "T",
-   "inicio": 2825,
+   "inicio": 2829,
    "atual": 17207,
    "multiplicador": 6.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CA",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 9920,
-   "multiplicador": 5.8,
+   "multiplicador": 5.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DT",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 9920,
-   "multiplicador": 5.8,
+   "multiplicador": 5.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DV",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 9920,
-   "multiplicador": 5.8,
+   "multiplicador": 5.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EZ",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 9920,
-   "multiplicador": 5.8,
+   "multiplicador": 5.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AS",
-   "inicio": 2825,
+   "inicio": 2829,
    "atual": 15803,
    "multiplicador": 5.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "DL",
-   "inicio": 1834,
+   "inicio": 1837,
    "atual": 9920,
    "multiplicador": 5.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AJ",
-   "inicio": 2825,
+   "inicio": 2829,
    "atual": 14925,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CV",
-   "inicio": 2171,
+   "inicio": 2174,
    "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DU",
-   "inicio": 2171,
+   "inicio": 2174,
    "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "EE",
-   "inicio": 2171,
+   "inicio": 2174,
    "atual": 11589,
    "multiplicador": 5.3,
    "trilha": "Software"
   },
   {
    "rotulo": "CL",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 11589,
    "multiplicador": 5.2,
    "trilha": "Software"
   },
   {
    "rotulo": "EM",
-   "inicio": 1571,
-   "atual": 7871,
+   "inicio": 1573,
+   "atual": 7883,
    "multiplicador": 5.0,
    "trilha": "Software"
   },
   {
    "rotulo": "G",
-   "inicio": 3124,
+   "inicio": 3129,
    "atual": 15100,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AK",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AR",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "AX",
-   "inicio": 2393,
+   "inicio": 2397,
    "atual": 11589,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EA",
-   "inicio": 3124,
+   "inicio": 3129,
    "atual": 14925,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "FB",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 17558,
    "multiplicador": 4.8,
    "trilha": "Software"
   },
   {
    "rotulo": "L",
-   "inicio": 3533,
-   "atual": 16580,
+   "inicio": 3539,
+   "atual": 16606,
    "multiplicador": 4.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AU",
-   "inicio": 3450,
+   "inicio": 3455,
    "atual": 15803,
    "multiplicador": 4.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "W",
-   "inicio": 3533,
+   "inicio": 3539,
    "atual": 15978,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "BG",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "BZ",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "CH",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "DB",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "DC",
-   "inicio": 1562,
+   "inicio": 1564,
    "atual": 7023,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "ES",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 9920,
    "multiplicador": 4.5,
    "trilha": "Software"
   },
   {
    "rotulo": "X",
-   "inicio": 1325,
-   "atual": 5784,
+   "inicio": 1327,
+   "atual": 5793,
    "multiplicador": 4.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AD",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 15978,
    "multiplicador": 4.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AO",
-   "inicio": 3450,
+   "inicio": 3455,
    "atual": 15100,
    "multiplicador": 4.4,
    "trilha": "Software"
   },
   {
    "rotulo": "J",
-   "inicio": 3533,
+   "inicio": 3539,
    "atual": 15100,
    "multiplicador": 4.3,
    "trilha": "Software"
   },
   {
    "rotulo": "S",
-   "inicio": 2753,
+   "inicio": 2758,
    "atual": 11589,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "AH",
-   "inicio": 3533,
+   "inicio": 3539,
    "atual": 14925,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "DQ",
-   "inicio": 2730,
+   "inicio": 2735,
    "atual": 11589,
    "multiplicador": 4.2,
    "trilha": "Software"
   },
   {
    "rotulo": "AI",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 15100,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "AN",
-   "inicio": 3667,
+   "inicio": 3673,
    "atual": 15100,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CZ",
-   "inicio": 4556,
+   "inicio": 4563,
    "atual": 18875,
    "multiplicador": 4.1,
    "trilha": "Software"
   },
   {
    "rotulo": "EG",
-   "inicio": 3450,
+   "inicio": 3455,
    "atual": 14047,
    "multiplicador": 4.1,
    "trilha": "Dados"
   },
   {
    "rotulo": "AW",
-   "inicio": 3141,
+   "inicio": 3146,
    "atual": 11589,
    "multiplicador": 3.7,
    "trilha": "Software"
   },
   {
    "rotulo": "EF",
-   "inicio": 3450,
+   "inicio": 3455,
    "atual": 12642,
    "multiplicador": 3.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DD",
-   "inicio": 1767,
-   "atual": 5979,
+   "inicio": 1769,
+   "atual": 5989,
    "multiplicador": 3.4,
    "trilha": "Software"
   },
   {
    "rotulo": "FC",
-   "inicio": 1562,
+   "inicio": 1564,
    "atual": 5268,
    "multiplicador": 3.4,
    "trilha": "Software"
   },
   {
    "rotulo": "AM",
-   "inicio": 4945,
+   "inicio": 4952,
    "atual": 15978,
    "multiplicador": 3.2,
    "trilha": "Software"
   },
   {
    "rotulo": "Q",
-   "inicio": 1834,
-   "atual": 5656,
+   "inicio": 1837,
+   "atual": 5665,
    "multiplicador": 3.1,
    "trilha": "Software"
   },
   {
    "rotulo": "EJ",
-   "inicio": 1725,
+   "inicio": 1728,
    "atual": 5268,
-   "multiplicador": 3.1,
+   "multiplicador": 3.0,
    "trilha": "Software"
   },
   {
    "rotulo": "CW",
-   "inicio": 4342,
+   "inicio": 4349,
    "atual": 12642,
    "multiplicador": 2.9,
    "trilha": "Software"
   },
   {
    "rotulo": "ET",
-   "inicio": 1834,
+   "inicio": 1837,
    "atual": 5268,
    "multiplicador": 2.9,
    "trilha": "Software"
   },
   {
    "rotulo": "CI",
-   "inicio": 2215,
-   "atual": 5904,
+   "inicio": 2219,
+   "atual": 5913,
    "multiplicador": 2.7,
    "trilha": "Software"
   },
   {
    "rotulo": "AL",
-   "inicio": 5461,
+   "inicio": 5469,
    "atual": 14047,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "AZ",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BC",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BM",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
    "rotulo": "BR",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "BS",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "BY",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 5268,
    "multiplicador": 2.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "CC",
-   "inicio": 4431,
+   "inicio": 4438,
    "atual": 11589,
    "multiplicador": 2.6,
    "trilha": "Software"
   },
   {
-   "rotulo": "EL",
-   "inicio": 2754,
-   "atual": 7023,
+   "rotulo": "FO",
+   "inicio": 5469,
+   "atual": 14047,
    "multiplicador": 2.6,
+   "trilha": "Dados"
+  },
+  {
+   "rotulo": "EL",
+   "inicio": 2758,
+   "atual": 7023,
+   "multiplicador": 2.5,
    "trilha": "Software"
   },
   {
    "rotulo": "BN",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "DP",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 7023,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EB",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EX",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 5268,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
    "rotulo": "FH",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 7023,
    "multiplicador": 2.4,
    "trilha": "Software"
   },
   {
+   "rotulo": "FM",
+   "inicio": 4438,
+   "atual": 10535,
+   "multiplicador": 2.4,
+   "trilha": "Dados"
+  },
+  {
    "rotulo": "AY",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "BW",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "CO",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "EC",
-   "inicio": 2215,
-   "atual": 4723,
+   "inicio": 2219,
+   "atual": 4730,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "ED",
-   "inicio": 2037,
+   "inicio": 2040,
    "atual": 4214,
    "multiplicador": 2.1,
    "trilha": "Software"
   },
   {
    "rotulo": "BL",
-   "inicio": 2063,
+   "inicio": 2067,
    "atual": 4214,
    "multiplicador": 2.0,
    "trilha": "Software"
   },
   {
    "rotulo": "BI",
-   "inicio": 3141,
-   "atual": 5904,
+   "inicio": 3146,
+   "atual": 5913,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "CQ",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "DR",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "EH",
-   "inicio": 2215,
+   "inicio": 2219,
    "atual": 4214,
    "multiplicador": 1.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BA",
-   "inicio": 3992,
+   "inicio": 3998,
    "atual": 7023,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "BV",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CE",
-   "inicio": 2063,
+   "inicio": 2067,
    "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CG",
-   "inicio": 2389,
+   "inicio": 2393,
    "atual": 4210,
    "multiplicador": 1.8,
    "trilha": "Dados"
   },
   {
    "rotulo": "CP",
-   "inicio": 2063,
+   "inicio": 2067,
    "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CR",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "CT",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "DN",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 3635,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EY",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 5268,
    "multiplicador": 1.8,
    "trilha": "Software"
   },
   {
    "rotulo": "BO",
-   "inicio": 3141,
+   "inicio": 3146,
    "atual": 5268,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "CN",
-   "inicio": 5895,
+   "inicio": 5904,
    "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "DM",
-   "inicio": 5895,
+   "inicio": 5904,
    "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "FJ",
-   "inicio": 5895,
+   "inicio": 5904,
    "atual": 9920,
    "multiplicador": 1.7,
    "trilha": "Software"
   },
   {
    "rotulo": "BP",
-   "inicio": 3203,
+   "inicio": 3208,
    "atual": 5268,
    "multiplicador": 1.6,
    "trilha": "Dados"
   },
   {
    "rotulo": "CS",
-   "inicio": 2311,
+   "inicio": 2315,
    "atual": 3635,
    "multiplicador": 1.6,
    "trilha": "Software"
   },
   {
    "rotulo": "P",
-   "inicio": 4556,
-   "atual": 6884,
+   "inicio": 4563,
+   "atual": 6894,
    "multiplicador": 1.5,
    "trilha": "Software"
   },
   {
    "rotulo": "AA",
-   "inicio": 3124,
-   "atual": 4718,
+   "inicio": 3129,
+   "atual": 4725,
    "multiplicador": 1.5,
    "trilha": "Software"
   },
   {
    "rotulo": "EK",
-   "inicio": 4342,
+   "inicio": 4349,
    "atual": 6321,
    "multiplicador": 1.5,
    "trilha": "Dados"
   },
   {
    "rotulo": "BK",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CY",
-   "inicio": 4622,
+   "inicio": 4630,
    "atual": 6321,
    "multiplicador": 1.4,
    "trilha": "Dados"
   },
   {
    "rotulo": "DJ",
-   "inicio": 2947,
+   "inicio": 2952,
    "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "EO",
-   "inicio": 2947,
+   "inicio": 2952,
+   "atual": 4214,
+   "multiplicador": 1.4,
+   "trilha": "Software"
+  },
+  {
+   "rotulo": "FN",
+   "inicio": 2952,
    "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },
   {
    "rotulo": "CM",
-   "inicio": 3203,
+   "inicio": 3208,
    "atual": 4214,
    "multiplicador": 1.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DO",
-   "inicio": 3992,
+   "inicio": 3998,
    "atual": 5268,
    "multiplicador": 1.3,
    "trilha": "Software"
   },
   {
    "rotulo": "DS",
-   "inicio": 4431,
+   "inicio": 4438,
    "atual": 5268,
    "multiplicador": 1.2,
    "trilha": "Software"
   },
   {
    "rotulo": "DX",
-   "inicio": 5895,
+   "inicio": 5904,
    "atual": 7023,
    "multiplicador": 1.2,
    "trilha": "Software"
   },
   {
    "rotulo": "BB",
-   "inicio": 3203,
+   "inicio": 3208,
    "atual": 3635,
    "multiplicador": 1.1,
    "trilha": "Software"
   },
   {
    "rotulo": "FE",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 2105,
    "multiplicador": 1.1,
    "trilha": "Dados"
@@ -16366,14 +16628,14 @@
   },
   {
    "rotulo": "BT",
-   "inicio": 1996,
-   "atual": 2037,
+   "inicio": 1999,
+   "atual": 2040,
    "multiplicador": 1.0,
    "trilha": "Software"
   },
   {
    "rotulo": "FA",
-   "inicio": 4127,
+   "inicio": 4133,
    "atual": 4214,
    "multiplicador": 1.0,
    "trilha": "Software"
@@ -16387,70 +16649,70 @@
   },
   {
    "rotulo": "BE",
-   "inicio": 2063,
+   "inicio": 2067,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BF",
-   "inicio": 2215,
-   "atual": 1996,
+   "inicio": 2219,
+   "atual": 1999,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BU",
-   "inicio": 2037,
+   "inicio": 2040,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BX",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "CK",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "EV",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "FL",
-   "inicio": 1996,
+   "inicio": 1999,
    "atual": 1818,
    "multiplicador": 0.9,
    "trilha": "Software"
   },
   {
    "rotulo": "BQ",
-   "inicio": 2359,
+   "inicio": 2363,
    "atual": 1818,
    "multiplicador": 0.8,
    "trilha": "Software"
   },
   {
    "rotulo": "EI",
-   "inicio": 2947,
-   "atual": 1996,
+   "inicio": 2952,
+   "atual": 1999,
    "multiplicador": 0.7,
    "trilha": "Software"
   },
   {
    "rotulo": "ER",
-   "inicio": 4127,
+   "inicio": 4133,
    "atual": 2107,
    "multiplicador": 0.5,
    "trilha": "Software"

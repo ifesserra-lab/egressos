@@ -15,8 +15,8 @@
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 168,
-    "so_na_coleta": 90,
+    "no_estudo_original": 171,
+    "so_na_coleta": 87,
     "identificados": 258
    },
    "cargos": [
@@ -607,6 +607,18 @@
      "n": 1
     },
     {
+     "texto": "Data Engineer & Integration Analyst",
+     "n": 1
+    },
+    {
+     "texto": "Desenvolvedor Salesforce Sênior",
+     "n": 1
+    },
+    {
+     "texto": "Analista de Métricas",
+     "n": 1
+    },
+    {
      "texto": "Software Analyst Junior",
      "n": 1
     },
@@ -723,23 +735,11 @@
      "n": 1
     },
     {
-     "texto": "Data Engineer & Integration Analyst",
-     "n": 1
-    },
-    {
      "texto": "Desenvolvedora backend",
      "n": 1
     },
     {
-     "texto": "Desenvolvedor Salesforce Personalization Pleno",
-     "n": 1
-    },
-    {
      "texto": "Secretário auxiliar",
-     "n": 1
-    },
-    {
-     "texto": "Analista de Métricas",
      "n": 1
     },
     {
@@ -806,7 +806,7 @@
      "com": 219,
      "de": 258
     },
-    "cargo_da_trajetoria": 20,
+    "cargo_da_trajetoria": 19,
     "empresa": {
      "com": 219,
      "de": 258

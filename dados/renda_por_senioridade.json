@@ -78,10 +78,10 @@
      "fonte": "Modelo do estudo · Stack Overflow 2023",
      "estatistica": "mediana, com faixa p25–p75",
      "moeda_de_origem": "USD",
-     "p25": 10046,
-     "mediana": 14546,
-     "p75": 20366,
-     "n_pessoas_no_grupo": 50,
+     "p25": 9881,
+     "mediana": 14118,
+     "p75": 20192,
+     "n_pessoas_no_grupo": 52,
      "cambio_aplicado": 5.1928,
      "observacao": "Nasce em dólar: passa pelo câmbio do ano e é trazido a reais do ano-base pelo IPCA. O câmbio variou 11,9% entre 2023 e 2026, e essa variação está aqui dentro. Só existe nos níveis em que o coorte tem pelo menos 5 pessoas."
     }
@@ -89,13 +89,13 @@
    "por_trilha_no_modelo": [
     {
      "trilha": "Dados",
-     "mediana": 14925,
-     "n_pessoas_no_grupo": 5
+     "mediana": 14486,
+     "n_pessoas_no_grupo": 6
     },
     {
      "trilha": "Software",
-     "mediana": 14168,
-     "n_pessoas_no_grupo": 45
+     "mediana": 13416,
+     "n_pessoas_no_grupo": 46
     }
    ]
   },

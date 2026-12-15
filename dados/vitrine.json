@@ -3,14 +3,14 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 168,
+  "n": 171,
   "exterior_hoje": 11,
   "ja_atuaram_fora": 16,
-  "empresas": 131,
+  "empresas": 133,
   "bigtech": 15,
   "lideranca": 16,
   "bolsistas": 46,
-  "com_formacao": 151
+  "com_formacao": 153
  },
  "perfis": [
   {
@@ -4526,6 +4526,123 @@
    "setor_do_empregador": "fintech",
    "origem_do_empregador": "Nacional",
    "inicio_carreira": "2016-09"
+  },
+  {
+   "rotulo": "FN",
+   "nome": "Miguel Malini",
+   "monograma": "MM",
+   "tom": 130,
+   "curso": "bsi",
+   "cargo": "Desenvolvedor Salesforce Sênior",
+   "empresa": "NTT DATA Europe & Latam",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Sênior / Lead",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor Salesforce Sênior",
+     "empresa": "NTT DATA Europe & Latam",
+     "tipo": "Full-time",
+     "de": "2026-11",
+     "ate": null,
+     "duracao": "1 mês",
+     "local": "Vitória, ES · Remoto",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Pleno",
+     "empresa": "AI/R Everymind",
+     "tipo": "Full-time",
+     "de": "2026-07",
+     "ate": "2026-11",
+     "duracao": "5 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Pleno",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "de": "2026-04",
+     "ate": "2026-07",
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Salesforce Personalization Júnior",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "de": "2025-09",
+     "ate": "2026-03",
+     "duracao": "7 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "Atuação como Especialista de Personalization para grandes clientes como Serasa e Sicoob. ● Desenvolvimento e Manutenção de Sitemaps ● Desenvolvimento de Templates Server-Side utilizando TypeScript ● Desenvolvimento de Templates Web com TypeScript, Handlebars e CSS ● Criação de Ca",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Analista de CRM Júnior",
+     "empresa": "Pmweb",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-09",
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "Atuação como Analista de CRM para grandes clientes como Serasa e Casas Bahia. ● Configuração e disparo de campanhas de Email Marketing utilizando o Email Studio ● Manutenção de jornadas automatizadas no Journey Builder ● Configuração e disparo de comunicações mobile por meio do M",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Fullstack",
+     "empresa": "Consys Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "de": "2023-08",
+     "ate": "2024-08",
+     "duracao": "1 ano 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "descricao": "● Desenvolvimento web com PHP e manutenção de sistemas legado. ● Manutenção e melhorias em sistemas internos construídos com Laravel e Vue.js ● Desenvolvimento desktop com backend em xHarbour e frontend em FiveWin ● Manutenção e melhorias em sistemas web legado (HTML, CSS E JavaS",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Suporte Técnico",
+     "empresa": "Consys Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "de": "2022-11",
+     "ate": "2023-07",
+     "duracao": "9 meses",
+     "local": "Espírito Santo, Brasil",
+     "descricao": "● Manipulação de BD (MySQL). ● Suporte ao cliente.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2022-11"
   },
   {
    "rotulo": "EM",
@@ -12438,6 +12555,110 @@
    "inicio_carreira": "2021-08"
   },
   {
+   "rotulo": "FM",
+   "nome": "Matheus Aguiar",
+   "monograma": "MA",
+   "tom": 220,
+   "curso": "bsi",
+   "cargo": "Data Engineer & Integration Analyst",
+   "empresa": "Triágil",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Dados",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Data Engineer & Integration Analyst",
+     "empresa": "Triágil",
+     "tipo": "Full-time",
+     "de": "2026-03",
+     "ate": null,
+     "duracao": "9 meses",
+     "local": "Vitória, ES · Remoto",
+     "descricao": "Build and maintain high-performance data pipelines connecting AI-powered medical audit platform to client ERPs. What I do: - Architect data pipelines for low-latency integration with third-party ERPs - Implement async messaging with RabbitMQ for system resilience - Optimize perfo",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Data Consultant",
+     "empresa": "Triágil",
+     "tipo": "Freelance",
+     "de": "2026-02",
+     "ate": "2026-03",
+     "duracao": "",
+     "local": "Vitória, ES · Remoto",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Data & Strategy Analyst",
+     "empresa": "Vaz Desenvolvimento Imobiliário",
+     "tipo": "Full-time",
+     "de": "2024-06",
+     "ate": "2026-03",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória, Espirito Santo - Brazil",
+     "descricao": "Dual-focused role combining data engineering with business strategy. Responsible for building data pipelines, developing BI solutions, and optimizing processes to support executive decision-making. Key Contributions: - Built data pipelines integrating Sienge ERP and CRM via APIs,",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Data Analyst",
+     "empresa": "Grupo Tristão",
+     "tipo": "Estágio",
+     "de": "2023-06",
+     "ate": "2024-06",
+     "duracao": "1 ano 1 mês",
+     "local": "Viana, Brazil",
+     "descricao": "Responsible for Data Warehouse maintenance and ETL development in a retail/industrial environment, supporting business intelligence and analytics initiatives. Key Contributions: - Maintained and implemented Data Warehouse solutions using SSIS and Pentaho for ETL processes - Devel",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Back End Developer",
+     "empresa": "LEDS - Federal Institute from Espírito Santo",
+     "tipo": "Full-time",
+     "de": "2022-06",
+     "ate": "2023-05",
+     "duracao": "1 ano",
+     "local": "Serra - ES",
+     "descricao": "Research project in partnership with Incaper developing an AI-powered web/ mobile solution for agricultural quality assessment. What I built/contributed: - Developed back-end system using Django REST Framework to serve deep learning models for image segmentation - Integrated CNN-",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Front-end Developer",
+     "empresa": "Federal Institute from Espírito Santo",
+     "tipo": "Aprendizagem",
+     "de": "2021-06",
+     "ate": "2021-12",
+     "duracao": "7 meses",
+     "local": "Serra - ES",
+     "descricao": "Extension project focused on developing real-world web solutions for local businesses in the Serra region. What I did: - Supported front-end development of web solutions as a scholarship recipient - Built interfaces using HTML, CSS, and JavaScript - Used Git for version control a",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2021-06"
+  },
+  {
    "rotulo": "CA",
    "nome": "Matheus Costa",
    "monograma": "MC",
@@ -14859,6 +15080,45 @@
    "inicio_carreira": "2017-08"
   },
   {
+   "rotulo": "FO",
+   "nome": "Thalles Vargas Ribeiro Lopes",
+   "monograma": "TL",
+   "tom": 340,
+   "curso": "bsi",
+   "cargo": "Analista de Métricas",
+   "empresa": "FATTO Consultoria e Sistemas",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Dados",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Métricas",
+     "empresa": "FATTO Consultoria e Sistemas",
+     "tipo": "Full-time",
+     "de": "2018-11",
+     "ate": null,
+     "duracao": "8 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Desconhecida",
+   "setor_do_empregador": "consultoria",
+   "origem_do_empregador": null,
+   "inicio_carreira": "2018-11"
+  },
+  {
    "rotulo": "CQ",
    "nome": "Thiago Corrêa dos Santos",
    "monograma": "TS",
@@ -16855,6 +17115,16 @@
     "grupo": "Chile",
     "glat": -35.68,
     "glon": -71.54
+   },
+   {
+    "rotulo": "Viana, ES",
+    "lat": -20.39,
+    "lon": -40.49,
+    "flag": "",
+    "exterior": false,
+    "grupo": "Espírito Santo",
+    "glat": -19.75,
+    "glon": -40.34
    }
   ],
   "anos": [
@@ -16946,7 +17216,7 @@
    {
     "ano": 2018,
     "pontos": {
-     "Vitória, ES": 58,
+     "Vitória, ES": 59,
      "Serra, ES": 11,
      "Vila Velha, ES": 4,
      "São Paulo": 3,
@@ -16956,7 +17226,7 @@
      "Espírito Santo": 3,
      "Guatemala": 1
     },
-    "total": 83,
+    "total": 84,
     "sem": 0,
     "exterior": 3
    },
@@ -16964,7 +17234,7 @@
     "ano": 2019,
     "pontos": {
      "Serra, ES": 20,
-     "Vitória, ES": 58,
+     "Vitória, ES": 59,
      "Vila Velha, ES": 5,
      "Belo Horizonte": 1,
      "Santiago": 1,
@@ -16974,7 +17244,7 @@
      "Espírito Santo": 5,
      "Guatemala": 1
     },
-    "total": 95,
+    "total": 96,
     "sem": 1,
     "exterior": 3
    },
@@ -16982,7 +17252,7 @@
     "ano": 2020,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 58,
+     "Vitória, ES": 59,
      "Armonk, NY": 1,
      "Oeiras": 1,
      "Salvador": 2,
@@ -16997,7 +17267,7 @@
      "Cariacica, ES": 1,
      "Guatemala": 1
     },
-    "total": 98,
+    "total": 99,
     "sem": 1,
     "exterior": 6
    },
@@ -17005,7 +17275,7 @@
     "ano": 2021,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 58,
+     "Vitória, ES": 59,
      "Armonk, NY": 1,
      "Nova York": 1,
      "Oeiras": 1,
@@ -17013,7 +17283,7 @@
      "Espírito Santo": 9,
      "Santiago": 2,
      "Vila Velha, ES": 10,
-     "Serra, ES": 10,
+     "Serra, ES": 11,
      "Florianópolis": 2,
      "São Paulo": 13,
      "Cariacica, ES": 1,
@@ -17023,7 +17293,7 @@
      "Curitiba": 4,
      "Guatemala": 1
     },
-    "total": 119,
+    "total": 121,
     "sem": 0,
     "exterior": 8
    },
@@ -17031,16 +17301,16 @@
     "ano": 2022,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 46,
+     "Vitória, ES": 47,
      "Armonk, NY": 1,
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Espírito Santo": 14,
+     "Espírito Santo": 15,
      "Santiago": 2,
      "Vila Velha, ES": 12,
      "São Paulo": 17,
-     "Serra, ES": 21,
+     "Serra, ES": 22,
      "Florianópolis": 4,
      "Cariacica, ES": 1,
      "Buenos Aires": 1,
@@ -17053,7 +17323,7 @@
      "Rio de Janeiro": 1,
      "Chile": 1
     },
-    "total": 138,
+    "total": 141,
     "sem": 5,
     "exterior": 13
    },
@@ -17066,10 +17336,10 @@
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Vitória, ES": 59,
+     "Vitória, ES": 60,
      "Espírito Santo": 15,
      "Santiago": 2,
-     "Vila Velha, ES": 13,
+     "Vila Velha, ES": 14,
      "São Paulo": 16,
      "Serra, ES": 17,
      "Florianópolis": 4,
@@ -17083,9 +17353,10 @@
      "Colatina, ES": 1,
      "Porto": 1,
      "Cariacica, ES": 3,
-     "Chile": 2
+     "Chile": 2,
+     "Viana, ES": 1
     },
-    "total": 153,
+    "total": 156,
     "sem": 5,
     "exterior": 15
    },
@@ -17098,9 +17369,9 @@
      "Nova York": 2,
      "Oeiras": 1,
      "São Paulo": 18,
-     "Vitória, ES": 60,
+     "Vitória, ES": 62,
      "Santiago": 1,
-     "Vila Velha, ES": 12,
+     "Vila Velha, ES": 13,
      "Serra, ES": 17,
      "Florianópolis": 3,
      "Cariacica, ES": 4,
@@ -17116,7 +17387,7 @@
      "Porto": 1,
      "Chile": 2
     },
-    "total": 159,
+    "total": 162,
     "sem": 5,
     "exterior": 15
    },
@@ -17124,12 +17395,12 @@
     "ano": 2025,
     "pontos": {
      "Londres": 2,
-     "São Paulo": 25,
+     "São Paulo": 26,
      "Rio de Janeiro": 2,
      "Vila Velha, ES": 17,
      "Nova York": 2,
      "Oeiras": 1,
-     "Vitória, ES": 56,
+     "Vitória, ES": 58,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 17,
@@ -17146,7 +17417,7 @@
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 157,
+    "total": 160,
     "sem": 8,
     "exterior": 13
    },
@@ -17159,7 +17430,7 @@
      "Vila Velha, ES": 16,
      "Nova York": 2,
      "Oeiras": 1,
-     "Vitória, ES": 59,
+     "Vitória, ES": 62,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 15,
@@ -17177,7 +17448,7 @@
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 154,
+    "total": 157,
     "sem": 11,
     "exterior": 15
    }
@@ -18517,6 +18788,19 @@
    "contratando": false
   },
   {
+   "nome": "NTT DATA Europe & Latam",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=NTT%20DATA%20Europe%20%26%20Latam",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
    "nome": "PD Case Informatica Ltda",
    "origem": null,
    "porte": "Desconhecida",
@@ -18730,6 +19014,19 @@
    "porte": "Desconhecida",
    "internacional": false,
    "url": "https://www.linkedin.com/search/results/companies/?keywords=Timenow",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
+   "nome": "Triágil",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=Tri%C3%A1gil",
    "url_canonica": false,
    "vagas_url": null,
    "tamanho": null,
@@ -19629,7 +19926,7 @@
  "porte": [
   {
    "porte": "Não classificada",
-   "n": 79
+   "n": 82
   },
   {
    "porte": "Startup / scale-up",
@@ -19655,7 +19952,7 @@
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 121
+   "n": 124
   },
   {
    "setor": "Produto / scale-up / startup",
@@ -19693,7 +19990,7 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 108
+   "n": 111
   },
   {
    "regiao": "Remoto / não-declarado",
