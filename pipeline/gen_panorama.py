@@ -19,7 +19,7 @@ from __future__ import annotations
 
 import sys
 
-from egressos_core import anonimizacao, dados, deflator, panorama
+from egressos_core import anonimizacao, dados, deflator, especializacao, experiencia, panorama
 from egressos_core.deflator import Competencia
 from egressos_core.paths import ROOT
 
@@ -29,9 +29,11 @@ from egressos_core.paths import ROOT
 FORA_DO_SALTO = "gestão de produto — sem série comparável na fonte de mercado"
 
 
-def _egresso(bruto: dict, rotulo: str, portes: dict) -> panorama.Egresso:
+def _egresso(bruto: dict, rotulo: str, portes: dict, mes: str) -> panorama.Egresso:
+    """Uma pessoa da coorte. `mes` (`AAAA-MM`) é a competência: quem não tem emprego atual sai com os campos de hoje
+    nulos, sem passar pelas regras que dariam "Autônomo", "Nacional" e "Presencial" a quem simplesmente não tem
+    vínculo, e com o tempo de carreira dos empregos passados (o período de estudo não conta)."""
     marcas = portes.keys()
-    emp, origem = panorama.anonimiza_empregador(bruto.get("empresa_atual"), portes=portes)
     exps = tuple(
         panorama.Experiencia(
             cargo=panorama.limpa_cargo(e["cargo"], marcas=marcas),
@@ -43,16 +45,23 @@ def _egresso(bruto: dict, rotulo: str, portes: dict) -> panorama.Egresso:
         )
         for e in sorted(bruto["experiencias"], key=lambda e: e["inicio"])
     )
+    base = dict(rotulo=rotulo, inicio_carreira=bruto["inicio_carreira_dev"], em_tech=bool(bruto["ainda_em_tech"]),
+                experiencias=exps)
+    if especializacao.sem_emprego(bruto):
+        vigente = especializacao.situacao(bruto, mes) == "em_especializacao"
+        return panorama.Egresso(
+            **base, cargo_atual=None, empregador_atual=None, origem=None, modalidade=None, area_atual=None,
+            sem_emprego_atual=True, em_especializacao=vigente and base["em_tech"],
+            meses_empregado=experiencia.meses_empregado(bruto["experiencias"], ate=mes,
+                                                        desde=bruto["inicio_carreira_dev"]))
+    emp, origem = panorama.anonimiza_empregador(bruto.get("empresa_atual"), portes=portes)
     return panorama.Egresso(
-        rotulo=rotulo,
+        **base,
         cargo_atual=panorama.limpa_cargo(bruto["cargo_atual"], marcas=marcas),
         empregador_atual=emp,
         origem=origem,
         modalidade=panorama.modalidade_de(bruto.get("local_atual")),
         area_atual=bruto["area_atual"],
-        inicio_carreira=bruto["inicio_carreira_dev"],
-        em_tech=bool(bruto["ainda_em_tech"]),
-        experiencias=exps,
     )
 
 
@@ -91,10 +100,10 @@ def monta(*, referencia: Competencia) -> dict[str, object]:
     # "2026-07"` cravado no HTML, que envelhecia em silêncio e fazia toda barra em curso parar
     # no mês em que alguém editou o arquivo pela última vez. Agora ela chega de fora, resolvida
     # UMA vez pelo orquestrador e passada igual às 16 etapas.
-    hoje = f"{referencia.ano}-{referencia.mes:02d}"
+    hoje = especializacao.mes_da_competencia(referencia)
 
     por_id = {a["id"]: a for a in cadastro}
-    coorte = [_egresso(por_id[pid], anonimizacao.rotulo(i), portes) for i, pid in enumerate(ordem)]
+    coorte = [_egresso(por_id[pid], anonimizacao.rotulo(i), portes, hoje) for i, pid in enumerate(ordem)]
 
     linhas = panorama.salto(consolidado["perfis"])
     ind = panorama.indicadores(coorte, hoje=hoje)
@@ -117,10 +126,9 @@ def monta(*, referencia: Competencia) -> dict[str, object]:
                 "origem": p.origem,
                 "modalidade": p.modalidade,
                 "area_atual": p.area_atual,
-                "area_atual_nome": panorama.AREAS[p.area_atual],
+                "area_atual_nome": None if p.area_atual is None else panorama.AREAS[p.area_atual],
                 "inicio_carreira": p.inicio_carreira,
-                "anos_de_carreira": round(
-                    panorama.em_anos(hoje) - panorama.em_anos(p.inicio_carreira), 1),
+                "anos_de_carreira": round(panorama.anos_de_carreira(p, hoje=hoje), 1),
                 "em_tech": p.em_tech,
                 "n_experiencias": len(p.experiencias),
                 "experiencias": [_publica(e, hoje) for e in p.experiencias],
@@ -129,7 +137,9 @@ def monta(*, referencia: Competencia) -> dict[str, object]:
         ],
         "salto": linhas,
         "salto_fora": {
-            "n": ind["n"] - len(linhas),
+            # Quem não tem emprego atual não tem série de mercado, mas não é "gestão de produto": o motivo fixo só vale
+            # para quem sobra. O segundo motivo é `indicadores.sem_emprego_atual` (a lista de campos novos é fechada).
+            "n": ind["n"] - len(linhas) - ind.get("sem_emprego_atual", 0),
             "motivo": FORA_DO_SALTO,
         },
         "aviso": (

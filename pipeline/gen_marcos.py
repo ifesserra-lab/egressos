@@ -19,7 +19,7 @@ import sys
 from functools import partial
 
 import analise as casca_analise  # `pipeline/analise.py`: o corte da carreira e as decisões de bolsa
-from egressos_core import dados, deflator, marcos
+from egressos_core import dados, deflator, especializacao, marcos
 from egressos_core.analise import ROTULO_DA_VIA, porte_do_empregador
 from egressos_core.deflator import Competencia
 from egressos_core.estatistica import Intervalo, Mediana
@@ -124,7 +124,7 @@ def _secao_do_marco(r: marcos.ResultadoDoMarco) -> dict:
 
 
 def _ressalvas(ids: list[str], resultado: marcos.ResultadoDoMarco, corte: str, efeitos: list[dict],
-               efeitos_da_porta: list[dict] | None = None) -> list[dict]:
+               efeitos_da_porta: list[dict] | None = None, *, todos_em_tech: bool = True) -> list[dict]:
     """O texto de cada ressalva obrigatória, com os números do resultado (`dataset-marcos-de-carreira.md`)."""
     ano, mes = corte.split("-")
     mes_por_extenso = MESES[int(mes) - 1]
@@ -162,8 +162,10 @@ def _ressalvas(ids: list[str], resultado: marcos.ResultadoDoMarco, corte: str, e
             "cargo sênior ou de liderança só enxerga as palavras de sênior e de especialista dessa lista."),
         "permanencia_nao_medida": (
             "Permanência em tecnologia não é medida",
-            "O cadastro só tem quem está em tecnologia; permanência não é medida. Quem saiu da área não aparece, "
-            "então não dá para dizer quanto tempo cada grupo ficou nela."),
+            ("O cadastro só tem quem está em tecnologia; permanência não é medida. Quem saiu da área não aparece, "
+             "então não dá para dizer quanto tempo cada grupo ficou nela.") if todos_em_tech else
+            ("Permanência não é medida: o cadastro guarda só a decisão de hoje sobre seguir em tecnologia, então "
+             "não dá para dizer quanto tempo cada grupo ficou nela.")),
         "renda_nao_compara": (
             "Por que não comparamos renda",
             "A renda estimada não compara grupos: ela é calculada pelos anos de experiência, então mediria o "
@@ -207,7 +209,8 @@ def montar(**insumos_: object) -> dict:
                     "metodo_proporcao": "Wilson 95%"},
         "grupos": [*({"grupo": g, "rotulo": ROTULO_DA_VIA[g], "n": m.grupos[g]} for g in marcos.GRUPOS_COMPARADOS),
                    {"grupo": "pendente", "rotulo": ROTULO_PENDENTE, "n": m.grupos["pendente"], "comparado": False}],
-        "ressalvas": _ressalvas(ids, pe, m.corte, efeitos, efeitos_da_porta),
+        "ressalvas": _ressalvas(ids, pe, m.corte, efeitos, efeitos_da_porta,
+                                todos_em_tech=especializacao.todos_em_tecnologia(insumos_["alunos"])),  # type: ignore[arg-type]
         SECAO: {
             "desde": "inicio_da_formacao",
             "ressalvas": list(pe.ressalvas),

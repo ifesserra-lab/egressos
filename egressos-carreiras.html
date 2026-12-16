@@ -295,18 +295,20 @@ function abreJornada(id){
       ${sk?`<div class="tli-sk">${sk}</div>`:''}
     </div>`;
   }).join('');
+  // Sem emprego atual (spec 015) o cartão não traz empresa, lugar nem trilha: só entra o que existe.
+  const emp = dado('.pc-emp'); const lugar = [dado('.loc'), dado('.tr')].filter(Boolean).map(esc).join(' · ');
   const link = perfil?`<a class="m-link" href="${esc(perfil.getAttribute('href'))}" target="_blank" rel="noopener noreferrer">🔗 Ver perfil no LinkedIn</a>`:'';
   document.getElementById('modal').innerHTML = `
     <div class="m-head">${c.querySelector('.av').outerHTML}
       <div>
         <h2 class="m-nome" id="jornada-titulo">${esc(dado('.pc-nome'))}</h2>
-        <div class="m-cargo">${esc(c.querySelector('.pc-cargo').firstChild.textContent.trim())} · <b>${esc(dado('.pc-emp'))}</b></div>
-        <div class="m-loc">${esc(dado('.loc'))} · ${esc(dado('.tr'))}</div>
+        <div class="m-cargo">${esc(c.querySelector('.pc-cargo').firstChild.textContent.trim())}${emp?` · <b>${esc(emp)}</b>`:''}</div>
+        ${lugar?`<div class="m-loc">${lugar}</div>`:''}
       </div>
       <button type="button" class="m-close" data-fechar>Fechar</button>
     </div>
     <div class="m-body">
-      <h3 class="m-sec">Jornada — do IFES ao cargo de hoje</h3>
+      <h3 class="m-sec">Jornada — ${emp?'do IFES ao cargo de hoje':'desde o IFES'}</h3>
       <div class="tl">${tl}</div>
       ${link}
     </div>`;

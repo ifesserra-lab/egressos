@@ -15,7 +15,7 @@ import statistics
 import sys
 from typing import Any, Mapping, Sequence
 
-from egressos_core import dados, deflator, io
+from egressos_core import anonimizacao, dados, deflator, io
 from egressos_core.deflator import Competencia
 from egressos_core.paths import FAPES_ALOCACAO as FAPES
 
@@ -26,9 +26,10 @@ ANCORA = {
 }
 
 #: Quantos egressos da ordem de anonimização (`data/ordem_anonimizacao.json`, os 23 primeiros) este cálculo cobre.
-#: O join com `consolidado["perfis"]` é **por índice**, e não por rótulo como no resto do pipeline. Perfil pulado
-#: em `compute_all` deslocaria todos os seguintes, e cada egresso herdaria a mediana do vizinho, calado. Trocar
-#: para join por rótulo muda número publicado: é decisão de dado, registrada em `docs/ARQUITETURA.md`.
+#: O join com `consolidado["perfis"]` é **por rótulo**, como no resto do pipeline: quem não tem linha de renda (carreira
+#: só em gestão de produto ou sem emprego atual) simplesmente não entra na mediana. Por posição, um perfil ausente
+#: deslocaria todos os seguintes, e cada egresso herdaria a mediana do vizinho, calado. Medido: com o cadastro de hoje
+#: os dois joins dão o mesmo resultado nestes 23, então a troca não muda número publicado.
 ALCANCE_DO_JOIN = 23
 
 BOLSA_EPOCA, BOLSA_ANO = 800, 2018
@@ -70,9 +71,11 @@ def montar(*, base_fapes: Sequence[Mapping[str, Any]], alunos: Sequence[Mapping[
 
     # DESFECHO (impacto): onde os egressos bolsistas FAPES estão hoje
     ids = [i for lista in ANCORA.values() for i in lista]
-    perfis = consolidado["perfis"]
+    med_por_rotulo = {p["perfil"]: p["med_atual"] for p in consolidado["perfis"]}
     parcial = ordem[:ALCANCE_DO_JOIN]
-    med_por_id = {parcial[i]: perfis[i]["med_atual"] for i in range(min(len(parcial), len(perfis)))}
+    med_por_id = {ident: med_por_rotulo[f"Perfil {rotulo}"]
+                  for ident, rotulo in zip(parcial, anonimizacao.rotulos(parcial))
+                  if f"Perfil {rotulo}" in med_por_rotulo}
     medianas = [med_por_id[i] for i in ids if i in med_por_id]
     # A bolsa em poder de compra de hoje vem do deflator do IPCA, não de constante: era 1187
     # cravado aqui e 1203 derivado no gen_impacto — o mesmo fato com dois números, e o cravado

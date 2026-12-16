@@ -174,6 +174,43 @@ FIELDS = {
    "agrupa variantes de nome da mesma empresa.",
  "empresas_linkedin_urls.json": "Objeto `{nomeEmpresa: {url, slug, confianca, via}}` — URL verificada da company page.",
 }
+
+# ---- campos que só existem quando há quem não tem emprego atual (spec 015) ----
+# Cada texto acrescenta ao que o arquivo já dizia. Os campos de contagem só aparecem quando passam de zero; os que
+# descrevem o emprego de hoje podem vir nulos para quem não tem emprego atual (nenhuma categoria é presumida).
+NOVOS_CAMPOS_015 = {
+ "analise.json": "Quando há egressos sem emprego atual (em especialização, ou com a posição não informada): "
+   "`insights.sem_emprego_atual` (quantos são) e `insights.em_especializacao` (os que estão em especialização "
+   "vigente e seguem em tecnologia); só existem quando a contagem passa de zero. Em `rows[]`, os campos que "
+   "descrevem o emprego de hoje (`trilha`, `exterior`, `origem`, `senioridade`, `area_atual`, `med_atual`, "
+   "`cluster`) podem vir nulos para essas pessoas. As contagens do emprego de hoje têm por base o total menos "
+   "`sem_emprego_atual`.",
+ "impacto.json": "Quando há egressos sem emprego atual: `coorte.sem_emprego_atual` e `coorte.em_especializacao`, "
+   "só quando passam de zero. Os indicadores de liderança e de empregador internacional têm por base o total "
+   "menos `sem_emprego_atual`; \"seguem em tecnologia\" vem da decisão registrada de cada pessoa.",
+ "panorama.json": "Quando há egressos sem emprego atual: `indicadores.sem_emprego_atual` e "
+   "`indicadores.em_especializacao`, só quando passam de zero. Em `coorte[]`, `cargo_atual`, `empregador_atual`, "
+   "`origem`, `modalidade`, `area_atual` e `area_atual_nome` podem vir nulos para essas pessoas; o tempo de "
+   "carreira delas conta só os empregos passados. `salto_fora.n` não inclui quem não tem emprego atual.",
+ "trajetoria.json": "Quando há egressos sem emprego atual: `internacional.sem_emprego_atual`, só quando passa de "
+   "zero; `internacional.total` tem por base o total menos essa contagem.",
+ "vitrine.json": "Quando há egressos sem emprego atual: `indicadores.sem_emprego_atual`, só quando passa de zero, "
+   "e `posicao_atual` em `perfis[]`, só nessas pessoas: `{\"tipo\": \"especializacao\", \"nivel\": ...}` "
+   "(o nível pode ser nulo) ou `{\"tipo\": \"nao_informada\"}`. Em `perfis[]`, `cargo`, `empresa`, `lugar`, "
+   "`regiao`, `pais`, `bandeira`, `trilha`, `nivel` e os campos `*_do_empregador` podem vir nulos para essas "
+   "pessoas.",
+ "recorte_cursos.json": "Quando há egressos sem emprego atual no estudo: `cursos.<curso>.contagens."
+   "sem_emprego_atual`, só quando passa de zero (`contagens.sem_emprego_atual`). Quem está nessa situação não "
+   "entra nas distribuições de cargo e empresa. A coleta dos formandos não muda.",
+ "egressos_perfil.json": "Quando a pessoa não tem emprego atual: `posicao_atual` em `egressos[]`, só nela: "
+   "`{\"tipo\": \"especializacao\", \"nivel\": ...}` (o nível pode ser nulo) ou "
+   "`{\"tipo\": \"nao_informada\"}`; `cargo_atual`, `empresa_atual`, `local_atual`, `area_atual`, "
+   "`area_atual_nome`, `senioridade` e `na_empresa_atual_desde` em `egressos[]` podem vir nulos.",
+}
+_DESCRICAO_NA_LISTA = {arquivo: desc for arquivo, _titulo, desc in SAFE}
+for _arquivo, _texto in NOVOS_CAMPOS_015.items():
+    FIELDS[_arquivo] = f"{FIELDS.get(_arquivo, _DESCRICAO_NA_LISTA[_arquivo])} {_texto}"
+
 def schema_str(d):
     if isinstance(d, list):
         keys = list(d[0].keys()) if d and isinstance(d[0], dict) else []

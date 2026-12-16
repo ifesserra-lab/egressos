@@ -31,7 +31,7 @@ import re
 import statistics
 import sys
 
-from egressos_core import anonimizacao, dados, deflator, empresas, panorama, vitrine
+from egressos_core import anonimizacao, dados, deflator, empresas, especializacao, panorama, vitrine
 from egressos_core.deflator import Competencia
 
 #: Campos da experiência que NÃO saem: valor de bolsa é dinheiro, e a jornada é pública só
@@ -95,6 +95,8 @@ def _desde_quando_na_empresa(aluno: dict) -> str | None:
     empresa grava o fim da vaga anterior no início da promoção). Um intervalo maior que um mês é
     saída e volta: aí o vínculo de hoje começa na volta.
     """
+    if especializacao.sem_emprego(aluno):
+        return None                    # não há emprego de hoje: a bolsa ou o estágio aberto não é o vínculo atual
     atual = empresas.chave_do_empregador(aluno.get("empresa_atual"))
     com_inicio = [x for x in aluno.get("experiencias", []) if x.get("inicio")]
     em_aberto = [x for x in com_inicio if not x.get("fim")]
@@ -140,9 +142,16 @@ def experiencia_publica(x: dict) -> dict:
     return saida
 
 
-def perfis_nomeados() -> dict:
-    """Quem é a pessoa. Nada de renda aqui — o contrato do arquivo é esse."""
+def perfis_nomeados(hoje: Competencia | None = None) -> dict:
+    """Quem é a pessoa. Nada de renda aqui — o contrato do arquivo é esse.
+
+    Quem não tem emprego atual (spec 015) sai com os campos de hoje e a senioridade nulos e com `posicao_atual`,
+    calculada pelo cadastro na competência `hoje` (obrigatória só quando há alguém nessa situação). O rótulo
+    publicado nunca é a fonte dela."""
     cadastro = dados.cadastro()
+    mes = especializacao.mes_da_competencia(hoje) if hoje is not None else None
+    if mes is None and any(especializacao.sem_emprego(a) for a in cadastro["alunos"]):
+        raise ValueError("os perfis precisam da competência (`hoje`) para dizer a posição de quem não tem emprego atual")
     rotulo_de = _mapa_de_rotulos(cadastro)
     por_label = {r["label"]: r for r in dados.ler("analise")["rows"]}
 
@@ -163,7 +172,7 @@ def perfis_nomeados() -> dict:
             "empresa_atual": a["empresa_atual"],
             "local_atual": a["local_atual"],
             "area_atual": a["area_atual"],
-            "area_atual_nome": panorama.AREAS.get(a["area_atual"], a["area_atual"]),
+            "area_atual_nome": None if a["area_atual"] is None else panorama.AREAS.get(a["area_atual"], a["area_atual"]),
             "linkedin": _linkedin(a.get("url")),
             "na_empresa_atual_desde": _desde_quando_na_empresa(a),
             "senioridade": extra.get("senioridade"),
@@ -177,6 +186,9 @@ def perfis_nomeados() -> dict:
             "jornada": [experiencia_publica(x)
                         for x in a.get("experiencias", [])],
         })
+        posicao = especializacao.posicao_publica(a, mes) if especializacao.sem_emprego(a) else None
+        if posicao is not None:
+            egressos[-1]["posicao_atual"] = posicao
     egressos.sort(key=lambda e: (e["label"] is None, len(e["label"] or ""), e["label"] or ""))
 
     return {
@@ -352,9 +364,9 @@ def renda_por_senioridade() -> dict:
     }
 
 
-def executar(*, hoje: Competencia) -> tuple[dict, dict]:   # noqa: ARG001
-    """`hoje` não é usado: os perfis saem de `analise`, que já foi datada. Ver o contrato."""
-    perfil, renda = perfis_nomeados(), renda_por_senioridade()
+def executar(*, hoje: Competencia) -> tuple[dict, dict]:
+    """Os perfis saem de `analise`, que já foi datada; `hoje` só decide a posição de quem não tem emprego atual."""
+    perfil, renda = perfis_nomeados(hoje), renda_por_senioridade()
     dados.gravar("egressos_perfil", perfil)
     dados.gravar("renda_por_senioridade", renda)
     return perfil, renda

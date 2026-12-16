@@ -61,6 +61,8 @@ def _linhas_do_estudo(perfil):
         "perfil": casamento.slug_de_perfil(e.get("linkedin")),
         "cargo": _limpo(e.get("cargo_atual")),
         "empresa": _limpo(e.get("empresa_atual")),
+        # Quem não tem emprego atual (spec 015) conta à parte: sem cargo, mas não "cargo não lido".
+        "sem_emprego": e.get("posicao_atual") is not None,
         "fonte": "estudo",
     } for e in perfil["egressos"]]
 
@@ -358,6 +360,7 @@ def recorte():
         so_na_coleta = _so_na_coleta(do_estudo, da_coleta)
         linhas = do_estudo + so_na_coleta
         vitrine_do_curso = _vitrine_da_coleta(coleta, curso)
+        n_sem_emprego = sum(1 for v in do_estudo if v.get("sem_emprego"))
         cursos[curso] = {
             "curso": curso,
             "nome_curso": nome_curso,
@@ -372,6 +375,8 @@ def recorte():
                 "no_estudo_original": len(do_estudo),
                 "so_na_coleta": len(so_na_coleta),
                 "identificados": len(linhas),
+                # Só quando houver alguém (D10). Só o estudo tem `posicao_atual`: a coleta não é tocada.
+                **({"sem_emprego_atual": n_sem_emprego} if n_sem_emprego else {}),
             },
             "cargos": _distribuicao(linhas, "cargo"),
             "cargos_todos": _distribuicao(linhas, "cargo", top=None),

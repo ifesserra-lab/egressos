@@ -24,7 +24,7 @@ import sys
 import pandas as pd
 
 import so_dataset
-from egressos_core import anonimizacao, dados, deflator, fontes, salarios
+from egressos_core import anonimizacao, dados, deflator, especializacao, fontes, salarios
 from egressos_core.deflator import Competencia
 
 # Edições do survey que o modelo usa. A tabela de nomes de coluna NÃO está aqui: ela mudou três
@@ -115,11 +115,24 @@ def mercado_hoje_factory(cambio_base: float):
     return mercado_hoje
 
 
-def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única das etapas
+def motivos_fora_da_renda(pulados: list[tuple[str, str]], alunos: list, mes: str) -> list[str]:
+    """As linhas impressas sobre quem fica fora do modelo de renda: uma por pulado, como sempre.
+
+    Havendo quem não tem emprego atual, vêm também os dois motivos, só em contagens: sem série de mercado
+    (carreira só em gestão de produto) e sem emprego atual (não é o mesmo motivo, nem a mesma lista)."""
+    linhas = [f"  [skip perfil {rotulo}] {ident}: sem série de mercado" for rotulo, ident in pulados]
+    sem_emprego = especializacao.contagens(alunos, mes).get("sem_emprego_atual", 0)
+    if sem_emprego:
+        linhas += [f"  fora da renda: {len(pulados)} sem série de mercado (gestão de produto)",
+                   f"  fora da renda: {sem_emprego} sem emprego atual"]
+    return linhas
+
+
+def executar(*, hoje: Competencia) -> dict:
     """Recalcula e grava `consolidado.json`. Devolve o que gravou.
 
-    `hoje` não é usado: o ano-base da conta vem de `salario_minimo`, e a edição de mercado é
-    constante declarada (`EDICAO_MERCADO`). Ver o contrato das etapas.
+    `hoje` só entra na contagem de quem está sem emprego atual, que é impressa: o ano-base da conta vem de
+    `salario_minimo`, e a edição de mercado é constante declarada (`EDICAO_MERCADO`). Ver o contrato das etapas.
 
     Sem os CSVs do Stack Overflow — que não são versionados, ~150 MB por edição —, o
     consolidado já commitado continua válido e é o que volta: o survey é anual, e quem detecta
@@ -153,8 +166,8 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001 - fronteira única 
         cambio_por_ano=fx, deflator_por_ano=ipca, salario_minimo_por_ano=sm,
         primeira_edicao=PRIMEIRA_EDICAO, ultima_edicao=EDICAO_MERCADO)
 
-    for rotulo, ident in pulados:
-        print(f"  [skip perfil {rotulo}] {ident}: sem série de mercado")
+    for linha in motivos_fora_da_renda(pulados, cadastro, especializacao.mes_da_competencia(hoje)):
+        print(linha)
 
     # A regra, e a consequência dela — no artefato, porque é ele que a página lê. Os anos são
     # derivados: se a edição de referência avançar, o texto acompanha em vez de mentir.

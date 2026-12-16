@@ -18,8 +18,22 @@ O que ficou aqui é o que é tabela de consulta, não decisão: o gazetteer de c
 """
 import re
 
-from egressos_core import dados, vitrine
+from egressos_core import dados, especializacao, vitrine
 from egressos_core.text import norm
+
+
+def procura_porte(indice: dict, empresa: str | None) -> dict | None:
+    """A ficha de porte da empresa, pelo nome exato ou por um nome contido no outro. Nome vazio não casa com
+    ninguém: sem empresa não há ficha (antes casava a primeira da lista, pelo trecho vazio)."""
+    n = norm(empresa)
+    if not n:
+        return None
+    if n in indice:
+        return indice[n]
+    for k, v in indice.items():
+        if k and (k in n or n in k):
+            return v
+    return None
 
 
 def _extras_da_vaga(e: dict) -> dict:
@@ -78,8 +92,11 @@ def jornada_publicada(aluno: dict) -> list[dict]:
     ]
 
 
-def montar() -> tuple[dict, str]:
+def montar(hoje=None) -> tuple[dict, str]:
     """(dataset da vitrine, resumo para o terminal), lidos do dado de AGORA.
+
+    `hoje` (a competência da rodada) só decide a posição atual de quem não tem emprego (spec 015): ela sai do
+    cadastro, e só é exigida quando há alguém nessa situação.
 
     Era o corpo do módulo: rodava no import, então só servia como script. Como função, entra no `make build`
     (etapa "Vitrine nomeada", depois dos perfis, que dão o rótulo) e lê o cadastro do momento da etapa."""
@@ -104,14 +121,11 @@ def montar() -> tuple[dict, str]:
     for k, v in porte.items():
         porte_idx[norm(k)] = v
     def porte_lookup(empresa):
-        n = norm(empresa)
-        if n in porte_idx:
-            return porte_idx[n]
-        # contains match
-        for k, v in porte_idx.items():
-            if k and (k in n or n in k):
-                return v
-        return None
+        return procura_porte(porte_idx, empresa)
+
+    mes = especializacao.mes_da_competencia(hoje) if hoje is not None else None
+    if mes is None and any(especializacao.sem_emprego(a) for a in alunos):
+        raise ValueError("a vitrine precisa da competência (`hoje`) para dizer a posição de quem não tem emprego atual")
 
     # ---------- monta perfis ----------
     perfis = []
@@ -121,7 +135,10 @@ def montar() -> tuple[dict, str]:
         empresa = x.get("empresa_atual") or ""
         local = x.get("local_atual") or ""
         area  = x.get("area_atual") or ""
-        reg, pais, flag = vitrine.regiao_de(local)
+        sem_emprego = especializacao.sem_emprego(x)
+        # Sem emprego atual, a região, a trilha e o nível ficam nulos: "Remoto / Brasil", "Software" e "Pleno" seriam
+        # categorias inventadas por omissão.
+        reg, pais, flag = (None, None, None) if sem_emprego else vitrine.regiao_de(local)
         pinfo = porte_lookup(empresa) or {}
         exps = exps_publicadas(x)
         perfis.append({
@@ -132,12 +149,12 @@ def montar() -> tuple[dict, str]:
             "cargo": cargo,
             "empresa": empresa,
             "local": local,
-            "local_disp": vitrine.rotulo_do_lugar(local, regiao=reg, pais=pais),
+            "local_disp": None if sem_emprego else vitrine.rotulo_do_lugar(local, regiao=reg, pais=pais),
             "regiao": reg,
             "pais": pais,
             "flag": flag,
-            "trilha": vitrine.trilha_de(area, cargo),
-            "nivel": vitrine.nivel_de(cargo),
+            "trilha": None if sem_emprego else vitrine.trilha_de(area, cargo),
+            "nivel": None if sem_emprego else vitrine.nivel_de(cargo),
             "origem": pinfo.get("origem") or "",
             "porte": pinfo.get("porte") or "",
             "setor": pinfo.get("setor") or "",
@@ -472,9 +489,13 @@ def montar() -> tuple[dict, str]:
         saida["setor_do_empregador"] = p["setor"] or None
         saida["origem_do_empregador"] = p["origem"] or None
         saida["inicio_carreira"] = p["inicio"]
+        # A posição de quem não tem emprego sai do cadastro (o `bruto`, pelo nome do join), nunca do rótulo publicado.
+        posicao = especializacao.posicao_publica(bruto, mes) if especializacao.sem_emprego(bruto) else None
+        if posicao is not None:
+            saida["posicao_atual"] = posicao
         publicaveis.append(saida)
 
-    trilhas = sorted({p["trilha"] for p in publicaveis})
+    trilhas = sorted({p["trilha"] for p in publicaveis if p["trilha"]})
     # `regioes` já é das EMPRESAS, lá em cima, vindo do analise.json. Sombrear aqui deixaria o
     # dataset com a lista errada num dos dois lugares, e o erro seria silencioso: as duas são
     # listas de nome de região.
@@ -499,6 +520,8 @@ def montar() -> tuple[dict, str]:
             "lideranca": n_lideranca,
             "bolsistas": n_bolsistas,
             "com_formacao": n_com_formacao,
+            # Só quando houver alguém: ausente enquanto ninguém estiver sem emprego atual (D10).
+            **{k: v for k, v in especializacao.contagens(alunos, mes).items() if k == "sem_emprego_atual"},
         },
         "perfis": publicaveis,
         "trilhas": trilhas,
@@ -531,12 +554,14 @@ def montar() -> tuple[dict, str]:
     return saida, resumo
 
 
-def executar(*, hoje) -> None:  # noqa: ARG001  (a vitrine não deflaciona nada; `hoje` é o contrato da etapa)
-    saida, resumo = montar()
+def executar(*, hoje) -> None:
+    """`hoje` (a competência) só decide a posição de quem não tem emprego atual; a vitrine não deflaciona nada."""
+    saida, resumo = montar(hoje)
     destino = dados.gravar("vitrine", saida)
     print(resumo)
     print(f"OK: {destino}")
 
 
 if __name__ == "__main__":
-    executar(hoje=None)
+    from egressos_core import deflator
+    executar(hoje=deflator.data_referencia(dados.ler("ibge_series")))

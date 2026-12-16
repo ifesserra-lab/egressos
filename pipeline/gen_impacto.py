@@ -94,7 +94,11 @@ def _br(v: float, casas: int = 1) -> str:
 
 
 def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
-    """`hoje` não é usado: os números saem de `consolidado`, `analise` e `fapes_fomento`. Ver o contrato."""
+    """`hoje` não é usado: os números saem de `consolidado`, `analise` e `fapes_fomento`. Ver o contrato.
+
+    Quem não tem emprego atual conta no total do coorte e fora de tudo o que descreve o emprego de hoje: esses
+    indicadores têm por denominador a base (total menos `sem_emprego_atual`), e "seguem em tecnologia" vem da decisão
+    registrada. As contagens da competência já chegam prontas em `analise.insights`, que é a única fonte delas."""
     cons = dados.ler("consolidado")
     an = dados.ler("analise")
     cf = dados.ler("codigofonte_2026")
@@ -113,6 +117,9 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
     form = imp["formacao"]
     n_coorte = an["genero"]["n_total"]
     n_modelo = kpi["n"]
+    contagens = {k: v for k, v in an["insights"].items() if k in ("sem_emprego_atual", "em_especializacao")}
+    n_base = n_coorte - contagens.get("sem_emprego_atual", 0)
+    fapes_todos = fapes_desfecho["em_tech"] == fapes_desfecho["egressos"]
 
     dt, do = imp["dispersao_por_trilha"], imp["dispersao_por_origem"]
     emp = an["empresas"]
@@ -130,10 +137,12 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
         "coorte": {
             "n": n_coorte,
             "n_no_modelo_salarial": n_modelo,
+            **contagens,                      # só quando houver alguém: ausentes enquanto ninguém estiver
             "por_que_dois_numeros":
                 "O coorte tem os egressos localizados; o modelo salarial cobre os que têm "
-                "trajetória suficiente para estimar renda. A diferença é declarada em vez de "
-                "escondida atrás de um número só.",
+                "trajetória suficiente para estimar renda"
+                + (", e os que não têm emprego atual ficam de fora" if contagens else "")
+                + ". A diferença é declarada em vez de escondida atrás de um número só.",
         },
 
         # ---- os indicadores de topo. O texto de cada um é parte do dado: sem ele o número
@@ -144,18 +153,22 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                        'da bolsa à posição atual'},
             {"valor": f'~{imp["tempo_ate_senior_mediana_anos"]} anos',
              "rotulo": "experiência mediana até nível Sênior ou superior"},
-            {"valor": f'{imp["lideram_hoje"]}/{n_coorte}',
+            {"valor": f'{imp["lideram_hoje"]}/{n_base}',
              "rotulo": f'lideram ou gerenciam hoje ({imp["passaram_lideranca"]} já passaram '
                        'por liderança)'},
-            {"valor": f'{imp["intl_hoje"]}/{n_coorte}',
+            {"valor": f'{imp["intl_hoje"]}/{n_base}',
              "rotulo": 'em empregador internacional — 1º emprego internacional com '
                        f'~{round(imp["exp_medio_1o_emprego_intl"])} anos de carreira'},
             {"valor": f'+{imp["premio_intl_pct"]}%',
              "rotulo": "prêmio internacional vs. nacional (mediana estimada) — ver ressalva"},
-            {"valor": f'{n_coorte}/{n_coorte}', "rotulo": "seguem em tecnologia"},
+            {"valor": f'{an["insights"]["em_tech"]}/{an["insights"]["n"]}',     # a decisão registrada
+             "rotulo": "seguem em tecnologia"},
             {"valor": f'~{round(fapes_desfecho["mediana_hoje"] / round(BOLSA_FAPES * ipca[str(BOLSA_ANO)]))}×',
              "rotulo": f'a renda de hoje sobre a bolsa da época — {gen["fapes"]["total"]} '
-                       'egressos vieram de bolsa FAPES de projeto, e todos seguem em tecnologia '
+                       'egressos vieram de bolsa FAPES de projeto, e '
+                       + ("todos" if fapes_todos
+                          else f'{fapes_desfecho["em_tech"]} de {fapes_desfecho["egressos"]}')
+                       + ' seguem em tecnologia '
                        f'(outros {ic_fapes} tiveram bolsa FAPES de iniciação científica)'},
             # No FIM da lista: a página lê alguns indicadores pela posição.
             {"valor": f'{ic["n_com_ic"]}/{n_coorte}',
@@ -262,7 +275,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                       "experiência e cresce junto a partir daí — é o ponto em que as duas "
                       "linhas do primeiro gráfico se encontram."},
             {"titulo": f'{imp["tempo_ate_senior_mediana_anos"]} anos até sênior, na mediana',
-             "texto": f'E {imp["lideram_hoje"]} dos {n_coorte} lideram ou gerenciam hoje; '
+             "texto": f'E {imp["lideram_hoje"]} dos {n_base} lideram ou gerenciam hoje; '
                       f'{imp["passaram_lideranca"]} já passaram por liderança.'},
             {"titulo": f'{imp["intl_hoje"]} em empregador internacional',
              "texto": "O primeiro emprego internacional aparece com cerca de "
@@ -336,7 +349,7 @@ def executar(*, hoje: Competencia) -> dict:   # noqa: ARG001
                 [{"de": x["de"], "para": x["para"], "n": x["n"]}
                  for x in an["sankey"]["trilha_destino"]],
             ],
-            "total": n_coorte,
+            "total": n_base,
         },
 
         # ---- internacionalização no tempo

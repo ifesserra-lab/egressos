@@ -24,7 +24,7 @@ from __future__ import annotations
 import json
 import sys
 
-from egressos_core import analise, bolsa, dados, deflator
+from egressos_core import analise, bolsa, dados, deflator, especializacao
 from egressos_core.deflator import Competencia
 from egressos_core.paths import ROOT
 
@@ -87,6 +87,7 @@ def insumos(*, hoje: Competencia) -> dict:
         "decisoes_bolsa": _decisoes_bolsa(),
         "hoje": REFERENCIA_ANOS_CARREIRA,
         "ano_corrente": hoje.ano,
+        "mes": especializacao.mes_da_competencia(hoje),     # a competência, nunca o relógio
     }
 
 

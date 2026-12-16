@@ -144,8 +144,12 @@ def executar(*, hoje: Competencia) -> dict:
         "por_origem_do_empregador": [
             {"senioridade": r["senioridade"], "nacional": r["nac"], "internacional": r["intl"]}
             for r in cruzamento if r["n"] > 0],
+        # `total` é a base do emprego de hoje (o total menos quem não tem emprego atual); o campo novo só existe
+        # quando há alguém nessa situação.
         "internacional": {
-            "hoje": an["impacto"]["intl_hoje"], "total": an["impacto"]["n"],
+            "hoje": an["impacto"]["intl_hoje"],
+            "total": an["impacto"]["n"] - an["insights"].get("sem_emprego_atual", 0),
+            **{k: v for k, v in an["insights"].items() if k == "sem_emprego_atual"},
             "senior_ou_acima": sum(r["intl"] for r in cruzamento
                                    if r["senioridade"] in ("Sênior", "Espec./Tech Lead")),
         },
