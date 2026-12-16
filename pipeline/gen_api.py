@@ -11,9 +11,9 @@ Diferença entre api/ e dados/:
           estáveis e um índice que lista todos os endpoints. É o que um site, um
           notebook ou um LLM consome sem precisar conhecer o pipeline.
 
-Privacidade: a API é INTEIRAMENTE anonimizada. Nunca inclui nome, empresa ou local
-por pessoa — só a coorte A–AX e dados públicos de empresa. A vitrine nomeada
-(egressos-carreiras.html) não tem endpoint aqui, de propósito.
+Privacidade: nenhuma renda por pessoa nem por rótulo. Nome só em `egressos/perfis.json`, sem
+renda e sem rótulo. Os dados passam por `egressos_core.projecao_publica`, e a trava dela roda
+sobre o que foi gravado.
 
 Uso:  python pipeline/gen_api.py
 """
@@ -23,7 +23,7 @@ import json
 import shutil
 import sys
 
-from egressos_core import dados, deflator, io
+from egressos_core import anonimizacao, dados, deflator, io, projecao_publica
 from egressos_core.deflator import Competencia
 from egressos_core.paths import PUB
 from egressos_core.text import slug, strip_accents
@@ -36,13 +36,16 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
 
     `hoje` não é usado: a API é projeção dos datasets já datados. Ver o contrato das etapas.
     """
-    cons, an = dados.ler("consolidado"), dados.ler("analise")
+    # A API lê a PROJEÇÃO pública: nome, rótulo e renda nunca se encontram no que sai daqui.
+    def _pub(nome):
+        return projecao_publica.publico(nome, dados.ler(nome))
+    cons, an = _pub("consolidado"), _pub("analise")
     smj, so = dados.ler("salario_minimo"), dados.ler("so_benchmarks")
     cf, cfh = dados.ler("codigofonte_2026"), dados.ler("codigofonte_historico")
     emp, fap = dados.ler("empresas_porte"), dados.ler("fapes_fomento")
     ibge, mapa = dados.ler("ibge_series"), dados.ler("mapa_mundi")
     mapa_det = dados.ler("mapa_mundi_detalhe")
-    perfil, renda = dados.ler("egressos_perfil"), dados.ler("renda_por_senioridade")
+    perfil, renda = _pub("egressos_perfil"), dados.ler("renda_por_senioridade")
 
     ANO_BASE = smj["ano_base_deflator"]
     endpoints = []
@@ -66,14 +69,11 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
 
     # ---------- coorte ----------
     escreve("coorte.json", {**META,
-        "descricao": "Coorte anonimizada. Cada item é um egresso identificado só por rótulo (A–AX).",
-        "campos": {"perfil": "rótulo anônimo", "trilha": "Software/Dados/…", "anos": "anos de carreira",
-                   "bolsa": f"valor mensal da bolsa inicial em R$ de {ANO_BASE} (null se não teve)",
-                   "med_ini": "renda estimada inicial", "med_atual": "renda estimada atual",
-                   "cresc": "multiplicador de crescimento"},
+        "descricao": "Indicadores de renda estimada da coorte, agregados. As linhas por egresso saíram em dez/2026: a "
+                     "trajetória de cada rótulo bastava para descobrir a pessoa.",
         "unidade": f"R$/mês em reais de {ANO_BASE}",
-        "n": len(cons["perfis"]), "kpi": cons["kpi"], "perfis": cons["perfis"]},
-        "Coorte anonimizada A–AX: trilha, anos de carreira, bolsa inicial, renda estimada e crescimento.")
+        "n": cons["kpi"]["n"], "kpi": cons["kpi"]},
+        "Indicadores agregados de renda estimada da coorte. Sem linha por pessoa.")
 
     escreve("coorte/serie-por-experiencia.json", {**META,
         "descricao": "Renda estimada agregada por ANOS DE EXPERIÊNCIA — a curva de carreira.",
@@ -93,16 +93,12 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
         "serie": cons["por_ano_sm"]},
         "Mediana do coorte por ano civil, em R$ da época, em reais do ano-base e em salários mínimos.")
 
-    escreve("coorte/trajetoria-destaque.json", {**META,
-        "descricao": "Uma trajetória individual anonimizada — a de maior multiplicador entre quem "
-                     "começou com bolsa documentada. Escolhida deterministicamente pelo pipeline.",
-        "campos": {"ano": "ano", "exp": "anos de experiência", "empresa": "tipo de empregador (anonimizado)",
-                   "p25": "p25 de mercado", "med": "renda estimada em R$ da época", "p75": "p75 de mercado",
-                   "real": f"renda em R$ de {ANO_BASE}", "usd": "renda em US$/mês pelo câmbio do ano",
-                   "fx": "câmbio médio do ano", "ex": "true = ano extrapolado", "bolsa": "true = ano de bolsa"},
-        "serie": an["trajetoria_destaque"],
+    # Só a distribuição. A trajetória individual que saía daqui foi retirada em dez/2026: a sequência de anos bastava
+    # para descobrir a pessoa, e o endpoint trazia a renda estimada dela ano a ano.
+    escreve("coorte/multiplicadores.json", {**META,
+        "descricao": "Quantos egressos em cada faixa de multiplicador entre a renda estimada inicial e a atual.",
         "multiplicadores_do_coorte": an["hist_multiplicadores"]},
-        "Trajetória individual anonimizada, ano a ano, mais a distribuição de multiplicadores do coorte.")
+        "Distribuição dos multiplicadores de renda estimada da coorte.")
 
     # ---------- réguas ----------
     escreve("salario-minimo.json", {**META,
@@ -152,7 +148,7 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     escreve("analise.json", {**META,
         "descricao": "Agregados do coorte: clusters, funções, senioridade × origem, gênero, "
                      "internacionalização, extensão e trilha de carreira. Tudo agregado.",
-        **{k: v for k, v in an.items() if k not in ("rows", "trajetoria_destaque", "hist_multiplicadores")}},
+        **{k: v for k, v in an.items() if k not in ("rows", "hist_multiplicadores")}},
         "Análises agregadas: clusters, sankey, funções, gênero, internacionalização, extensão.")
 
     # A vitrine e a faixa por senioridade entram como DOIS endpoints, pelo mesmo motivo de serem dois
@@ -182,8 +178,8 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     n_intl = an["impacto"]["intl_hoje"]
     indice = {
         "descricao": "API estática do estudo de egressos de TI — IFES Campus Serra",
-        "privacidade": "Totalmente anonimizada: coorte identificada só por rótulo (A–AX) e dados "
-                       "públicos de empresa. Nenhum nome, empresa ou local por pessoa.",
+        "privacidade": "Nenhuma renda por pessoa nem por rótulo. Nome só em egressos/perfis.json, que é dado de "
+                       "nível LinkedIn, sem renda e sem rótulo.",
         "licenca": "Dados CC BY 4.0 · código MIT. Cite \"Egressos IFES — Campus Serra\".",
         "site": SITE, "dados_brutos": f"{SITE}/dados-abertos.html",
         "ano_base": ANO_BASE, "aviso": "Site experimental — dados preliminares, sujeitos a revisão.",
@@ -249,6 +245,15 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
         achou = [n for n in nomes if n and n in txt]
         if achou:
             raise RuntimeError(f"PII em {arq.relative_to(PUB)}: {achou[:3]} — API não publicada")
+
+    # Nome, rótulo e renda nunca se encontram. Sobre o que foi GRAVADO, e em conjunto: o elo se forma entre arquivos.
+    ordem = dados.ordem_de_anonimizacao()
+    nome_de = {a["id"]: a["nome"] for a in al}
+    elos = projecao_publica.ligacoes(
+        {str(a.relative_to(API)): io.load_json(a) for a in sorted(API.rglob("*.json")) if a.parent.name != "empresas"},
+        nomes_na_ordem=[nome_de[i] for i in ordem if i in nome_de], rotulos=anonimizacao.rotulos(ordem))
+    if elos:
+        raise RuntimeError(f"ABORT: a API ligaria nome, rótulo e renda: {elos}. API não publicada")
 
     n_arq = sum(1 for _ in API.rglob("*.json"))
     kb = sum(f.stat().st_size for f in API.rglob("*.json")) / 1024

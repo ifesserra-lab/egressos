@@ -19,7 +19,7 @@ import pathlib
 import shutil
 import sys
 
-from egressos_core import dados, deflator, io
+from egressos_core import anonimizacao, dados, deflator, io, projecao_publica
 from egressos_core.deflator import Competencia
 from egressos_core.paths import PUB
 from egressos_core.paths import ROOT as BASE
@@ -32,7 +32,7 @@ PERSONAL_PATH = str(BASE)
 # ---- datasets liberados (arquivo, título, descrição) ----
 SAFE = [
     ("analise.json",           "Análises agregadas",       "Clusters de carreira, Sankey formação→trilha→destino, distribuição por empresa (região/setor/porte), gênero (agregado), extensão, trilha no tempo, internacionalização."),
-    ("consolidado.json",       "Perfis anonimizados",      "Coorte A–AX: trilha, anos de carreira, bolsa, salário estimado inicial/atual e crescimento — sem nome/empresa/local individual."),
+    ("consolidado.json",       "Renda estimada da coorte",  "Renda estimada AGREGADA: indicadores da coorte, curva por anos de experiência e mediana por ano civil. Nenhuma linha por pessoa."),
     ("salario_minimo.json",    "Salário mínimo por ano",   "Salário mínimo nacional 2011–2026: valor de janeiro, de dezembro, média ponderada pelos meses, reajuste do decreto, INPC do ano anterior, ganho real e valor em reais do ano-base."),
     ("ibge_series.json",       "Séries macro (IBGE/IPEADATA)","IPCA e INPC (número-índice mensal + média anual + deflatores) e o salário mínimo mensal. Base para toda correção monetária do estudo."),
     ("mapa_mundi.json",        "Contorno do mapa-múndi",   "Polígonos dos continentes (Natural Earth 110m) já projetados em coordenadas SVG, usados no mapa animado da vitrine de carreiras. Domínio público."),
@@ -44,7 +44,7 @@ SAFE = [
     ("panorama.json",          "Panorama da coorte (anonimizado)","Uma linha por egresso, identificado só por rótulo (A–AX): cargo atual, empregador como categoria (nacional, internacional, setor público, autônomo ou instituição pública de fomento), modalidade de trabalho, anos de carreira e a jornada completa, posição por posição. Mais o salto de cada um, do ponto de partida à renda estimada de hoje. Nome, empresa privada e cidade NÃO estão aqui."),
     ("impacto.json",           "Painel de impacto na carreira","Tudo o que a página de entrada mostra, já calculado: indicadores de impacto, renda estimada por anos de experiência (faixa p25–p75 e mediana), dispersão por trilha e por origem do empregador, fluxo formação→trilha→destino, referência do mercado brasileiro (Código Fonte), empresas por região/setor/porte, gênero e extensão. Agregado — nenhum indivíduo identificável."),
     ("marcos_de_carreira.json","Primeiro emprego por grupo de formação","Do início do curso ao primeiro emprego, por grupo (bolsa, formação sem bolsa, direto ao mercado): curva de Kaplan–Meier com intervalo de 95%, mediana, proporção já empregada na formatura, cobertura (quem tem o curso datado no perfil e por que os demais ficaram de fora) e as ressalvas. Agregado — nenhum indivíduo identificável; grupo pequeno aparece só como contagem."),
-    ("trajetoria.json",        "Trajetória salarial, ano a ano","Tudo o que a página de trajetória mostra, já calculado: a série do coorte em R$, US$ e salários mínimos da época; uma trajetória individual anonimizada contra a mediana do coorte na mesma experiência; a régua internacional; e o recorte por moeda do contracheque, com a corroboração entre edições do survey. Anonimizado — nenhuma pessoa é identificável."),
+    ("trajetoria.json",        "Trajetória salarial, ano a ano","Tudo o que a página de trajetória mostra, já calculado: a série do coorte em R$, US$ e salários mínimos da época; a régua internacional; e o recorte por moeda do contracheque, com a corroboração entre edições do survey. Anonimizado — nenhuma pessoa é identificável."),
     ("so_benchmarks.json",     "Benchmarks internacionais","Medianas salariais em US$/mês por país na faixa de experiência do coorte, mediana global, série por edição do survey e — o mais relevante — respondentes do Brasil separados pela MOEDA do contracheque (R$ x US$)."),
     ("codigofonte_2026.json",  "Benchmark de mercado 2026","Faixas salariais por senioridade (Pesquisa Código Fonte)."),
     ("codigofonte_historico.json","Benchmark histórico",   "Média salarial por senioridade, série histórica."),
@@ -71,10 +71,10 @@ FIELDS = {
    "(% internacional por ano), `empresas` (regiao/modalidade/setor/porte agregados), `genero` "
    "(distribuição agregada), `extensao` (participação SRC/IFES, agregado), `outros_labs` "
    "(labs além do LEDS), `trilha_carreira` (início→meio→atual). Tudo AGREGADO, sem indivíduo.",
- "consolidado.json": "Objeto `{kpi, perfis[], agregado, pv}`. `perfis[]` = coorte anonimizada, cada item: "
-   "`perfil` (rótulo A–AX), `trilha` (Software/Dados/…), `em_tech` (bool), `anos` (anos de carreira), "
-   "`bolsa` (valor mensal da bolsa em anos de bolsa), `med_ini`/`med_atual` (salário estimado inicial/atual, R$2026), "
-   "`cresc` (múltiplo de crescimento). SEM nome/empresa/local.",
+ "consolidado.json": "Objeto `{kpi, agregado, pv, por_ano_sm, ...}`. `agregado` = renda estimada por anos de "
+   "experiência (p25, mediana, p75 e `n`), `pv` = o que o mercado paga hoje na mesma experiência, `por_ano_sm` = "
+   "mediana da coorte por ano civil. As linhas por pessoa (`perfis[]` e `series_por_perfil`) saíram em dez/2026: a "
+   "trajetória de cada rótulo bastava para descobrir a pessoa, e com ela a renda estimada.",
  "salario_minimo.json": "Objeto `{titulo, fonte_*, ano_base_deflator, notas[], por_ano[], sm_por_ano, "
    "deflator_ipca_por_ano}`. Cada item de `por_ano[]`: `ano`, `jan`/`dez` (valores vigentes), "
    "`media_ponderada` (média dos 12 meses — importa nos anos com dois valores, 2020 e 2023), "
@@ -98,8 +98,7 @@ FIELDS = {
    "Fonte: Stack Overflow Developer Survey 2018–2025 (agregado; nenhum microdado é republicado).",
  "vitrine.json": "Objeto com o que a página nomeada publica. `perfis[]`: nome, monograma, "
    "cargo, empresa, `lugar` já legível (\"Vitória, ES\", \"Londres\"), região, trilha, nível e "
-   "a jornada. Tem também `rotulo` (A–AX), que é o que permite cruzar esta página com as "
-   "anonimizadas sem publicar o identificador do cadastro. `empresas[]`: uma por empregador "
+   "a jornada. Não traz o rótulo das páginas anonimizadas, de propósito. `empresas[]`: uma por empregador "
    "distinto, com tamanho, sede e setor quando há dado público verificado, e `contratando` "
    "quando havia vaga aberta na coleta. `mapa`: contorno dos continentes, os lugares com "
    "coordenada e, para cada ano, quantas pessoas estavam em cada um — mais "
@@ -107,8 +106,8 @@ FIELDS = {
    "centro geográfico do país afirmariam o que o dado não diz. Renda por pessoa não existe "
    "neste arquivo: a estimativa vive atrelada a cargo, em renda_por_senioridade.",
  "panorama.json": "Objeto com o que a página de panorama publica. `coorte[]`: uma pessoa por "
-   "entrada, com `rotulo` no lugar do nome — o mesmo rótulo usado nas outras páginas, para que "
-   "\"Egresso C\" seja a mesma pessoa em todas. `empregador_atual` é CATEGORIA, nunca o nome de "
+   "entrada, com `rotulo` no lugar do nome (o mesmo em `analise.json`, e em nenhum "
+   "arquivo com nome ou com renda). `empregador_atual` é CATEGORIA, nunca o nome de "
    "uma empresa privada; instituição pública de fomento aparece pelo nome porque tem centenas "
    "de bolsistas e não identifica ninguém. `modalidade` no lugar da cidade. "
    "`experiencias[]`: cada posição com `de`/`ate` (o `ate` já resolvido para a data de "
@@ -140,9 +139,8 @@ FIELDS = {
    "declarado. Nenhum indivíduo aparece.",
  "trajetoria.json": "Objeto com o que a página de trajetória publica. `serie[]`: por ano, "
    "`med_nominal`, `med_real`, `em_sm` (salários mínimos da época), `usd` (convertido pelo "
-   "câmbio DAQUELE ano) e `n`. `trajetoria[]`: um perfil anonimizado, ano a ano. "
-   "`trajetoria_indicadores`: múltiplo nominal e real, CAGR e tempo para dobrar — o CAGR sai "
-   "do valor REAL, porque em nominal a inflação entra como ganho. `regua[]`: comparação "
+   "câmbio DAQUELE ano) e `n`. Nenhuma trajetória individual. "
+   "`regua[]`: comparação "
    "internacional em US$, com o `papel` de cada barra (pais, brasil, coorte, global, cenario, "
    "referencia). `corroboracao_por_edicao[]`: o mesmo corte medido em edições independentes, "
    "que é como se responde \"o número de 2023 ainda vale?\" sem projetar. "
@@ -317,6 +315,17 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
             "Classifique em egressos_core.dados antes de publicar."
         )
 
+    # O que sai é a PROJEÇÃO pública, não o arquivo interno: nome, rótulo e renda nunca se encontram lá fora. A trava
+    # roda sobre o conjunto inteiro antes da primeira gravação, porque o elo se forma ENTRE arquivos.
+    publicos = {_NOME_POR_ARQUIVO[fn]: projecao_publica.publico(_NOME_POR_ARQUIVO[fn], dados.ler(_NOME_POR_ARQUIVO[fn]))
+                for fn, *_ in SAFE}
+    ordem = dados.ordem_de_anonimizacao()
+    nome_de = {a["id"]: a["nome"] for a in al}
+    elos = projecao_publica.ligacoes(publicos, nomes_na_ordem=[nome_de[i] for i in ordem if i in nome_de],
+                                     rotulos=anonimizacao.rotulos(ordem))
+    if elos:
+        raise RuntimeError(f"ABORT: os dados abertos ligariam nome, rótulo e renda: {elos}. NÃO publicar.")
+
     manifest = []
     for fn, titulo, desc in SAFE:
         nome = _NOME_POR_ARQUIVO[fn]
@@ -332,11 +341,14 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
                     f"ABORT: {fn} é a vitrine NOMEADA e ganhou campo de renda: {com_renda}. "
                     "Renda por pessoa é estimativa que a metodologia não mede no indivíduo — ela "
                     "vai em renda_por_senioridade.json, atrelada ao cargo. NÃO publicar.")
-        shutil.copy2(src, DADOS_OUT/fn)
-        d = dados.ler(nome)
+        d = publicos[nome]
+        if nome in projecao_publica.PROJETADOS:
+            io.dump_json(DADOS_OUT/fn, d, dados.CATALOGO[nome].formato)
+        else:
+            shutil.copy2(src, DADOS_OUT/fn)
         n = len(d) if isinstance(d, (list, dict)) else 0
         manifest.append({"file": fn, "titulo": titulo, "desc": desc,
-                         "kb": round(os.path.getsize(src)/1024, 1),
+                         "kb": round(os.path.getsize(DADOS_OUT/fn)/1024, 1),
                          "itens": n, "tipo": "lista" if isinstance(d, list) else "objeto",
                          "campos": FIELDS.get(fn, desc), "schema": schema_str(d)})
 
@@ -427,8 +439,8 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     L.append("# Egressos de TI — IFES Campus Serra · Dados abertos\n")
     L.append("> Estudo longitudinal de carreira dos egressos de TI do IFES Campus Serra (coorte de 50, "
              "modelo salarial de 49). Reúne trajetória profissional, renda estimada vs. mercado, e o papel "
-             "de ensino/pesquisa/extensão. Todos os dados aqui são **agregados ou anonimizados** (coorte A–AX); "
-             "dados de empresa são **informação pública** (LinkedIn/registros). Nenhum dado pessoal identificável.\n")
+             "de ensino/pesquisa/extensão. Todos os dados aqui são **agregados, por rótulo (coorte A–AX) ou perfis públicos nomeados**; "
+             "dados de empresa são **informação pública** (LinkedIn/registros). Nenhum arquivo liga renda a uma pessoa ou a um rótulo.\n")
     if _terceiros:
         L.append("Licença de dado de terceiro: alguns datasets são derivados de fontes externas com "
                  "licença própria, que continua valendo para quem baixar daqui. Cada arquivo traz a "
@@ -472,8 +484,8 @@ def executar(*, hoje: Competencia) -> list[dict]:   # noqa: ARG001
     for c in code_manifest:
         L.append(f"- [{c['file']}](pipeline/{c['file']}) — {CODE_DESC.get(c['file'],'script do pipeline')}")
     L.append("\n## Privacidade\n")
-    L.append("- Publicado: coorte anonimizada (A–AX) + dados públicos de empresa + código.")
-    L.append("- NUNCA publicado: nomes/empresa/local por pessoa, mapas id→atributo (gênero, extensão, pesquisa).")
+    L.append("- Publicado: coorte por rótulo (A–AX), sem renda; perfis nomeados de nível LinkedIn, sem rótulo e sem renda; dados públicos de empresa; código.")
+    L.append("- NUNCA publicado: renda por pessoa ou por rótulo, ligação entre rótulo e nome, mapas id→atributo (gênero, extensão, pesquisa).")
     L.append("- O portão de publicação (`egressos_site.portao`, cláusula P2) varre a saída inteira\n  contra o cadastro e bloqueia se qualquer nome real vazar.")
     (PUB/"llms.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
 

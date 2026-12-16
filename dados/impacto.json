@@ -212,27 +212,6 @@
    "hi": 36658,
    "med": 21593,
    "n": 3
-  },
-  {
-   "exp": 15,
-   "lo": 12071,
-   "hi": 35677,
-   "med": 21574,
-   "n": 2
-  },
-  {
-   "exp": 16,
-   "lo": 13274,
-   "hi": 32302,
-   "med": 22566,
-   "n": 1
-  },
-  {
-   "exp": 17,
-   "lo": 12730,
-   "hi": 31605,
-   "med": 18875,
-   "n": 1
   }
  ],
  "por_experiencia_hoje": [
@@ -295,18 +274,6 @@
   {
    "exp": 14,
    "med": 20104
-  },
-  {
-   "exp": 15,
-   "med": 20192
-  },
-  {
-   "exp": 16,
-   "med": 20104
-  },
-  {
-   "exp": 17,
-   "med": 18875
   }
  ],
  "o_que_sao_as_duas_linhas": "A trajetória REAL é o que o coorte ganhou em cada época, corrigido para hoje. A linha `a valores de hoje` é o que o mercado de agora paga por aquela experiência. No início elas se afastam — bolsa contra salário de iniciante — e convergem conforme o grupo entra no mercado.",

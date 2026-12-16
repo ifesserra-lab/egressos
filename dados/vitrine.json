@@ -14,7 +14,6 @@
  },
  "perfis": [
   {
-   "rotulo": "EA",
    "nome": "Leonardo Camilo Ribeiro",
    "monograma": "LR",
    "tom": 172,
@@ -105,7 +104,6 @@
    "inicio_carreira": "2017-10"
   },
   {
-   "rotulo": "AH",
    "nome": "Cristian da Silva Anterio",
    "monograma": "CA",
    "tom": 28,
@@ -248,7 +246,6 @@
    "inicio_carreira": "2016-01"
   },
   {
-   "rotulo": "J",
    "nome": "Gustavo Matozinho Lima",
    "monograma": "GL",
    "tom": 285,
@@ -382,7 +379,6 @@
    "inicio_carreira": "2016-11"
   },
   {
-   "rotulo": "BH",
    "nome": "Harã Heique dos Santos",
    "monograma": "HS",
    "tom": 255,
@@ -499,7 +495,6 @@
    "inicio_carreira": "2018-05"
   },
   {
-   "rotulo": "DU",
    "nome": "Kaio Rodrigues",
    "monograma": "KR",
    "tom": 190,
@@ -590,7 +585,6 @@
    "inicio_carreira": "2020-03"
   },
   {
-   "rotulo": "A",
    "nome": "Matheus Barbosa",
    "monograma": "MB",
    "tom": 28,
@@ -760,7 +754,6 @@
    "inicio_carreira": "2018-04"
   },
   {
-   "rotulo": "AF",
    "nome": "Pedro Mathias Nakibar",
    "monograma": "PN",
    "tom": 172,
@@ -916,7 +909,6 @@
    "inicio_carreira": "2014-08"
   },
   {
-   "rotulo": "EW",
    "nome": "Rodolfo Santos Gomes",
    "monograma": "RG",
    "tom": 340,
@@ -1033,7 +1025,6 @@
    "inicio_carreira": "2018-10"
   },
   {
-   "rotulo": "F",
    "nome": "André Spadetto Leão",
    "monograma": "AL",
    "tom": 28,
@@ -1168,7 +1159,6 @@
    "inicio_carreira": "2012-06"
   },
   {
-   "rotulo": "AK",
    "nome": "Breno Sampaio Grillo",
    "monograma": "BG",
    "tom": 28,
@@ -1272,7 +1262,6 @@
    "inicio_carreira": "2015-08"
   },
   {
-   "rotulo": "FK",
    "nome": "Yago Henrique Zanon Trarbach",
    "monograma": "YT",
    "tom": 42,
@@ -1363,7 +1352,6 @@
    "inicio_carreira": "2016-08"
   },
   {
-   "rotulo": "AL",
    "nome": "Caio Abelar Kinupp Monteiro",
    "monograma": "CM",
    "tom": 255,
@@ -1480,7 +1468,6 @@
    "inicio_carreira": "2018-02"
   },
   {
-   "rotulo": "Z",
    "nome": "Cassiano Kunsch das Neves",
    "monograma": "CN",
    "tom": 220,
@@ -1584,7 +1571,6 @@
    "inicio_carreira": "2016-08"
   },
   {
-   "rotulo": "U",
    "nome": "Lucas Coutinho de Oliveira",
    "monograma": "LO",
    "tom": 130,
@@ -1688,7 +1674,6 @@
    "inicio_carreira": "2009-05"
   },
   {
-   "rotulo": "AQ",
    "nome": "Ana Carolina Cebin Pereira",
    "monograma": "AP",
    "tom": 42,
@@ -1766,7 +1751,6 @@
    "inicio_carreira": "2021-11"
   },
   {
-   "rotulo": "AN",
    "nome": "Dérick Hogan Pimenta",
    "monograma": "DP",
    "tom": 205,
@@ -1844,7 +1828,6 @@
    "inicio_carreira": "2015-07"
   },
   {
-   "rotulo": "AC",
    "nome": "Diego Pasti",
    "monograma": "DP",
    "tom": 205,
@@ -1987,7 +1970,6 @@
    "inicio_carreira": "2012-01"
   },
   {
-   "rotulo": "AD",
    "nome": "Edvaldo Cordeiro Mantovanell",
    "monograma": "EM",
    "tom": 28,
@@ -2117,7 +2099,6 @@
    "inicio_carreira": "2015-12"
   },
   {
-   "rotulo": "CZ",
    "nome": "Felipe Negrelli",
    "monograma": "FN",
    "tom": 255,
@@ -2228,7 +2209,6 @@
    "inicio_carreira": "2006-05"
   },
   {
-   "rotulo": "M",
    "nome": "Gabriel Luiz Magnago Bianchi",
    "monograma": "GB",
    "tom": 340,
@@ -2345,7 +2325,6 @@
    "inicio_carreira": "2016-10"
   },
   {
-   "rotulo": "DA",
    "nome": "Gabriel Viggiano Fonseca",
    "monograma": "GF",
    "tom": 130,
@@ -2475,7 +2454,6 @@
    "inicio_carreira": "2019-04"
   },
   {
-   "rotulo": "B",
    "nome": "Gary M. Silva",
    "monograma": "GS",
    "tom": 28,
@@ -2647,7 +2625,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "O",
    "nome": "Geann Valfré Marozzi",
    "monograma": "GM",
    "tom": 255,
@@ -2790,7 +2767,6 @@
    "inicio_carreira": "2012-01"
   },
   {
-   "rotulo": "AW",
    "nome": "Icaro Gandine Fialho Weiler",
    "monograma": "IW",
    "tom": 172,
@@ -2920,7 +2896,6 @@
    "inicio_carreira": "2019-10"
   },
   {
-   "rotulo": "DK",
    "nome": "Ítalo Lourenço",
    "monograma": "ÍL",
    "tom": 220,
@@ -3063,7 +3038,6 @@
    "inicio_carreira": "2016-04"
   },
   {
-   "rotulo": "AA",
    "nome": "Jennifer Camile Gomes Duarte",
    "monograma": "JD",
    "tom": 190,
@@ -3128,7 +3102,6 @@
    "inicio_carreira": "2017-01"
   },
   {
-   "rotulo": "DO",
    "nome": "Jhonata Demuner",
    "monograma": "JD",
    "tom": 130,
@@ -3207,7 +3180,6 @@
    "inicio_carreira": "2023-10"
   },
   {
-   "rotulo": "BL",
    "nome": "João Marcos Pimentel",
    "monograma": "JP",
    "tom": 270,
@@ -3259,7 +3231,6 @@
    "inicio_carreira": "2024-04"
   },
   {
-   "rotulo": "T",
    "nome": "João Paulo Martins Miranda",
    "monograma": "JM",
    "tom": 158,
@@ -3389,7 +3360,6 @@
    "inicio_carreira": "2009-04"
   },
   {
-   "rotulo": "H",
    "nome": "Joel Will Belmiro",
    "monograma": "JB",
    "tom": 220,
@@ -3495,7 +3465,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "AT",
    "nome": "Kleber André",
    "monograma": "KA",
    "tom": 255,
@@ -3586,7 +3555,6 @@
    "inicio_carreira": "2019-01"
   },
   {
-   "rotulo": "AM",
    "nome": "Lucas Gomes Flegler",
    "monograma": "LF",
    "tom": 220,
@@ -3690,7 +3658,6 @@
    "inicio_carreira": "2017-01"
   },
   {
-   "rotulo": "EJ",
    "nome": "Luiz Antonio Roque Guzzo",
    "monograma": "LG",
    "tom": 205,
@@ -3807,7 +3774,6 @@
    "inicio_carreira": "2018-01"
   },
   {
-   "rotulo": "BV",
    "nome": "Marcela Starling",
    "monograma": "MS",
    "tom": 205,
@@ -3872,7 +3838,6 @@
    "inicio_carreira": "2022-02"
   },
   {
-   "rotulo": "V",
    "nome": "Marcos Aurélio Melo Dias",
    "monograma": "MD",
    "tom": 42,
@@ -4002,7 +3967,6 @@
    "inicio_carreira": "2013-01"
   },
   {
-   "rotulo": "K",
    "nome": "Maria Luiza Mantovanelli",
    "monograma": "MM",
    "tom": 172,
@@ -4138,7 +4102,6 @@
    "inicio_carreira": "2015-10"
   },
   {
-   "rotulo": "AP",
    "nome": "Mateus Garcia",
    "monograma": "MG",
    "tom": 42,
@@ -4307,7 +4270,6 @@
    "inicio_carreira": "2001-01"
   },
   {
-   "rotulo": "CB",
    "nome": "Matheus X. Melotti",
    "monograma": "MM",
    "tom": 255,
@@ -4411,7 +4373,6 @@
    "inicio_carreira": "2020-07"
   },
   {
-   "rotulo": "CD",
    "nome": "Michelle Borges Botelho",
    "monograma": "MB",
    "tom": 42,
@@ -4528,7 +4489,6 @@
    "inicio_carreira": "2016-09"
   },
   {
-   "rotulo": "FN",
    "nome": "Miguel Malini",
    "monograma": "MM",
    "tom": 130,
@@ -4645,7 +4605,6 @@
    "inicio_carreira": "2022-11"
   },
   {
-   "rotulo": "EM",
    "nome": "Morgana Vettorazzi",
    "monograma": "MV",
    "tom": 255,
@@ -4736,7 +4695,6 @@
    "inicio_carreira": "2019-01"
   },
   {
-   "rotulo": "AX",
    "nome": "Paulo Ricardo Viana Ferreira",
    "monograma": "PF",
    "tom": 270,
@@ -4879,7 +4837,6 @@
    "inicio_carreira": "2011-01"
   },
   {
-   "rotulo": "EQ",
    "nome": "Pedro Henrique Moura Araujo",
    "monograma": "PA",
    "tom": 205,
@@ -5061,7 +5018,6 @@
    "inicio_carreira": "2018-05"
   },
   {
-   "rotulo": "CF",
    "nome": "Pedro Paulo Silva",
    "monograma": "PS",
    "tom": 220,
@@ -5152,7 +5108,6 @@
    "inicio_carreira": "2019-06"
   },
   {
-   "rotulo": "E",
    "nome": "Renan Costa Nascimento",
    "monograma": "RN",
    "tom": 130,
@@ -5320,7 +5275,6 @@
    "inicio_carreira": "2012-03"
   },
   {
-   "rotulo": "EU",
    "nome": "Ricardo Sabaini",
    "monograma": "RS",
    "tom": 205,
@@ -5437,7 +5391,6 @@
    "inicio_carreira": "2016-08"
   },
   {
-   "rotulo": "P",
    "nome": "Rodrigo Soares Maia",
    "monograma": "RM",
    "tom": 130,
@@ -5528,7 +5481,6 @@
    "inicio_carreira": "2007-05"
   },
   {
-   "rotulo": "FD",
    "nome": "Thales Carreta Vescovi",
    "monograma": "TV",
    "tom": 220,
@@ -5658,7 +5610,6 @@
    "inicio_carreira": "2016-09"
   },
   {
-   "rotulo": "FG",
    "nome": "Thiago Pereira",
    "monograma": "TP",
    "tom": 42,
@@ -5736,7 +5687,6 @@
    "inicio_carreira": "2013-01"
   },
   {
-   "rotulo": "FH",
    "nome": "Vinicius Caetano",
    "monograma": "VC",
    "tom": 130,
@@ -5827,7 +5777,6 @@
    "inicio_carreira": "2022-02"
   },
   {
-   "rotulo": "CU",
    "nome": "Vinícius Louzada Jacobsem",
    "monograma": "VJ",
    "tom": 220,
@@ -5931,7 +5880,6 @@
    "inicio_carreira": "2008-12"
   },
   {
-   "rotulo": "CW",
    "nome": "Alex Rossoni",
    "monograma": "AR",
    "tom": 130,
@@ -6009,7 +5957,6 @@
    "inicio_carreira": "2020-01"
   },
   {
-   "rotulo": "AB",
    "nome": "Ana Rúbia Ramos Vicente",
    "monograma": "AV",
    "tom": 270,
@@ -6126,7 +6073,6 @@
    "inicio_carreira": "2018-09"
   },
   {
-   "rotulo": "Q",
    "nome": "André Aguiar",
    "monograma": "AA",
    "tom": 28,
@@ -6217,7 +6163,6 @@
    "inicio_carreira": "2015-01"
   },
   {
-   "rotulo": "AV",
    "nome": "Andreângelo da Paixão Patuzzo",
    "monograma": "AP",
    "tom": 130,
@@ -6399,7 +6344,6 @@
    "inicio_carreira": "2008-12"
   },
   {
-   "rotulo": "X",
    "nome": "Anne Caroline Silva",
    "monograma": "AS",
    "tom": 220,
@@ -6542,7 +6486,6 @@
    "inicio_carreira": "2012-10"
   },
   {
-   "rotulo": "AG",
    "nome": "Antônio Henrique Steinkopf Nascimento",
    "monograma": "AN",
    "tom": 270,
@@ -6594,7 +6537,6 @@
    "inicio_carreira": "2015-10"
   },
   {
-   "rotulo": "AY",
    "nome": "Arthur Cremasco Amaral",
    "monograma": "AA",
    "tom": 28,
@@ -6646,7 +6588,6 @@
    "inicio_carreira": "2023-03"
   },
   {
-   "rotulo": "Y",
    "nome": "Brendon Mauro",
    "monograma": "BM",
    "tom": 158,
@@ -6763,7 +6704,6 @@
    "inicio_carreira": "2017-04"
   },
   {
-   "rotulo": "CX",
    "nome": "Camila Fornaciari Volponi",
    "monograma": "CV",
    "tom": 42,
@@ -6841,7 +6781,6 @@
    "inicio_carreira": "2017-10"
   },
   {
-   "rotulo": "AZ",
    "nome": "Daniel Fieni Pereira",
    "monograma": "DP",
    "tom": 158,
@@ -6919,7 +6858,6 @@
    "inicio_carreira": "2023-03"
   },
   {
-   "rotulo": "AI",
    "nome": "Danilo de Oliveira",
    "monograma": "DO",
    "tom": 130,
@@ -7023,7 +6961,6 @@
    "inicio_carreira": "2015-10"
   },
   {
-   "rotulo": "AR",
    "nome": "David Pantaleão Vilaça",
    "monograma": "DV",
    "tom": 285,
@@ -7140,7 +7077,6 @@
    "inicio_carreira": "2015-02"
   },
   {
-   "rotulo": "CY",
    "nome": "Erick Loyola",
    "monograma": "EL",
    "tom": 340,
@@ -7205,7 +7141,6 @@
    "inicio_carreira": "2023-08"
   },
   {
-   "rotulo": "BB",
    "nome": "Filipe Moura",
    "monograma": "FM",
    "tom": 205,
@@ -7322,7 +7257,6 @@
    "inicio_carreira": "2022-11"
   },
   {
-   "rotulo": "BC",
    "nome": "Filipe Suhett",
    "monograma": "FS",
    "tom": 340,
@@ -7400,7 +7334,6 @@
    "inicio_carreira": "2023-06"
   },
   {
-   "rotulo": "L",
    "nome": "Gabriel Inácio Barboza",
    "monograma": "GB",
    "tom": 270,
@@ -7478,7 +7411,6 @@
    "inicio_carreira": "2016-02"
   },
   {
-   "rotulo": "N",
    "nome": "Gabriel Martins Miranda",
    "monograma": "GM",
    "tom": 270,
@@ -7608,7 +7540,6 @@
    "inicio_carreira": "2012-04"
   },
   {
-   "rotulo": "DB",
    "nome": "Gabriela Piffer Marinato",
    "monograma": "GM",
    "tom": 270,
@@ -7738,7 +7669,6 @@
    "inicio_carreira": "2021-07"
   },
   {
-   "rotulo": "DC",
    "nome": "Gabrielle Azevedo Duda",
    "monograma": "GD",
    "tom": 28,
@@ -7868,7 +7798,6 @@
    "inicio_carreira": "2017-01"
   },
   {
-   "rotulo": "DD",
    "nome": "George Matheus",
    "monograma": "GM",
    "tom": 340,
@@ -7959,7 +7888,6 @@
    "inicio_carreira": "2016-03"
   },
   {
-   "rotulo": "BD",
    "nome": "Giovanna Scalfoni Sales",
    "monograma": "GS",
    "tom": 190,
@@ -8024,7 +7952,6 @@
    "inicio_carreira": "2026-01"
   },
   {
-   "rotulo": "DE",
    "nome": "Giseli Siqueira",
    "monograma": "GS",
    "tom": 220,
@@ -8128,7 +8055,6 @@
    "inicio_carreira": "2016-01"
   },
   {
-   "rotulo": "DF",
    "nome": "Gislaine Jéssica",
    "monograma": "GJ",
    "tom": 340,
@@ -8319,7 +8245,6 @@
    "inicio_carreira": "2013-03"
   },
   {
-   "rotulo": "R",
    "nome": "Guilherme Dutra do Souto Gatti",
    "monograma": "GG",
    "tom": 158,
@@ -8475,7 +8400,6 @@
    "inicio_carreira": "2012-06"
   },
   {
-   "rotulo": "BF",
    "nome": "Gustavo Gomes Dias",
    "monograma": "GD",
    "tom": 255,
@@ -8553,7 +8477,6 @@
    "inicio_carreira": "2021-10"
   },
   {
-   "rotulo": "BG",
    "nome": "Hanna Letícia Santos",
    "monograma": "HS",
    "tom": 285,
@@ -8631,7 +8554,6 @@
    "inicio_carreira": "2021-04"
   },
   {
-   "rotulo": "D",
    "nome": "Helen França Medeiros",
    "monograma": "HM",
    "tom": 285,
@@ -8776,7 +8698,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "DG",
    "nome": "Hellesandro Gonzaga de",
    "monograma": "HG",
    "tom": 255,
@@ -8867,7 +8788,6 @@
    "inicio_carreira": "2018-06"
   },
   {
-   "rotulo": "DH",
    "nome": "Henrique Santana",
    "monograma": "HS",
    "tom": 172,
@@ -9023,7 +8943,6 @@
    "inicio_carreira": "2014-07"
   },
   {
-   "rotulo": "I",
    "nome": "Icaro Duarte Gavazza Lima",
    "monograma": "IL",
    "tom": 270,
@@ -9130,7 +9049,6 @@
    "inicio_carreira": "2018-01"
   },
   {
-   "rotulo": "DI",
    "nome": "Igor Santos",
    "monograma": "IS",
    "tom": 205,
@@ -9234,7 +9152,6 @@
    "inicio_carreira": "2015-01"
   },
   {
-   "rotulo": "BI",
    "nome": "Irene Silva",
    "monograma": "IS",
    "tom": 220,
@@ -9325,7 +9242,6 @@
    "inicio_carreira": "2019-07"
   },
   {
-   "rotulo": "BA",
    "nome": "Isabella Santos",
    "monograma": "IS",
    "tom": 172,
@@ -9403,7 +9319,6 @@
    "inicio_carreira": "2023-04"
   },
   {
-   "rotulo": "S",
    "nome": "Ivana Amorim Julião",
    "monograma": "IJ",
    "tom": 158,
@@ -9520,7 +9435,6 @@
    "inicio_carreira": "2013-01"
   },
   {
-   "rotulo": "DL",
    "nome": "Jackson Willian Silva Agostinho",
    "monograma": "JA",
    "tom": 270,
@@ -9598,7 +9512,6 @@
    "inicio_carreira": "2015-12"
   },
   {
-   "rotulo": "DM",
    "nome": "Jadson P.",
    "monograma": "JP",
    "tom": 255,
@@ -9676,7 +9589,6 @@
    "inicio_carreira": "2022-02"
   },
   {
-   "rotulo": "BJ",
    "nome": "Jardielma Q.",
    "monograma": "JQ",
    "tom": 340,
@@ -9832,7 +9744,6 @@
    "inicio_carreira": "2014-12"
   },
   {
-   "rotulo": "DN",
    "nome": "Jessica Duque",
    "monograma": "JD",
    "tom": 42,
@@ -9936,7 +9847,6 @@
    "inicio_carreira": "2023-08"
   },
   {
-   "rotulo": "DQ",
    "nome": "João Augusto Casagrande da",
    "monograma": "JC",
    "tom": 255,
@@ -10014,7 +9924,6 @@
    "inicio_carreira": "2018-12"
   },
   {
-   "rotulo": "DR",
    "nome": "João Pedro Garcia Pereira",
    "monograma": "JP",
    "tom": 340,
@@ -10143,7 +10052,6 @@
    "inicio_carreira": "2021-03"
   },
   {
-   "rotulo": "BM",
    "nome": "João Pedro Spinassé Viana",
    "monograma": "JV",
    "tom": 270,
@@ -10208,7 +10116,6 @@
    "inicio_carreira": "2023-11"
   },
   {
-   "rotulo": "DP",
    "nome": "João Victor Lopes",
    "monograma": "JL",
    "tom": 255,
@@ -10260,7 +10167,6 @@
    "inicio_carreira": "2022-01"
   },
   {
-   "rotulo": "DS",
    "nome": "João Vitor Maciel Vianna",
    "monograma": "JV",
    "tom": 285,
@@ -10364,7 +10270,6 @@
    "inicio_carreira": "2021-08"
   },
   {
-   "rotulo": "DT",
    "nome": "Julia Campos",
    "monograma": "JC",
    "tom": 220,
@@ -10455,7 +10360,6 @@
    "inicio_carreira": "2018-12"
   },
   {
-   "rotulo": "BN",
    "nome": "Juliano A.",
    "monograma": "JA",
    "tom": 205,
@@ -10520,7 +10424,6 @@
    "inicio_carreira": "2021-03"
   },
   {
-   "rotulo": "DV",
    "nome": "Kelvin Lehrback",
    "monograma": "KL",
    "tom": 255,
@@ -10611,7 +10514,6 @@
    "inicio_carreira": "2018-09"
   },
   {
-   "rotulo": "DW",
    "nome": "Landerson Morais Alexandre",
    "monograma": "LA",
    "tom": 255,
@@ -10715,7 +10617,6 @@
    "inicio_carreira": "2017-12"
   },
   {
-   "rotulo": "DX",
    "nome": "Lara Aguilar",
    "monograma": "LA",
    "tom": 205,
@@ -10793,7 +10694,6 @@
    "inicio_carreira": "2022-05"
   },
   {
-   "rotulo": "DY",
    "nome": "Larissa Motta",
    "monograma": "LM",
    "tom": 42,
@@ -10884,7 +10784,6 @@
    "inicio_carreira": "2018-07"
   },
   {
-   "rotulo": "DZ",
    "nome": "Lavinia Corteletti",
    "monograma": "LC",
    "tom": 285,
@@ -10988,7 +10887,6 @@
    "inicio_carreira": "2019-10"
   },
   {
-   "rotulo": "EC",
    "nome": "Levi Tonon",
    "monograma": "LT",
    "tom": 270,
@@ -11092,7 +10990,6 @@
    "inicio_carreira": "2021-11"
   },
   {
-   "rotulo": "EE",
    "nome": "Luara Hombre",
    "monograma": "LH",
    "tom": 42,
@@ -11157,7 +11054,6 @@
    "inicio_carreira": "2020-12"
   },
   {
-   "rotulo": "BO",
    "nome": "Lucas Bruno Alves",
    "monograma": "LA",
    "tom": 130,
@@ -11235,7 +11131,6 @@
    "inicio_carreira": "2019-07"
   },
   {
-   "rotulo": "C",
    "nome": "Lucas Caetano Possatti",
    "monograma": "LP",
    "tom": 190,
@@ -11345,7 +11240,6 @@
    "inicio_carreira": "2013-05"
   },
   {
-   "rotulo": "BP",
    "nome": "Lucas Codeco",
    "monograma": "LC",
    "tom": 172,
@@ -11410,7 +11304,6 @@
    "inicio_carreira": "2022-09"
   },
   {
-   "rotulo": "EF",
    "nome": "Lucas Manço",
    "monograma": "LM",
    "tom": 270,
@@ -11514,7 +11407,6 @@
    "inicio_carreira": "2018-11"
   },
   {
-   "rotulo": "EG",
    "nome": "Lucas Velten",
    "monograma": "LV",
    "tom": 220,
@@ -11566,7 +11458,6 @@
    "inicio_carreira": "2018-10"
   },
   {
-   "rotulo": "BS",
    "nome": "Luiz Sampaio Horta",
    "monograma": "LH",
    "tom": 220,
@@ -11618,7 +11509,6 @@
    "inicio_carreira": "2023-11"
   },
   {
-   "rotulo": "EI",
    "nome": "Luiza Alencar",
    "monograma": "LA",
    "tom": 205,
@@ -11723,7 +11613,6 @@
    "inicio_carreira": "2022-05"
   },
   {
-   "rotulo": "AE",
    "nome": "Magno Macedo de Oliveira",
    "monograma": "MO",
    "tom": 28,
@@ -11879,7 +11768,6 @@
    "inicio_carreira": "2011-02"
   },
   {
-   "rotulo": "BU",
    "nome": "Manuely Meireles Lemos",
    "monograma": "ML",
    "tom": 285,
@@ -11944,7 +11832,6 @@
    "inicio_carreira": "2025-09"
   },
   {
-   "rotulo": "AO",
    "nome": "Marcos Antonio Carneiro de Paula",
    "monograma": "MP",
    "tom": 158,
@@ -12035,7 +11922,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "BX",
    "nome": "Marcos Santos",
    "monograma": "MS",
    "tom": 205,
@@ -12087,7 +11973,6 @@
    "inicio_carreira": "2023-09"
   },
   {
-   "rotulo": "EK",
    "nome": "Maressa Silva",
    "monograma": "MS",
    "tom": 205,
@@ -12191,7 +12076,6 @@
    "inicio_carreira": "2020-04"
   },
   {
-   "rotulo": "BT",
    "nome": "Maria Mattos",
    "monograma": "MM",
    "tom": 340,
@@ -12295,7 +12179,6 @@
    "inicio_carreira": "2023-05"
   },
   {
-   "rotulo": "AJ",
    "nome": "Marlon Woelffel Candoti",
    "monograma": "MC",
    "tom": 255,
@@ -12412,7 +12295,6 @@
    "inicio_carreira": "2014-09"
   },
   {
-   "rotulo": "BY",
    "nome": "Mateus Lannes Cunha",
    "monograma": "MC",
    "tom": 172,
@@ -12503,7 +12385,6 @@
    "inicio_carreira": "2023-11"
   },
   {
-   "rotulo": "BZ",
    "nome": "Mateus Schineider",
    "monograma": "MS",
    "tom": 255,
@@ -12555,7 +12436,6 @@
    "inicio_carreira": "2021-08"
   },
   {
-   "rotulo": "FM",
    "nome": "Matheus Aguiar",
    "monograma": "MA",
    "tom": 220,
@@ -12659,7 +12539,6 @@
    "inicio_carreira": "2021-06"
   },
   {
-   "rotulo": "CA",
    "nome": "Matheus Costa",
    "monograma": "MC",
    "tom": 205,
@@ -12763,7 +12642,6 @@
    "inicio_carreira": "2018-11"
   },
   {
-   "rotulo": "EL",
    "nome": "Matheus Oliveira",
    "monograma": "MO",
    "tom": 190,
@@ -12841,7 +12719,6 @@
    "inicio_carreira": "2020-02"
   },
   {
-   "rotulo": "CC",
    "nome": "Mayke Willans",
    "monograma": "MW",
    "tom": 130,
@@ -12919,7 +12796,6 @@
    "inicio_carreira": "2021-01"
   },
   {
-   "rotulo": "EN",
    "nome": "Natan Paschoal Cypriano",
    "monograma": "NC",
    "tom": 42,
@@ -12984,7 +12860,6 @@
    "inicio_carreira": "2019-11"
   },
   {
-   "rotulo": "EP",
    "nome": "Pedro Henrique Elias Da Cruz",
    "monograma": "PC",
    "tom": 158,
@@ -13075,7 +12950,6 @@
    "inicio_carreira": "2011-08"
   },
   {
-   "rotulo": "CG",
    "nome": "Perseu Oliveira",
    "monograma": "PO",
    "tom": 285,
@@ -13166,7 +13040,6 @@
    "inicio_carreira": "2024-09"
   },
   {
-   "rotulo": "W",
    "nome": "Phillipe Alcantara Fonseca Lopes",
    "monograma": "PL",
    "tom": 340,
@@ -13244,7 +13117,6 @@
    "inicio_carreira": "2016-09"
   },
   {
-   "rotulo": "AU",
    "nome": "Rafael Afonso dos Anjos",
    "monograma": "RA",
    "tom": 158,
@@ -13335,7 +13207,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "ER",
    "nome": "Rafael Barros Leão Borges",
    "monograma": "RB",
    "tom": 172,
@@ -13401,7 +13272,6 @@
    "inicio_carreira": "2024-04"
   },
   {
-   "rotulo": "CH",
    "nome": "Rafael Gusmão",
    "monograma": "RG",
    "tom": 130,
@@ -13466,7 +13336,6 @@
    "inicio_carreira": "2021-01"
   },
   {
-   "rotulo": "ES",
    "nome": "Rafael Xavier Braga",
    "monograma": "RB",
    "tom": 285,
@@ -13570,7 +13439,6 @@
    "inicio_carreira": "2021-06"
   },
   {
-   "rotulo": "ET",
    "nome": "Rafaela Pessin",
    "monograma": "RP",
    "tom": 340,
@@ -13661,7 +13529,6 @@
    "inicio_carreira": "2015-02"
   },
   {
-   "rotulo": "AS",
    "nome": "Renato de Sant'Anna Lopes",
    "monograma": "RL",
    "tom": 340,
@@ -13765,7 +13632,6 @@
    "inicio_carreira": "2014-02"
   },
   {
-   "rotulo": "CI",
    "nome": "Renato Ferreira",
    "monograma": "RF",
    "tom": 255,
@@ -13869,7 +13735,6 @@
    "inicio_carreira": "2021-02"
   },
   {
-   "rotulo": "CJ",
    "nome": "Renato Peres",
    "monograma": "RP",
    "tom": 158,
@@ -13947,7 +13812,6 @@
    "inicio_carreira": "2019-12"
   },
   {
-   "rotulo": "CK",
    "nome": "Renzo Avance",
    "monograma": "RA",
    "tom": 220,
@@ -13999,7 +13863,6 @@
    "inicio_carreira": "2023-02"
   },
   {
-   "rotulo": "CL",
    "nome": "Ricardo Rocha Ribeiro",
    "monograma": "RR",
    "tom": 130,
@@ -14103,7 +13966,6 @@
    "inicio_carreira": "2021-02"
   },
   {
-   "rotulo": "CM",
    "nome": "richard nunes",
    "monograma": "RN",
    "tom": 220,
@@ -14194,7 +14056,6 @@
    "inicio_carreira": "2022-07"
   },
   {
-   "rotulo": "EV",
    "nome": "Rodolfo Luiz de Oliveira",
    "monograma": "RO",
    "tom": 28,
@@ -14233,7 +14094,6 @@
    "inicio_carreira": "2023-11"
   },
   {
-   "rotulo": "CN",
    "nome": "Rodrigo Couto",
    "monograma": "RC",
    "tom": 270,
@@ -14272,7 +14132,6 @@
    "inicio_carreira": "2022-04"
   },
   {
-   "rotulo": "EX",
    "nome": "Rodrigo Raider",
    "monograma": "RR",
    "tom": 28,
@@ -14337,7 +14196,6 @@
    "inicio_carreira": "2021-11"
   },
   {
-   "rotulo": "EY",
    "nome": "Ruan Rody",
    "monograma": "RR",
    "tom": 190,
@@ -14402,7 +14260,6 @@
    "inicio_carreira": "2022-11"
   },
   {
-   "rotulo": "CO",
    "nome": "Rubens do Nascimento Corrêa",
    "monograma": "RC",
    "tom": 220,
@@ -14467,7 +14324,6 @@
    "inicio_carreira": "2023-03"
   },
   {
-   "rotulo": "CP",
    "nome": "Samuel Ferreira",
    "monograma": "SF",
    "tom": 255,
@@ -14545,7 +14401,6 @@
    "inicio_carreira": "2024-03"
   },
   {
-   "rotulo": "EZ",
    "nome": "Serenna Ferrari",
    "monograma": "SF",
    "tom": 172,
@@ -14636,7 +14491,6 @@
    "inicio_carreira": "2018-08"
   },
   {
-   "rotulo": "FA",
    "nome": "Sofia de Alcantara Silva",
    "monograma": "SS",
    "tom": 28,
@@ -14740,7 +14594,6 @@
    "inicio_carreira": "2024-11"
   },
   {
-   "rotulo": "FB",
    "nome": "Suzana Leal",
    "monograma": "SL",
    "tom": 220,
@@ -14792,7 +14645,6 @@
    "inicio_carreira": "2015-01"
   },
   {
-   "rotulo": "FC",
    "nome": "Tadeu Junior",
    "monograma": "TJ",
    "tom": 340,
@@ -14896,7 +14748,6 @@
    "inicio_carreira": "2017-02"
   },
   {
-   "rotulo": "G",
    "nome": "Tarcisio Rangel",
    "monograma": "TR",
    "tom": 28,
@@ -15080,7 +14931,6 @@
    "inicio_carreira": "2017-08"
   },
   {
-   "rotulo": "FO",
    "nome": "Thalles Vargas Ribeiro Lopes",
    "monograma": "TL",
    "tom": 340,
@@ -15119,7 +14969,6 @@
    "inicio_carreira": "2018-11"
   },
   {
-   "rotulo": "CQ",
    "nome": "Thiago Corrêa dos Santos",
    "monograma": "TS",
    "tom": 255,
@@ -15184,7 +15033,6 @@
    "inicio_carreira": "2021-08"
   },
   {
-   "rotulo": "FF",
    "nome": "thiago deps",
    "monograma": "TD",
    "tom": 220,
@@ -15249,7 +15097,6 @@
    "inicio_carreira": "2026-09"
   },
   {
-   "rotulo": "CR",
    "nome": "Victor Emerson",
    "monograma": "VE",
    "tom": 158,
@@ -15340,7 +15187,6 @@
    "inicio_carreira": "2022-02"
   },
   {
-   "rotulo": "CS",
    "nome": "Victor Oliveira Santos",
    "monograma": "VS",
    "tom": 190,
@@ -15405,7 +15251,6 @@
    "inicio_carreira": "2023-06"
   },
   {
-   "rotulo": "CT",
    "nome": "Vinícius Estevam",
    "monograma": "VE",
    "tom": 172,
@@ -15457,7 +15302,6 @@
    "inicio_carreira": "2022-07"
   },
   {
-   "rotulo": "FI",
    "nome": "Vitor Soares Salzman",
    "monograma": "VS",
    "tom": 28,
@@ -15548,7 +15392,6 @@
    "inicio_carreira": "2017-12"
   },
   {
-   "rotulo": "CV",
    "nome": "Vitor Zanoni Bermudes",
    "monograma": "VB",
    "tom": 220,
@@ -15652,7 +15495,6 @@
    "inicio_carreira": "2020-11"
   },
   {
-   "rotulo": "FJ",
    "nome": "Willian Vaneli",
    "monograma": "WV",
    "tom": 130,
@@ -15718,7 +15560,6 @@
    "inicio_carreira": "2022-01"
   },
   {
-   "rotulo": "FL",
    "nome": "Eduardo Pitanga Loureiro",
    "monograma": "EL",
    "tom": 172,
@@ -15783,7 +15624,6 @@
    "inicio_carreira": "2023-05"
   },
   {
-   "rotulo": "BE",
    "nome": "Guilherme Gomes",
    "monograma": "GG",
    "tom": 205,
@@ -15848,7 +15688,6 @@
    "inicio_carreira": "2024-09"
   },
   {
-   "rotulo": "DJ",
    "nome": "Isabella Bissoli",
    "monograma": "IB",
    "tom": 220,
@@ -15952,7 +15791,6 @@
    "inicio_carreira": "2022-09"
   },
   {
-   "rotulo": "BK",
    "nome": "João Victor Ferrareis Ribeiro",
    "monograma": "JR",
    "tom": 255,
@@ -16030,7 +15868,6 @@
    "inicio_carreira": "2022-02"
   },
   {
-   "rotulo": "EB",
    "nome": "Leonardo Laia Arpini",
    "monograma": "LA",
    "tom": 158,
@@ -16108,7 +15945,6 @@
    "inicio_carreira": "2021-08"
   },
   {
-   "rotulo": "ED",
    "nome": "Livia Hombre",
    "monograma": "LH",
    "tom": 270,
@@ -16173,7 +16009,6 @@
    "inicio_carreira": "2025-01"
   },
   {
-   "rotulo": "BQ",
    "nome": "Lucas Garcia de Souza",
    "monograma": "LS",
    "tom": 270,
@@ -16238,7 +16073,6 @@
    "inicio_carreira": "2025-09"
   },
   {
-   "rotulo": "BR",
    "nome": "Ludmila Dias",
    "monograma": "LD",
    "tom": 285,
@@ -16316,7 +16150,6 @@
    "inicio_carreira": "2023-06"
   },
   {
-   "rotulo": "EH",
    "nome": "Luiz Eduardo Gagno Amancio",
    "monograma": "LA",
    "tom": 270,
@@ -16381,7 +16214,6 @@
    "inicio_carreira": "2021-11"
   },
   {
-   "rotulo": "BW",
    "nome": "Marcos Mendes",
    "monograma": "MM",
    "tom": 130,
@@ -16446,7 +16278,6 @@
    "inicio_carreira": "2023-11"
   },
   {
-   "rotulo": "EO",
    "nome": "Nathan gonçalves",
    "monograma": "NG",
    "tom": 158,
@@ -16511,7 +16342,6 @@
    "inicio_carreira": "2022-03"
   },
   {
-   "rotulo": "CE",
    "nome": "Paulo Sousa Sanches Lopes",
    "monograma": "PL",
    "tom": 158,
@@ -16576,7 +16406,6 @@
    "inicio_carreira": "2024-06"
   },
   {
-   "rotulo": "FE",
    "nome": "Thiago Carvalho",
    "monograma": "TC",
    "tom": 42,
