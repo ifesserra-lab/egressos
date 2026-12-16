@@ -2,10 +2,12 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 171,
-  "em_tech": 171,
-  "anos_media": 8.0,
-  "anos_mediana": 7.8
+  "n": 173,
+  "em_tech": 173,
+  "anos_media": 7.9,
+  "anos_mediana": 7.8,
+  "sem_emprego_atual": 1,
+  "em_especializacao": 1
  },
  "origem_comum": [
   {
@@ -14,7 +16,7 @@
   },
   {
    "instituicao": "IFES · estágio",
-   "n": 20
+   "n": 21
   },
   {
    "instituicao": "Morpheus Jr. (empresa júnior)",
@@ -49,7 +51,7 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 664
+   "n": 669
   },
   {
    "familia": "dados",
@@ -59,7 +61,7 @@
   {
    "familia": "lideranca",
    "nome": "Liderança e gestão",
-   "n": 101
+   "n": 102
   },
   {
    "familia": "fora",
@@ -72,7 +74,7 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 410
+   "n": 412
   },
   {
    "area": "backend",
@@ -84,7 +86,7 @@
    "area": "fullstack",
    "nome": "Fullstack",
    "familia": "desenvolvimento",
-   "n": 89
+   "n": 90
   },
   {
    "area": "data",
@@ -96,7 +98,7 @@
    "area": "gestao",
    "nome": "Gestão",
    "familia": "lideranca",
-   "n": 71
+   "n": 72
   },
   {
    "area": "academico",
@@ -108,7 +110,7 @@
    "area": "frontend",
    "nome": "Frontend",
    "familia": "desenvolvimento",
-   "n": 44
+   "n": 46
   },
   {
    "area": "lideranca",
@@ -15524,6 +15526,120 @@
      "familia": "dados"
     }
    ]
+  },
+  {
+   "rotulo": "FP",
+   "cargo_atual": "Desenvolvedor de software frontend",
+   "empregador_atual": "Setor público",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "frontend",
+   "area_atual_nome": "Frontend",
+   "inicio_carreira": "2022-12",
+   "anos_de_carreira": 3.9,
+   "em_tech": true,
+   "n_experiencias": 2,
+   "experiencias": [
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-12",
+     "ate": "2024-03",
+     "em_curso": false,
+     "de_extenso": "dez/2022",
+     "ate_extenso": "mar/2024",
+     "duracao": "1a 3m",
+     "area": "frontend",
+     "area_nome": "Frontend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empregador": "Setor público",
+     "tipo": "Full-time",
+     "de": "2025-04",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "abr/2025",
+     "ate_extenso": null,
+     "duracao": "1a 7m",
+     "area": "frontend",
+     "area_nome": "Frontend",
+     "familia": "desenvolvimento"
+    }
+   ]
+  },
+  {
+   "rotulo": "FQ",
+   "cargo_atual": null,
+   "empregador_atual": null,
+   "origem": null,
+   "modalidade": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "inicio_carreira": "2025-02",
+   "anos_de_carreira": 1.4,
+   "em_tech": true,
+   "n_experiencias": 4,
+   "experiencias": [
+    {
+     "cargo": "Gestor de Projetos",
+     "empregador": "IFES · estágio",
+     "tipo": "Full-time",
+     "de": "2023-11",
+     "ate": "2024-10",
+     "em_curso": false,
+     "de_extenso": "nov/2023",
+     "ate_extenso": "out/2024",
+     "duracao": "11m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Desenvolvedor de sistemas",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-02",
+     "ate": "2025-05",
+     "em_curso": false,
+     "de_extenso": "fev/2025",
+     "ate_extenso": "mai/2025",
+     "duracao": "3m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor RPA",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-05",
+     "ate": "2025-11",
+     "em_curso": false,
+     "de_extenso": "mai/2025",
+     "ate_extenso": "nov/2025",
+     "duracao": "6m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Full Stack.",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-12",
+     "ate": "2026-08",
+     "em_curso": false,
+     "de_extenso": "dez/2025",
+     "ate_extenso": "ago/2026",
+     "duracao": "8m",
+     "area": "fullstack",
+     "area_nome": "Fullstack",
+     "familia": "desenvolvimento"
+    }
+   ]
   }
  ],
  "salto": [
@@ -16526,6 +16642,12 @@
   {
    "inicio": 1999,
    "atual": 1818,
+   "multiplicador": 0.9,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 5904,
+   "atual": 5268,
    "multiplicador": 0.9,
    "trilha": "Software"
   },

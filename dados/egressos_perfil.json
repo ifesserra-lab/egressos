@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 171
+   "n_egressos": 173
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -7079,6 +7079,46 @@
    ]
   },
   {
+   "nome": "Lucas Vieira da Silva",
+   "monograma": "LS",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor de software frontend",
+   "empresa_atual": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+   "local_atual": "Serra, Espírito Santo, Brasil",
+   "area_atual": "frontend",
+   "area_atual_nome": "Frontend",
+   "linkedin": "https://www.linkedin.com/in/lucas-vieira-da-silva-22a7091a5/",
+   "na_empresa_atual_desde": "2025-04",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+     "tipo": "Full-time",
+     "inicio": "2025-04",
+     "fim": null,
+     "duracao": "1 ano 8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empresa": "Genesis Tecnologia",
+     "tipo": "Full-time",
+     "inicio": "2022-12",
+     "fim": "2024-03",
+     "duracao": "1 ano 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "frontend"
+    }
+   ]
+  },
+  {
    "nome": "Ludmila Dias",
    "monograma": "LD",
    "curso": "bsi",
@@ -8131,6 +8171,70 @@
      "area": "dev"
     }
    ]
+  },
+  {
+   "nome": "Marllon Ribeiro",
+   "monograma": "MR",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/marllon-ribeiro-94b506212/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor Full Stack.",
+     "empresa": "Globalsys",
+     "tipo": "Full-time",
+     "inicio": "2025-12",
+     "fim": "2026-08",
+     "duracao": "9 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Desenvolvedor RPA",
+     "empresa": "Globalsys",
+     "tipo": "Full-time",
+     "inicio": "2025-05",
+     "fim": "2025-11",
+     "duracao": "7 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de sistemas",
+     "empresa": "Prefeitura Municipal da Serra",
+     "tipo": "Full-time",
+     "inicio": "2025-02",
+     "fim": "2025-05",
+     "duracao": "4 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Gestor de Projetos",
+     "empresa": "Lampex - Ifes",
+     "tipo": "Full-time",
+     "inicio": "2023-11",
+     "fim": "2024-10",
+     "duracao": "1 ano",
+     "local": "Espírito Santo, Brasil",
+     "area": "gestao"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": null
+   }
   },
   {
    "nome": "Marlon Woelffel Candoti",

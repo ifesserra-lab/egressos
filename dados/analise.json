@@ -4,7 +4,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 171
+   "n_egressos": 173
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -93,20 +93,20 @@
  ],
  "clusters": {
   "0": {
-   "n": 61,
-   "anos_medio": 8.3,
+   "n": 55,
+   "anos_medio": 8.7,
    "trilha": "Software",
    "exterior": 0,
-   "lideranca": 15,
-   "em_tech": 61,
+   "lideranca": 19,
+   "em_tech": 55,
    "cargos": [
     "Engenheiro de Software Sênior",
-    "Analista de Dados",
-    "Consulting Engineer",
     "Senior Consulting Engineer",
     "IT Analyst",
+    "Coordenador Técnico / Tech Lead",
     "Senior Frontend Developer / Tech Lead",
     ".NET Software Engineer",
+    "Engineering Manager",
     "Engenheiro de Dados",
     "Gerente",
     "Gerente de TI",
@@ -133,53 +133,65 @@
     "Arquiteto de soluções",
     "DevOps Engineer",
     "Engenheiro de dados",
-    "Data Engineer",
     "Professor de Educação Profissional e Tecnológica",
     "Desenvolvedor Front-end Sênior",
     "Analista Funcional Senior",
     "Engenheira De Software Pl",
-    "Front-end Developer",
     "Senior Software Engineer",
     "Senior Developer Analyst",
+    "Software Developer II (Fullstack)",
     "Desenvolvedor full stack",
-    "Analista de Dados & Inteligência Artificial",
     "Tech Lead / GIS Specialist",
-    "Engenheiro de dados",
     "Mobile & Backend Developer",
     "Backend Specialist",
     "Software Engineer",
     "Senior Software Engineer",
-    "Mid Python Developer",
     "Desenvolvedor php",
-    "Analista de banco de dados",
     "Business Intelligence Analyst",
     "Software Engineer | Squad de Seguros",
     "Senior Information Security Consultant",
+    "Engenheiro de software",
     "Senior Software Engineer",
     "Analista de implantação",
     "Tech Lead - Senior Software Engineer | Core Banking Wallets",
-    "Coordenador de desenvolvimento",
-    "Data Engineer & Integration Analyst",
-    "Analista de Métricas"
+    "Coordenador de desenvolvimento"
    ]
   },
   "1": {
-   "n": 103,
+   "n": 7,
+   "anos_medio": 7.7,
+   "trilha": "Software",
+   "exterior": 7,
+   "lideranca": 3,
+   "em_tech": 7,
+   "cargos": [
+    "Senior Software Engineer",
+    "Android Developer",
+    "Tech Lead",
+    "Engenheiro de software",
+    "Senior Software Engineer",
+    "Chief Technology Officer & Principal Consultant",
+    "Software Architect"
+   ]
+  },
+  "2": {
+   "n": 110,
    "anos_medio": 3.2,
    "trilha": "Software",
    "exterior": 0,
-   "lideranca": 9,
-   "em_tech": 103,
+   "lideranca": 5,
+   "em_tech": 110,
    "cargos": [
-    "Coordenador Técnico / Tech Lead",
+    "Analista de Dados",
+    "Consulting Engineer",
     "Desenvolvedor Full Stack",
-    "Engineering Manager",
     "Analista de Sistemas",
     "Programador RPA",
     "Analista de TI",
     "Designer de produtos",
     "Product Manager Sr.",
     "Líder técnico",
+    "Data Engineer",
     "Desenvolvedor de software",
     "Analista de TI",
     "Desenvolvedora Android",
@@ -208,6 +220,7 @@
     "Desenvolvedor full stack",
     "Desenvolvedor FullStack Pleno",
     "Senior Machine Learning Engineer",
+    "Front-end Developer",
     "Desenvolvedor Junior I",
     "Software Engineer Senior",
     "Analista de Dados",
@@ -224,12 +237,13 @@
     "Analista de Sistemas Pleno",
     "Full Stack Developer — AGERH (State Water Resources Agency of Espírito Santo)",
     "Backend Developer",
-    "Software Developer II (Fullstack)",
     "Analista de suporte de TI",
+    "Analista de Dados & Inteligência Artificial",
     "Líder técnico",
     "Backend Software Engineer",
     "Analista de processos",
     "Analista de Endpoint Management",
+    "Engenheiro de dados",
     "Software Engineer II",
     "Junior Software Developer",
     "Analista de sistemas",
@@ -239,6 +253,7 @@
     "Desenvolvedor de software",
     "Analista Desenvolvedor",
     "Desenvolvedor backend",
+    "Mid Python Developer",
     "Quality Test Engineer III",
     "Senior Software Developer",
     "Desenvolvedor de software",
@@ -250,6 +265,7 @@
     "Analista de Redes PL",
     "Desenvolvedor BackEnd Jr",
     "Desenvolvedora Front-End Pleno",
+    "Analista de banco de dados",
     "Desenvolvedor Jr",
     "Instrutora de desenvolvimento de sistema",
     "Analista de automação Senior III",
@@ -258,7 +274,6 @@
     "Consultor em Eficiência Operacional e Simulações",
     "Desenvolvedor júnior",
     "Desenvolvedor de jogos",
-    "Engenheiro de software",
     "Instrutora de Educação Profissional",
     "Desenvolvedor web",
     "Analista de Tecnologia da Informação",
@@ -273,24 +288,10 @@
     "Desenvolvedor Backend PHP",
     "Software Engineer",
     "Estagiário",
-    "Desenvolvedor Salesforce Sênior"
-   ]
-  },
-  "2": {
-   "n": 7,
-   "anos_medio": 7.7,
-   "trilha": "Software",
-   "exterior": 7,
-   "lideranca": 3,
-   "em_tech": 7,
-   "cargos": [
-    "Senior Software Engineer",
-    "Android Developer",
-    "Tech Lead",
-    "Engenheiro de software",
-    "Senior Software Engineer",
-    "Chief Technology Officer & Principal Consultant",
-    "Software Architect"
+    "Data Engineer & Integration Analyst",
+    "Desenvolvedor Salesforce Sênior",
+    "Analista de Métricas",
+    "Desenvolvedor de software frontend"
    ]
   }
  },
@@ -311,7 +312,7 @@
    "area_atual": "backend",
    "origem": "intl",
    "senioridade": "Sênior",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "B",
@@ -347,7 +348,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "C",
@@ -365,7 +366,7 @@
    "area_atual": "data",
    "origem": "intl",
    "senioridade": "Sênior",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "E",
@@ -401,7 +402,7 @@
    "area_atual": "mobile",
    "origem": "intl",
    "senioridade": "Sênior",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "G",
@@ -437,7 +438,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Espec./Tech Lead",
-   "cluster": 1
+   "cluster": 0
   },
   {
    "label": "I",
@@ -455,7 +456,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "J",
@@ -473,7 +474,7 @@
    "area_atual": "backend",
    "origem": "intl",
    "senioridade": "Espec./Tech Lead",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "K",
@@ -527,7 +528,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 0
   },
   {
    "label": "N",
@@ -599,7 +600,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "R",
@@ -743,7 +744,7 @@
    "area_atual": "mobile",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "Z",
@@ -797,7 +798,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "AC",
@@ -887,7 +888,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "AH",
@@ -959,7 +960,7 @@
    "area_atual": "backend",
    "origem": "intl",
    "senioridade": "Sênior",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "AL",
@@ -1067,7 +1068,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "AR",
@@ -1121,7 +1122,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "AU",
@@ -1139,7 +1140,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "AV",
@@ -1211,7 +1212,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "AZ",
@@ -1229,7 +1230,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BA",
@@ -1247,7 +1248,7 @@
    "area_atual": "mobile",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BB",
@@ -1265,7 +1266,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BC",
@@ -1283,7 +1284,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BD",
@@ -1301,7 +1302,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BE",
@@ -1319,7 +1320,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BF",
@@ -1337,7 +1338,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BG",
@@ -1355,7 +1356,7 @@
    "area_atual": "frontend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BH",
@@ -1373,7 +1374,7 @@
    "area_atual": "dev",
    "origem": "intl",
    "senioridade": "Sênior",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "BI",
@@ -1391,7 +1392,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BJ",
@@ -1427,7 +1428,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BL",
@@ -1445,7 +1446,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Espec./Tech Lead",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BM",
@@ -1463,7 +1464,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BN",
@@ -1481,7 +1482,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BO",
@@ -1499,7 +1500,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BP",
@@ -1517,7 +1518,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BQ",
@@ -1535,7 +1536,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BR",
@@ -1553,7 +1554,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BS",
@@ -1571,7 +1572,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BT",
@@ -1589,7 +1590,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BU",
@@ -1607,7 +1608,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BV",
@@ -1625,7 +1626,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BW",
@@ -1643,7 +1644,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BX",
@@ -1661,7 +1662,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BY",
@@ -1679,7 +1680,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "BZ",
@@ -1697,7 +1698,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CA",
@@ -1715,7 +1716,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CB",
@@ -1733,7 +1734,7 @@
    "area_atual": "ml",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CC",
@@ -1751,7 +1752,7 @@
    "area_atual": "frontend",
    "origem": "intl",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "CD",
@@ -1787,7 +1788,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CF",
@@ -1805,7 +1806,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CG",
@@ -1823,7 +1824,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CH",
@@ -1841,7 +1842,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CI",
@@ -1859,7 +1860,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CJ",
@@ -1877,7 +1878,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CK",
@@ -1895,7 +1896,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CL",
@@ -1913,7 +1914,7 @@
    "area_atual": "frontend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CM",
@@ -1931,7 +1932,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CN",
@@ -1949,7 +1950,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CO",
@@ -1967,7 +1968,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CP",
@@ -1985,7 +1986,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CQ",
@@ -2003,7 +2004,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CR",
@@ -2021,7 +2022,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CS",
@@ -2039,7 +2040,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CT",
@@ -2057,7 +2058,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CU",
@@ -2093,7 +2094,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 0
   },
   {
    "label": "CW",
@@ -2129,7 +2130,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "CY",
@@ -2147,7 +2148,7 @@
    "area_atual": "ml",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "CZ",
@@ -2183,7 +2184,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DB",
@@ -2201,7 +2202,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DC",
@@ -2219,7 +2220,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DD",
@@ -2237,7 +2238,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DE",
@@ -2255,7 +2256,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "DF",
@@ -2291,7 +2292,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DH",
@@ -2345,7 +2346,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DK",
@@ -2381,7 +2382,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DM",
@@ -2399,7 +2400,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DN",
@@ -2417,7 +2418,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DO",
@@ -2435,7 +2436,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DP",
@@ -2453,7 +2454,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DQ",
@@ -2471,7 +2472,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DR",
@@ -2489,7 +2490,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DS",
@@ -2507,7 +2508,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "DT",
@@ -2525,7 +2526,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DU",
@@ -2543,7 +2544,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DV",
@@ -2561,7 +2562,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DW",
@@ -2579,7 +2580,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DX",
@@ -2597,7 +2598,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DY",
@@ -2615,7 +2616,7 @@
    "area_atual": "frontend",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "DZ",
@@ -2633,7 +2634,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EA",
@@ -2651,7 +2652,7 @@
    "area_atual": "lideranca",
    "origem": "intl",
    "senioridade": "Espec./Tech Lead",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "EB",
@@ -2669,7 +2670,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EC",
@@ -2687,7 +2688,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "ED",
@@ -2705,7 +2706,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EE",
@@ -2723,7 +2724,7 @@
    "area_atual": "frontend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EF",
@@ -2759,7 +2760,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "EH",
@@ -2777,7 +2778,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EI",
@@ -2795,7 +2796,7 @@
    "area_atual": "academico",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EJ",
@@ -2813,7 +2814,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EK",
@@ -2849,7 +2850,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EM",
@@ -2867,7 +2868,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EN",
@@ -2885,7 +2886,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EO",
@@ -2903,7 +2904,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EP",
@@ -2957,7 +2958,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "ES",
@@ -2975,7 +2976,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 0
   },
   {
    "label": "ET",
@@ -2993,7 +2994,7 @@
    "area_atual": "academico",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EU",
@@ -3029,7 +3030,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EW",
@@ -3047,7 +3048,7 @@
    "area_atual": "dev",
    "origem": "intl",
    "senioridade": "Pleno",
-   "cluster": 2
+   "cluster": 1
   },
   {
    "label": "EX",
@@ -3065,7 +3066,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EY",
@@ -3083,7 +3084,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "EZ",
@@ -3101,7 +3102,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FA",
@@ -3119,7 +3120,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FB",
@@ -3155,7 +3156,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FD",
@@ -3191,7 +3192,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FF",
@@ -3209,7 +3210,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FG",
@@ -3245,7 +3246,7 @@
    "area_atual": "lideranca",
    "origem": "nacional",
    "senioridade": "Espec./Tech Lead",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FI",
@@ -3263,7 +3264,7 @@
    "area_atual": "gestao",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FJ",
@@ -3281,7 +3282,7 @@
    "area_atual": "backend",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FK",
@@ -3299,7 +3300,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FL",
@@ -3317,7 +3318,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Júnior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FM",
@@ -3335,7 +3336,7 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "FN",
@@ -3353,7 +3354,7 @@
    "area_atual": "dev",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 1
+   "cluster": 2
   },
   {
    "label": "FO",
@@ -3371,32 +3372,70 @@
    "area_atual": "data",
    "origem": "nacional",
    "senioridade": "Sênior",
-   "cluster": 0
+   "cluster": 2
+  },
+  {
+   "label": "FP",
+   "curso": "bsi",
+   "anos": 2.5,
+   "n_empresas": 2,
+   "n_exp": 2,
+   "trilha": 0,
+   "em_tech": 1,
+   "exterior": 0,
+   "comecou_em_formacao": 0,
+   "bolsista": 0,
+   "via_formacao": "direto",
+   "lideranca": 0,
+   "area_atual": "frontend",
+   "origem": "nacional",
+   "senioridade": "Júnior",
+   "cluster": 2
+  },
+  {
+   "label": "FQ",
+   "curso": "bsi",
+   "anos": 1.3,
+   "n_empresas": 2,
+   "n_exp": 4,
+   "trilha": null,
+   "em_tech": 1,
+   "exterior": null,
+   "comecou_em_formacao": 0,
+   "bolsista": 0,
+   "via_formacao": "direto",
+   "lideranca": 0,
+   "area_atual": null,
+   "origem": null,
+   "senioridade": null,
+   "cluster": null
   }
  ],
  "insights": {
-  "n": 171,
-  "trilha_software": 148,
+  "n": 173,
+  "trilha_software": 149,
   "trilha_dados": 23,
-  "em_tech": 171,
+  "em_tech": 173,
   "exterior": 7,
   "comecou_em_formacao": 120,
   "bolsistas": 46,
   "tem_lideranca": 27,
   "anos_medio": 5.2,
   "empresas_media": 3.7,
-  "tenure_medio_anos": 1.6
+  "tenure_medio_anos": 1.6,
+  "sem_emprego_atual": 1,
+  "em_especializacao": 1
  },
  "comparacao": {
-  "egressos_med_atual": 10015,
+  "egressos_med_atual": 9987,
   "cf_senior_2026": 14608,
   "cf_espec_2026": 20602,
-  "egressos_vs_cf_senior_pct": -31,
+  "egressos_vs_cf_senior_pct": -32,
   "por_exp": [
    {
     "exp": 0,
-    "egressos_epoca": 2652,
-    "mercado_hoje": 3701
+    "egressos_epoca": 2664,
+    "mercado_hoje": 3700
    },
    {
     "exp": 3,
@@ -3436,9 +3475,9 @@
   "por_senioridade": [
    {
     "senioridade": "Júnior",
-    "n": 48,
+    "n": 49,
     "med_atual": 4214,
-    "nac": 48,
+    "nac": 49,
     "intl": 0
    },
    {
@@ -3465,7 +3504,7 @@
   ],
   "por_origem": {
    "nacional": {
-    "n": 154,
+    "n": 155,
     "empresas": [
      "99x Brazil",
      "A3Data",
@@ -3616,7 +3655,7 @@
    {
     "senioridade": "Júnior",
     "nacional": {
-     "n": 48,
+     "n": 49,
      "med": 4214
     },
     "intl": {
@@ -3663,7 +3702,7 @@
  "funcoes": [
   {
    "funcao": "Engenharia de software",
-   "n": 130
+   "n": 131
   },
   {
    "funcao": "Tech Lead / liderança técnica",
@@ -3694,15 +3733,15 @@
  "metodos": [
   {
    "metodo": "Dados / ETL / BI",
-   "n": 85
+   "n": 86
   },
   {
    "metodo": "Arquitetura / microsserviços",
-   "n": 53
+   "n": 54
   },
   {
    "metodo": "Cloud (AWS/GCP/Azure)",
-   "n": 51
+   "n": 52
   },
   {
    "metodo": "Ágil / Scrum",
@@ -3710,15 +3749,15 @@
   },
   {
    "metodo": "BPM / automação de processos",
-   "n": 46
+   "n": 47
   },
   {
    "metodo": "DevOps / CI-CD",
-   "n": 45
+   "n": 46
   },
   {
    "metodo": "IA / LLM / ML",
-   "n": 35
+   "n": 36
   },
   {
    "metodo": "Observabilidade / monitoramento",
@@ -3734,7 +3773,7 @@
   }
  ],
  "impacto": {
-  "n": 171,
+  "n": 173,
   "multiplicador_medio": 4.8,
   "tempo_ate_senior_mediana_anos": 8,
   "exp_medio_senior": 7.4,
@@ -3744,10 +3783,10 @@
   "intl_hoje": 17,
   "exp_medio_1o_emprego_intl": 4.2,
   "premio_intl_pct": 50,
-  "retencao_tech": "171/171",
+  "retencao_tech": "173/173",
   "origem": {
    "monitoria_ensino": 36,
-   "pesquisa_ic_fapes": 39,
+   "pesquisa_ic_fapes": 40,
    "extensao_leds": 45,
    "empresa_junior_morpheus": 13
   },
@@ -3756,7 +3795,7 @@
     "bolsa": 46,
     "pendente": 0,
     "formacao_sem_bolsa": 107,
-    "direto": 18
+    "direto": 20
    },
    "evidencia_da_bolsa": {
     "documentada": 11,
@@ -3769,11 +3808,11 @@
   },
   "dispersao_por_trilha": {
    "Software": {
-    "n": 147,
+    "n": 148,
     "min": 1818,
     "q1": 5268,
     "med": 9920,
-    "q3": 14558,
+    "q3": 14374,
     "max": 20192
    },
    "Dados": {
@@ -3787,7 +3826,7 @@
   },
   "dispersao_por_origem": {
    "nacional": {
-    "n": 153,
+    "n": 154,
     "min": 1818,
     "q1": 5268,
     "med": 9920,
@@ -3830,13 +3869,13 @@
    },
    {
     "nome": "Direto ao mercado",
-    "n": 18
+    "n": 19
    }
   ],
   "trilhas": [
    {
     "nome": "Software",
-    "n": 148
+    "n": 149
    },
    {
     "nome": "Dados",
@@ -3846,7 +3885,7 @@
   "destinos": [
    {
     "nome": "Nacional",
-    "n": 154
+    "n": 155
    },
    {
     "nome": "Internacional",
@@ -3867,7 +3906,7 @@
    {
     "de": "Direto ao mercado",
     "para": "Software",
-    "n": 14
+    "n": 15
    },
    {
     "de": "Bolsa (pesquisa, extensão ou monitoria)",
@@ -3889,7 +3928,7 @@
    {
     "de": "Software",
     "para": "Nacional",
-    "n": 133
+    "n": 134
    },
    {
     "de": "Dados",
@@ -3971,31 +4010,31 @@
   },
   {
    "ano": 2022,
-   "ativos": 139,
+   "ativos": 140,
    "intl": 7,
    "pct": 5
   },
   {
    "ano": 2023,
-   "ativos": 159,
+   "ativos": 160,
    "intl": 10,
    "pct": 6
   },
   {
    "ano": 2024,
-   "ativos": 166,
+   "ativos": 167,
    "intl": 11,
    "pct": 7
   },
   {
    "ano": 2025,
-   "ativos": 169,
+   "ativos": 171,
    "intl": 14,
    "pct": 8
   },
   {
    "ano": 2026,
-   "ativos": 171,
+   "ativos": 173,
    "intl": 16,
    "pct": 9
   }
@@ -4004,7 +4043,7 @@
   "regiao": [
    {
     "regiao": "ES — Grande Vitória",
-    "n": 111
+    "n": 112
    },
    {
     "regiao": "Remoto / não-declarado",
@@ -4034,7 +4073,7 @@
   "modalidade": [
    {
     "modalidade": "Presencial / não-declarado",
-    "n": 127
+    "n": 128
    },
    {
     "modalidade": "Remoto",
@@ -4048,7 +4087,7 @@
   "setor": [
    {
     "setor": "Outros / nacional",
-    "n": 124
+    "n": 125
    },
    {
     "setor": "Produto / scale-up / startup",
@@ -4098,7 +4137,7 @@
    },
    {
     "porte": "Setor público",
-    "n": 15
+    "n": 16
    },
    {
     "porte": "Multinacional / BigTech",
@@ -4143,7 +4182,7 @@
    },
    {
     "origem": "Nacional",
-    "n": 77
+    "n": 78
    },
    {
     "origem": "Internacional",
@@ -4171,7 +4210,7 @@
      11,
      12,
      13,
-     13,
+     14,
      58
     ],
     [
@@ -4200,15 +4239,15 @@
     ]
    ]
   },
-  "n_empresas_distintas": 447,
+  "n_empresas_distintas": 449,
   "n_empresas_classificadas": 317,
   "top_local_concentracao": 33
  },
  "genero": {
   "metodo": "inferido offline do 1º nome (gender-guesser + heurística PT-BR + revisão manual); binário aproximado, não identidade declarada",
-  "n_total": 171,
+  "n_total": 173,
   "F": 38,
-  "M": 133,
+  "M": 135,
   "pct_f": 22,
   "detalhe": {
    "F": {
@@ -4230,21 +4269,21 @@
     }
    },
    "M": {
-    "n": 133,
-    "med_atual": 11589,
+    "n": 135,
+    "med_atual": 11433,
     "med_ini": 2219,
     "cresc_mediano": 4.2,
-    "em_tech": 133,
+    "em_tech": 135,
     "gestao_lideranca": 25,
     "exterior": 6,
     "intl_empregador": 15,
     "trilha_dados": 19,
-    "trilha_sw": 114,
+    "trilha_sw": 115,
     "senioridade": {
      "Sênior": 43,
      "Espec./Tech Lead": 19,
      "Pleno": 32,
-     "Júnior": 39
+     "Júnior": 40
     }
    }
   },
@@ -4331,7 +4370,7 @@
    [
     [
      "Software",
-     126
+     127
     ],
     [
      "Mobile",
@@ -4353,7 +4392,7 @@
    [
     [
      "Software",
-     134
+     135
     ],
     [
      "Mobile",
@@ -4375,7 +4414,7 @@
    [
     [
      "Software",
-     112
+     113
     ],
     [
      "Mobile",
@@ -4399,7 +4438,7 @@
    [
     "Software",
     "Software",
-    104
+    105
    ],
    [
     "Software",
@@ -4486,7 +4525,7 @@
    [
     "Software",
     "Software",
-    101
+    102
    ],
    [
     "Software",
@@ -4565,7 +4604,7 @@
    ]
   ],
   "insight": {
-   "entrada_software": 126,
+   "entrada_software": 127,
    "atual_gestao": 30,
    "atual_dados": 23,
    "com_transicao": 85

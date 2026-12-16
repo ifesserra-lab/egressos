@@ -23,7 +23,7 @@
   {
    "grupo": "direto",
    "rotulo": "Direto ao mercado",
-   "n": 18
+   "n": 20
   },
   {
    "grupo": "pendente",
@@ -46,7 +46,7 @@
   {
    "codigo": "origem_no_texto_do_perfil",
    "titulo": "Início do curso lido do perfil",
-   "texto": "O início e o fim do curso vêm do texto de formação do próprio perfil, e só entra quem tem o curso do Ifes datado nele. Pessoas com o curso datado, por grupo: Bolsa (pesquisa, extensão ou monitoria): 22 de 46; Estágio ou outra formação, sem bolsa: 85 de 107; Direto ao mercado: 8 de 18. Quase todas são de turmas recentes. Quando o perfil só traz o ano, o início conta como janeiro e o fim como julho."
+   "texto": "O início e o fim do curso vêm do texto de formação do próprio perfil, e só entra quem tem o curso do Ifes datado nele. Pessoas com o curso datado, por grupo: Bolsa (pesquisa, extensão ou monitoria): 22 de 46; Estágio ou outra formação, sem bolsa: 85 de 107; Direto ao mercado: 9 de 20. Quase todas são de turmas recentes. Quando o perfil só traz o ano, o início conta como janeiro e o fim como julho."
   },
   {
    "codigo": "tamanho_e_efeito_minimo",
@@ -127,13 +127,17 @@
    },
    {
     "grupo": "direto",
-    "n_grupo": 18,
-    "com_origem": 8,
+    "n_grupo": 20,
+    "com_origem": 9,
     "origem_so_com_ano": 5,
     "fora": [
      {
       "motivo": "sem_registro",
       "n": 9
+     },
+     {
+      "motivo": "so_tecnico_ou_pos",
+      "n": 1
      },
      {
       "motivo": "sem_datas",
@@ -1220,7 +1224,7 @@
     "grupo": "direto",
     "publicado": false,
     "motivo": "grupo_pequeno",
-    "n": 8
+    "n": 9
    }
   ],
   "na_formatura": [
@@ -1252,7 +1256,7 @@
     "grupo": "direto",
     "publicado": false,
     "motivo": "grupo_pequeno",
-    "formados": 7
+    "formados": 8
    }
   ],
   "efeito_minimo_detectavel_pp": [
@@ -1458,8 +1462,8 @@
    {
     "grupo": "direto",
     "publicado": true,
-    "n_grupo": 18,
-    "com_primeiro_emprego": 18,
+    "n_grupo": 20,
+    "com_primeiro_emprego": 20,
     "sem_primeiro_emprego": 0,
     "dimensoes": {
      "tipo": {
@@ -1471,10 +1475,10 @@
       "categorias": [
        {
         "categoria": "outros_ou_nao_identificado",
-        "n": 18,
+        "n": 20,
         "proporcao": 1.0,
         "ic95": [
-         0.824,
+         0.839,
          1.0
         ]
        }
@@ -1485,20 +1489,20 @@
       "categorias": [
        {
         "categoria": "privado",
-        "n": 11,
-        "proporcao": 0.611,
+        "n": 12,
+        "proporcao": 0.6,
         "ic95": [
-         0.386,
-         0.797
+         0.387,
+         0.781
         ]
        },
        {
         "categoria": "outros",
-        "n": 7,
-        "proporcao": 0.389,
+        "n": 8,
+        "proporcao": 0.4,
         "ic95": [
-         0.203,
-         0.614
+         0.219,
+         0.613
         ]
        }
       ]
@@ -1519,7 +1523,7 @@
      "bolsa",
      "direto"
     ],
-    "pp": 39
+    "pp": 38
    }
   ]
  },
@@ -1575,13 +1579,17 @@
    },
    {
     "grupo": "direto",
-    "n_grupo": 18,
-    "com_origem": 8,
+    "n_grupo": 20,
+    "com_origem": 9,
     "origem_so_com_ano": 5,
     "fora": [
      {
       "motivo": "sem_registro",
       "n": 9
+     },
+     {
+      "motivo": "so_tecnico_ou_pos",
+      "n": 1
      },
      {
       "motivo": "sem_datas",
@@ -3431,7 +3439,7 @@
     "grupo": "direto",
     "publicado": false,
     "motivo": "grupo_pequeno",
-    "n": 8
+    "n": 9
    }
   ],
   "efeito_minimo_detectavel_pp": [

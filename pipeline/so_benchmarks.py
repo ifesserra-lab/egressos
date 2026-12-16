@@ -93,7 +93,7 @@ FAIXAS = [(0, 2, "0 a 2 anos"), (3, 5, "3 a 5 anos"), (6, 8, "6 a 8 anos"),
           (9, 13, "9 a 13 anos"), (14, 60, "14 anos ou mais")]
 #: Faixa de experiência em que o mercado é comparado com o coorte. Ela **sai do coorte**, não
 #: de um arredondamento: é o intervalo interquartil medido em consolidado.json — q1=2,
-#: mediana=4, q3=6, n=170 (15/dez/2026: mais três inclusões; 167 em 11/dez/2026; 166 em 25/nov/2026: inclusões da spec 011 e "anos" passando a ser o tempo
+#: mediana=4, q3=6, n=171 (16/dez/2026: mais uma inclusão com emprego; 170 em 15/dez/2026; 167 em 11/dez/2026; 166 em 25/nov/2026: inclusões da spec 011 e "anos" passando a ser o tempo
 #: EMPREGADO, sem lacuna fora do mercado nem estágio/bolsa; com o tempo corrido eram 4, 7, 10; com
 #: os 99 de 19/nov, 4, 7, 11; com os 49 de antes, 8, 11, 13). Antes disso era (9, 13), um ±2 em
 #: volta da mediana escolhido à mão.
@@ -103,7 +103,7 @@ FAIXAS = [(0, 2, "0 a 2 anos"), (3, 5, "3 a 5 anos"), (6, 8, "6 a 8 anos"),
 #: daqui pegaria o coorte da execução anterior. Quem confere que a declaração continua igual ao
 #: coorte é a suíte, que lê os dois artefatos sem depender de ordem.
 FAIXA_REFERENCIA = (2, 6)
-QUARTIS_DO_COORTE = {"q1": 2, "mediana": 4, "q3": 6, "n": 170}
+QUARTIS_DO_COORTE = {"q1": 2, "mediana": 4, "q3": 6, "n": 171}
 N_MIN = 12                      # abaixo disso a mediana não é publicável
 
 LICENCA = {

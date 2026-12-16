@@ -15,9 +15,10 @@
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 171,
-    "so_na_coleta": 87,
-    "identificados": 258
+    "no_estudo_original": 173,
+    "so_na_coleta": 85,
+    "identificados": 258,
+    "sem_emprego_atual": 1
    },
    "cargos": [
     {
@@ -619,6 +620,10 @@
      "n": 1
     },
     {
+     "texto": "Desenvolvedor de software frontend",
+     "n": 1
+    },
+    {
      "texto": "Software Analyst Junior",
      "n": 1
     },
@@ -744,10 +749,6 @@
     },
     {
      "texto": "Bolsista – PROPÓS",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor de software frontend",
      "n": 1
     }
    ],

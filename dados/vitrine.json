@@ -3,14 +3,15 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 171,
+  "n": 173,
   "exterior_hoje": 11,
   "ja_atuaram_fora": 16,
   "empresas": 133,
   "bigtech": 15,
   "lideranca": 16,
   "bolsistas": 46,
-  "com_formacao": 153
+  "com_formacao": 153,
+  "sem_emprego_atual": 1
  },
  "perfis": [
   {
@@ -11458,6 +11459,57 @@
    "inicio_carreira": "2018-10"
   },
   {
+   "nome": "Lucas Vieira da Silva",
+   "monograma": "LS",
+   "tom": 158,
+   "curso": "bsi",
+   "cargo": "Desenvolvedor de software frontend",
+   "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+   "lugar": "Serra, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+     "tipo": "Full-time",
+     "de": "2025-04",
+     "ate": null,
+     "duracao": "1 ano 8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor de software frontend",
+     "empresa": "Genesis Tecnologia",
+     "tipo": "Full-time",
+     "de": "2022-12",
+     "ate": "2024-03",
+     "duracao": "1 ano 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Setor público",
+   "setor_do_empregador": "governo",
+   "origem_do_empregador": "Nacional",
+   "inicio_carreira": "2022-12"
+  },
+  {
    "nome": "Luiz Sampaio Horta",
    "monograma": "LH",
    "tom": 220,
@@ -16278,6 +16330,87 @@
    "inicio_carreira": "2023-11"
   },
   {
+   "nome": "Marllon Ribeiro",
+   "monograma": "MR",
+   "tom": 172,
+   "curso": "bsi",
+   "cargo": null,
+   "empresa": null,
+   "lugar": null,
+   "regiao": null,
+   "pais": null,
+   "bandeira": null,
+   "trilha": null,
+   "nivel": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor Full Stack.",
+     "empresa": "Globalsys",
+     "tipo": "Full-time",
+     "de": "2025-12",
+     "ate": "2026-08",
+     "duracao": "9 meses",
+     "local": "Espírito Santo, Brasil",
+     "descricao": "Resumo: Atuação no desenvolvimento de soluções de automação e integração entre sistemas corporativos. Trabalho no ciclo completo das entregas: mapeamento do processo com o cliente, desenvolvimento da solução e sustentação em produção. Principais atividades e entregas: Participaçã",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor RPA",
+     "empresa": "Globalsys",
+     "tipo": "Full-time",
+     "de": "2025-05",
+     "ate": "2025-11",
+     "duracao": "7 meses",
+     "local": "Espírito Santo, Brasil",
+     "descricao": "Desenvolvimento RPA",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor de sistemas",
+     "empresa": "Prefeitura Municipal da Serra",
+     "tipo": "Full-time",
+     "de": "2025-02",
+     "ate": "2025-05",
+     "duracao": "4 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Desenvolvimento e manutenção de sistemas web utilizando PHP e Laravel Colaboração na criação de novas funcionalidades para atender demandas municipais Suporte técnico e melhorias contínuas nos sistemas internos",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Gestor de Projetos",
+     "empresa": "Lampex - Ifes",
+     "tipo": "Full-time",
+     "de": "2023-11",
+     "ate": "2024-10",
+     "duracao": "1 ano",
+     "local": "Espírito Santo, Brasil",
+     "descricao": "Gestão de projetos de TI voltados para a comunidade acadêmica Coordenação de monitorias, minicursos e desenvolvimento de soluções tecnológicas Participação ativa na criação de sites e aplicativos para instituições locais",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2025-02",
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": null
+   }
+  },
+  {
    "nome": "Nathan gonçalves",
    "monograma": "NG",
    "tom": 158,
@@ -17130,7 +17263,7 @@
     "ano": 2022,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 47,
+     "Vitória, ES": 48,
      "Armonk, NY": 1,
      "Nova York": 2,
      "Oeiras": 1,
@@ -17152,7 +17285,7 @@
      "Rio de Janeiro": 1,
      "Chile": 1
     },
-    "total": 141,
+    "total": 142,
     "sem": 5,
     "exterior": 13
    },
@@ -17165,8 +17298,8 @@
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Vitória, ES": 60,
-     "Espírito Santo": 15,
+     "Vitória, ES": 61,
+     "Espírito Santo": 16,
      "Santiago": 2,
      "Vila Velha, ES": 14,
      "São Paulo": 16,
@@ -17185,7 +17318,7 @@
      "Chile": 2,
      "Viana, ES": 1
     },
-    "total": 156,
+    "total": 158,
     "sem": 5,
     "exterior": 15
    },
@@ -17198,7 +17331,7 @@
      "Nova York": 2,
      "Oeiras": 1,
      "São Paulo": 18,
-     "Vitória, ES": 62,
+     "Vitória, ES": 63,
      "Santiago": 1,
      "Vila Velha, ES": 13,
      "Serra, ES": 17,
@@ -17209,14 +17342,14 @@
      "Berlim": 1,
      "Estados Unidos": 2,
      "Lisboa": 1,
-     "Espírito Santo": 20,
+     "Espírito Santo": 21,
      "Belo Horizonte": 3,
      "Brasília": 1,
      "Colatina, ES": 1,
      "Porto": 1,
      "Chile": 2
     },
-    "total": 162,
+    "total": 164,
     "sem": 5,
     "exterior": 15
    },
@@ -17232,7 +17365,7 @@
      "Vitória, ES": 58,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 17,
+     "Serra, ES": 18,
      "Cariacica, ES": 2,
      "Buenos Aires": 1,
      "Curitiba": 3,
@@ -17240,13 +17373,13 @@
      "Lisboa": 1,
      "Belo Horizonte": 2,
      "Brasília": 1,
-     "Espírito Santo": 15,
+     "Espírito Santo": 16,
      "Colatina, ES": 2,
      "Florianópolis": 2,
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 160,
+    "total": 162,
     "sem": 8,
     "exterior": 13
    },
@@ -17262,7 +17395,7 @@
      "Vitória, ES": 62,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 15,
+     "Serra, ES": 16,
      "Cariacica, ES": 1,
      "Buenos Aires": 1,
      "Curitiba": 3,
@@ -17271,13 +17404,13 @@
      "Lisboa": 1,
      "Belo Horizonte": 2,
      "Brasília": 1,
-     "Espírito Santo": 11,
+     "Espírito Santo": 12,
      "Colatina, ES": 2,
      "Austin": 1,
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 157,
+    "total": 159,
     "sem": 11,
     "exterior": 15
    }
@@ -19767,7 +19900,7 @@
   },
   {
    "porte": "Setor público",
-   "n": 15
+   "n": 16
   },
   {
    "porte": "Multinacional / BigTech",
@@ -19781,7 +19914,7 @@
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 124
+   "n": 125
   },
   {
    "setor": "Produto / scale-up / startup",
@@ -19819,7 +19952,7 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 111
+   "n": 112
   },
   {
    "regiao": "Remoto / não-declarado",
