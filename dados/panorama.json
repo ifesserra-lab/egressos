@@ -2,9 +2,9 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 216,
-  "em_tech": 216,
-  "anos_media": 7.6,
+  "n": 218,
+  "em_tech": 218,
+  "anos_media": 7.7,
   "anos_mediana": 7.1,
   "sem_emprego_atual": 3,
   "em_especializacao": 3
@@ -12,7 +12,7 @@
  "origem_comum": [
   {
    "instituicao": "LEDS/IFES · extensão",
-   "n": 48
+   "n": 49
   },
   {
    "instituicao": "IFES · estágio",
@@ -28,7 +28,7 @@
   },
   {
    "instituicao": "Universidade",
-   "n": 8
+   "n": 9
   },
   {
    "instituicao": "CNPq · bolsa",
@@ -51,7 +51,7 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 819
+   "n": 827
   },
   {
    "familia": "dados",
@@ -61,12 +61,12 @@
   {
    "familia": "lideranca",
    "nome": "Liderança e gestão",
-   "n": 118
+   "n": 123
   },
   {
    "familia": "fora",
    "nome": "Acadêmico e outros",
-   "n": 63
+   "n": 65
   }
  ],
  "areas": [
@@ -74,7 +74,7 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 513
+   "n": 520
   },
   {
    "area": "fullstack",
@@ -86,7 +86,7 @@
    "area": "backend",
    "nome": "Backend",
    "familia": "desenvolvimento",
-   "n": 108
+   "n": 109
   },
   {
    "area": "data",
@@ -98,13 +98,13 @@
    "area": "gestao",
    "nome": "Gestão",
    "familia": "lideranca",
-   "n": 80
+   "n": 82
   },
   {
    "area": "academico",
    "nome": "Acadêmico",
    "familia": "fora",
-   "n": 63
+   "n": 65
   },
   {
    "area": "frontend",
@@ -116,7 +116,7 @@
    "area": "lideranca",
    "nome": "Liderança",
    "familia": "lideranca",
-   "n": 38
+   "n": 41
   },
   {
    "area": "mobile",
@@ -19099,6 +19099,246 @@
      "familia": "desenvolvimento"
     }
    ]
+  },
+  {
+   "rotulo": "HI",
+   "cargo_atual": "Gerente Geral de Tecnologia",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "inicio_carreira": "2013-02",
+   "anos_de_carreira": 13.8,
+   "em_tech": true,
+   "n_experiencias": 10,
+   "experiencias": [
+    {
+     "cargo": "Fundador",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2012-06",
+     "ate": "2013-05",
+     "em_curso": false,
+     "de_extenso": "jun/2012",
+     "ate_extenso": "mai/2013",
+     "duracao": "11m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Menor Aprendiz",
+     "empregador": "Empresa nacional",
+     "tipo": "Aprendizagem",
+     "de": "2013-01",
+     "ate": "2014-01",
+     "em_curso": false,
+     "de_extenso": "jan/2013",
+     "ate_extenso": "jan/2014",
+     "duracao": "1a",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2013-02",
+     "ate": "2015-02",
+     "em_curso": false,
+     "de_extenso": "fev/2013",
+     "ate_extenso": "fev/2015",
+     "duracao": "2a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2015-08",
+     "ate": "2017-07",
+     "em_curso": false,
+     "de_extenso": "ago/2015",
+     "ate_extenso": "jul/2017",
+     "duracao": "1a 11m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Assistente administrativo",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2017-08",
+     "ate": "2018-01",
+     "em_curso": false,
+     "de_extenso": "ago/2017",
+     "ate_extenso": "jan/2018",
+     "duracao": "5m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Estagiário Pesquisador",
+     "empregador": "Universidade",
+     "tipo": "Estágio",
+     "de": "2018-05",
+     "ate": "2019-03",
+     "em_curso": false,
+     "de_extenso": "mai/2018",
+     "ate_extenso": "mar/2019",
+     "duracao": "10m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2019-03",
+     "ate": "2019-08",
+     "em_curso": false,
+     "de_extenso": "mar/2019",
+     "ate_extenso": "ago/2019",
+     "duracao": "5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Analista Desenvolvedor",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2019-08",
+     "ate": "2020-09",
+     "em_curso": false,
+     "de_extenso": "ago/2019",
+     "ate_extenso": "set/2020",
+     "duracao": "1a 1m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Coordenador técnico",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2020-09",
+     "ate": "2021-09",
+     "em_curso": false,
+     "de_extenso": "set/2020",
+     "ate_extenso": "set/2021",
+     "duracao": "1a",
+     "area": "lideranca",
+     "area_nome": "Liderança",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Gerente Geral de Tecnologia",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2021-09",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "set/2021",
+     "ate_extenso": null,
+     "duracao": "5a 2m",
+     "area": "lideranca",
+     "area_nome": "Liderança",
+     "familia": "lideranca"
+    }
+   ]
+  },
+  {
+   "rotulo": "HJ",
+   "cargo_atual": "Desenvolvedor de software",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2018-09",
+   "anos_de_carreira": 8.2,
+   "em_tech": true,
+   "n_experiencias": 5,
+   "experiencias": [
+    {
+     "cargo": "Suporte técnico",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2018-09",
+     "ate": "2020-09",
+     "em_curso": false,
+     "de_extenso": "set/2018",
+     "ate_extenso": "set/2020",
+     "duracao": "2a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empregador": "LEDS/IFES · extensão",
+     "tipo": "Estágio",
+     "de": "2021-03",
+     "ate": "2021-07",
+     "em_curso": false,
+     "de_extenso": "mar/2021",
+     "ate_extenso": "jul/2021",
+     "duracao": "4m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Desenvolvedor Java",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2021-08",
+     "ate": "2025-06",
+     "em_curso": false,
+     "de_extenso": "ago/2021",
+     "ate_extenso": "jun/2025",
+     "duracao": "3a 10m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Líder técnico de software",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-09",
+     "em_curso": false,
+     "de_extenso": "jun/2025",
+     "ate_extenso": "set/2025",
+     "duracao": "3m",
+     "area": "lideranca",
+     "area_nome": "Liderança",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-09",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "set/2025",
+     "ate_extenso": null,
+     "duracao": "1a 2m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
   }
  ],
  "salto": [
@@ -19166,6 +19406,12 @@
    "inicio": 1327,
    "atual": 14925,
    "multiplicador": 11.2,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1379,
+   "atual": 15100,
+   "multiplicador": 10.9,
    "trilha": "Software"
   },
   {
@@ -19478,6 +19724,12 @@
    "inicio": 2829,
    "atual": 17207,
    "multiplicador": 6.1,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1728,
+   "atual": 9920,
+   "multiplicador": 5.7,
    "trilha": "Software"
   },
   {

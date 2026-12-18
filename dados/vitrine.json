@@ -3,14 +3,14 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 216,
+  "n": 218,
   "exterior_hoje": 12,
   "ja_atuaram_fora": 18,
-  "empresas": 161,
+  "empresas": 162,
   "bigtech": 22,
-  "lideranca": 21,
+  "lideranca": 22,
   "bolsistas": 51,
-  "com_formacao": 183,
+  "com_formacao": 184,
   "sem_emprego_atual": 3
  },
  "perfis": [
@@ -2368,6 +2368,161 @@
    "setor_do_empregador": "e-commerce",
    "origem_do_empregador": "Internacional",
    "inicio_carreira": "2014-08"
+  },
+  {
+   "nome": "Carlos Guilherme Felismino Pedroni",
+   "monograma": "CP",
+   "tom": 205,
+   "curso": "bsi",
+   "cargo": "Gerente Geral de Tecnologia",
+   "empresa": "AEVO",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Gestão & Liderança",
+   "nivel": "Gestão",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Gerente Geral de Tecnologia",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "de": "2021-09",
+     "ate": null,
+     "duracao": "5 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Coordenador técnico",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "de": "2020-09",
+     "ate": "2021-09",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Analista Desenvolvedor",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "de": "2019-08",
+     "ate": "2020-09",
+     "duracao": "1 ano 2 meses",
+     "local": "Vitória e Região",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "AEVO",
+     "tipo": "Estágio",
+     "de": "2019-03",
+     "ate": "2019-08",
+     "duracao": "6 meses",
+     "local": "Vitória e Região",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário Pesquisador",
+     "empresa": "LabTel - Laboratório de Telecomunicações (UFES)",
+     "tipo": "Estágio",
+     "de": "2018-05",
+     "ate": "2019-03",
+     "duracao": "11 meses",
+     "local": "Vitória e Região",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Assistente administrativo",
+     "empresa": "PicPay",
+     "tipo": "Full-time",
+     "de": "2017-08",
+     "ate": "2018-01",
+     "duracao": "6 meses",
+     "local": "Vitória e Região",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Tribunal Regional do Trabalho do ES",
+     "tipo": "Estágio",
+     "de": "2015-08",
+     "ate": "2017-07",
+     "duracao": "2 anos",
+     "local": "Vitória, ES · Presencial",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "SEDU",
+     "tipo": "Estágio",
+     "de": "2013-02",
+     "ate": "2015-02",
+     "duracao": "2 anos 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Menor Aprendiz",
+     "empresa": "Vale",
+     "tipo": "Aprendizagem",
+     "de": "2013-01",
+     "ate": "2014-01",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória e Região",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Fundador",
+     "empresa": "Games House",
+     "tipo": "Full-time",
+     "de": "2012-06",
+     "ate": "2013-05",
+     "duracao": "1 ano",
+     "local": "Vitória e Região",
+     "descricao": "Dono/Fundador da Games House, uma locadora de video-games/lan house no município de Fundão. Suporte técnico. Atendimento e suporte ao cliente, manutenção e concerto das máquinas.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Scale-up",
+   "setor_do_empregador": "software/produto",
+   "origem_do_empregador": "Nacional",
+   "inicio_carreira": "2013-02"
   },
   {
    "nome": "Claudio Barbieri",
@@ -10177,6 +10332,96 @@
    "setor_do_empregador": null,
    "origem_do_empregador": null,
    "inicio_carreira": "2018-07"
+  },
+  {
+   "nome": "Emanuel Medeiros Claudino",
+   "monograma": "EC",
+   "tom": 220,
+   "curso": "bsi",
+   "cargo": "Desenvolvedor de software",
+   "empresa": "Invillia",
+   "lugar": "São Paulo",
+   "regiao": "São Paulo",
+   "pais": "São Paulo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Invillia",
+     "tipo": "Full-time",
+     "de": "2025-09",
+     "ate": null,
+     "duracao": "1 ano 4 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Líder técnico de software",
+     "empresa": "PD Case Informática Ltda",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-09",
+     "duracao": "4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Java",
+     "empresa": "PD Case Informática Ltda",
+     "tipo": "Full-time",
+     "de": "2021-08",
+     "ate": "2025-06",
+     "duracao": "3 anos 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Leds - Ifes",
+     "tipo": "Estágio",
+     "de": "2021-03",
+     "ate": "2021-07",
+     "duracao": "5 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Suporte técnico",
+     "empresa": "Consys | Sistema Para Drogarias",
+     "tipo": "Estágio",
+     "de": "2018-09",
+     "ate": "2020-09",
+     "duracao": "2 anos 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2018-09"
   },
   {
    "nome": "Emanuel Rampinelli",
@@ -20791,38 +21036,38 @@
    {
     "ano": 2012,
     "pontos": {
-     "Vitória, ES": 12,
+     "Vitória, ES": 13,
      "Serra, ES": 2,
      "Vila Velha, ES": 1,
      "Espírito Santo": 1,
      "Cariacica, ES": 2
     },
-    "total": 18,
+    "total": 19,
     "sem": 0,
     "exterior": 0
    },
    {
     "ano": 2013,
     "pontos": {
-     "Serra, ES": 10,
+     "Serra, ES": 11,
      "Vitória, ES": 11,
      "Cariacica, ES": 3
     },
-    "total": 24,
+    "total": 25,
     "sem": 0,
     "exterior": 0
    },
    {
     "ano": 2014,
     "pontos": {
-     "Serra, ES": 15,
+     "Serra, ES": 16,
      "Vitória, ES": 10,
      "Florianópolis": 1,
      "Berlim": 1,
      "Cariacica, ES": 2,
      "Vila Velha, ES": 1
     },
-    "total": 30,
+    "total": 31,
     "sem": 2,
     "exterior": 1
    },
@@ -20830,7 +21075,7 @@
     "ano": 2015,
     "pontos": {
      "Serra, ES": 15,
-     "Vitória, ES": 18,
+     "Vitória, ES": 19,
      "Florianópolis": 1,
      "Vila Velha, ES": 2,
      "Lisboa": 1,
@@ -20838,7 +21083,7 @@
      "Cariacica, ES": 3,
      "Espírito Santo": 1
     },
-    "total": 42,
+    "total": 43,
     "sem": 2,
     "exterior": 1
    },
@@ -20847,14 +21092,14 @@
     "pontos": {
      "Serra, ES": 16,
      "Espírito Santo": 3,
-     "Vitória, ES": 32,
+     "Vitória, ES": 33,
      "Belo Horizonte": 1,
      "São Paulo": 2,
      "Vila Velha, ES": 2,
      "Berlim": 1,
      "Cariacica, ES": 2
     },
-    "total": 59,
+    "total": 60,
     "sem": 1,
     "exterior": 1
    },
@@ -20863,7 +21108,7 @@
     "pontos": {
      "Serra, ES": 15,
      "Espírito Santo": 4,
-     "Vitória, ES": 46,
+     "Vitória, ES": 47,
      "Vila Velha, ES": 3,
      "Florianópolis": 1,
      "Belo Horizonte": 1,
@@ -20871,16 +21116,16 @@
      "Santiago": 1,
      "Estados Unidos": 1
     },
-    "total": 74,
+    "total": 75,
     "sem": 0,
     "exterior": 2
    },
    {
     "ano": 2018,
     "pontos": {
-     "Vitória, ES": 71,
+     "Vitória, ES": 72,
      "Serra, ES": 11,
-     "Vila Velha, ES": 6,
+     "Vila Velha, ES": 7,
      "São Paulo": 3,
      "Belo Horizonte": 1,
      "Santiago": 1,
@@ -20888,7 +21133,7 @@
      "Espírito Santo": 4,
      "Guatemala": 1
     },
-    "total": 99,
+    "total": 101,
     "sem": 0,
     "exterior": 3
    },
@@ -20896,8 +21141,8 @@
     "ano": 2019,
     "pontos": {
      "Serra, ES": 24,
-     "Vitória, ES": 71,
-     "Vila Velha, ES": 7,
+     "Vitória, ES": 72,
+     "Vila Velha, ES": 8,
      "Belo Horizonte": 1,
      "Santiago": 1,
      "Estocolmo": 1,
@@ -20906,7 +21151,7 @@
      "Espírito Santo": 6,
      "Guatemala": 1
     },
-    "total": 116,
+    "total": 118,
     "sem": 1,
     "exterior": 3
    },
@@ -20914,12 +21159,12 @@
     "ano": 2020,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 73,
+     "Vitória, ES": 74,
      "Armonk, NY": 1,
      "Oeiras": 1,
      "Salvador": 2,
      "Espírito Santo": 10,
-     "Vila Velha, ES": 9,
+     "Vila Velha, ES": 10,
      "Serra, ES": 19,
      "Belo Horizonte": 1,
      "São Paulo": 4,
@@ -20929,7 +21174,7 @@
      "Cariacica, ES": 1,
      "Guatemala": 1
     },
-    "total": 126,
+    "total": 128,
     "sem": 2,
     "exterior": 6
    },
@@ -20937,7 +21182,7 @@
     "ano": 2021,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 79,
+     "Vitória, ES": 81,
      "Armonk, NY": 1,
      "Nova York": 1,
      "Oeiras": 1,
@@ -20956,7 +21201,7 @@
      "Guatemala": 1,
      "Viana, ES": 1
     },
-    "total": 154,
+    "total": 156,
     "sem": 1,
     "exterior": 8
    },
@@ -20964,7 +21209,7 @@
     "ano": 2022,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 65,
+     "Vitória, ES": 67,
      "Armonk, NY": 1,
      "Nova York": 2,
      "Oeiras": 1,
@@ -20987,7 +21232,7 @@
      "Chile": 1,
      "Colatina, ES": 1
     },
-    "total": 176,
+    "total": 178,
     "sem": 6,
     "exterior": 14
    },
@@ -21000,7 +21245,7 @@
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Vitória, ES": 80,
+     "Vitória, ES": 82,
      "Espírito Santo": 18,
      "Santiago": 2,
      "Vila Velha, ES": 19,
@@ -21020,7 +21265,7 @@
      "Chile": 2,
      "Viana, ES": 1
     },
-    "total": 199,
+    "total": 201,
     "sem": 6,
     "exterior": 17
    },
@@ -21033,7 +21278,7 @@
      "Nova York": 3,
      "Oeiras": 1,
      "São Paulo": 22,
-     "Vitória, ES": 83,
+     "Vitória, ES": 85,
      "Santiago": 1,
      "Vila Velha, ES": 17,
      "Serra, ES": 21,
@@ -21051,7 +21296,7 @@
      "Porto": 1,
      "Chile": 2
     },
-    "total": 204,
+    "total": 206,
     "sem": 8,
     "exterior": 18
    },
@@ -21059,12 +21304,12 @@
     "ano": 2025,
     "pontos": {
      "Londres": 2,
-     "São Paulo": 30,
+     "São Paulo": 31,
      "Rio de Janeiro": 3,
      "Vila Velha, ES": 22,
      "Nova York": 3,
      "Oeiras": 1,
-     "Vitória, ES": 75,
+     "Vitória, ES": 76,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 21,
@@ -21081,7 +21326,7 @@
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 200,
+    "total": 202,
     "sem": 13,
     "exterior": 16
    },
@@ -21089,12 +21334,12 @@
     "ano": 2026,
     "pontos": {
      "Londres": 2,
-     "São Paulo": 28,
+     "São Paulo": 29,
      "Rio de Janeiro": 3,
      "Vila Velha, ES": 22,
      "Nova York": 3,
      "Oeiras": 1,
-     "Vitória, ES": 78,
+     "Vitória, ES": 79,
      "Santiago": 1,
      "Dublin": 1,
      "Serra, ES": 19,
@@ -21112,7 +21357,7 @@
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 196,
+    "total": 198,
     "sem": 17,
     "exterior": 18
    }
@@ -22431,6 +22676,19 @@
    "porte": null,
    "internacional": false,
    "url": "https://www.linkedin.com/search/results/companies/?keywords=Internet%20Testing%20Systems%20%28ITS%29",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
+   "nome": "Invillia",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=Invillia",
    "url_canonica": false,
    "vagas_url": null,
    "tamanho": null,
@@ -23954,11 +24212,11 @@
  "porte": [
   {
    "porte": "Não classificada",
-   "n": 110
+   "n": 111
   },
   {
    "porte": "Startup / scale-up",
-   "n": 26
+   "n": 27
   },
   {
    "porte": "Multinacional / BigTech",
@@ -23980,11 +24238,11 @@
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 162
+   "n": 163
   },
   {
    "setor": "Produto / scale-up / startup",
-   "n": 16
+   "n": 17
   },
   {
    "setor": "Fintech / banco",
@@ -24018,7 +24276,7 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 141
+   "n": 142
   },
   {
    "regiao": "Remoto / não-declarado",
@@ -24026,7 +24284,7 @@
   },
   {
    "regiao": "São Paulo",
-   "n": 21
+   "n": 22
   },
   {
    "regiao": "Outro (BR)",

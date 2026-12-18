@@ -6,8 +6,8 @@
  "dados_brutos": "https://ifesserra-lab.github.io/egressos/dados-abertos.html",
  "ano_base": 2026,
  "aviso": "Site experimental — dados preliminares, sujeitos a revisão.",
- "coorte": 216,
- "coorte_com_serie_salarial": 212,
+ "coorte": 218,
+ "coorte_com_serie_salarial": 214,
  "empresas": 317,
  "em_empregador_internacional": 19,
  "mediana_atual_reais": 10535,
@@ -66,12 +66,12 @@
   {
    "endpoint": "api/analise.json",
    "descricao": "Análises agregadas: clusters, sankey, funções, gênero, internacionalização, extensão.",
-   "kb": 20.8
+   "kb": 20.9
   },
   {
    "endpoint": "api/egressos/perfis.json",
    "descricao": "Perfil público de cada egresso: nome, curso, cargo, empresa, cidade e senioridade. Sem renda — a estimativa é por senioridade, no endpoint ao lado.",
-   "kb": 312.7
+   "kb": 316.4
   },
   {
    "endpoint": "api/egressos/renda-por-senioridade.json",

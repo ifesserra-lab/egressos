@@ -81,7 +81,7 @@
      "p25": 9876,
      "mediana": 14047,
      "p75": 20192,
-     "n_pessoas_no_grupo": 62,
+     "n_pessoas_no_grupo": 63,
      "cambio_aplicado": 5.1928,
      "observacao": "Nasce em dólar: passa pelo câmbio do ano e é trazido a reais do ano-base pelo IPCA. O câmbio variou 11,9% entre 2023 e 2026, e essa variação está aqui dentro. Só existe nos níveis em que o coorte tem pelo menos 5 pessoas."
     }
@@ -95,7 +95,7 @@
     {
      "trilha": "Software",
      "mediana": 12642,
-     "n_pessoas_no_grupo": 55
+     "n_pessoas_no_grupo": 56
     }
    ]
   },

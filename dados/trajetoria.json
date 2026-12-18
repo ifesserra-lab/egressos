@@ -22,7 +22,7 @@
   },
   {
    "ano": 2013,
-   "n": 20,
+   "n": 21,
    "med_real": 2758,
    "med_nominal": 1346,
    "sm_ano": 678.0,
@@ -35,7 +35,7 @@
   },
   {
    "ano": 2014,
-   "n": 25,
+   "n": 26,
    "med_real": 2829,
    "med_nominal": 1469,
    "sm_ano": 724.0,
@@ -48,7 +48,7 @@
   },
   {
    "ano": 2015,
-   "n": 38,
+   "n": 39,
    "med_real": 3673,
    "med_nominal": 2079,
    "sm_ano": 788.0,
@@ -61,7 +61,7 @@
   },
   {
    "ano": 2016,
-   "n": 52,
+   "n": 53,
    "med_real": 3539,
    "med_nominal": 2178,
    "sm_ano": 880.0,
@@ -74,7 +74,7 @@
   },
   {
    "ano": 2017,
-   "n": 60,
+   "n": 61,
    "med_real": 3129,
    "med_nominal": 1992,
    "sm_ano": 937.0,
@@ -87,7 +87,7 @@
   },
   {
    "ano": 2018,
-   "n": 88,
+   "n": 89,
    "med_real": 3455,
    "med_nominal": 2280,
    "sm_ano": 954.0,
@@ -100,20 +100,20 @@
   },
   {
    "ano": 2019,
-   "n": 103,
+   "n": 105,
    "med_real": 3146,
    "med_nominal": 2154,
    "sm_ano": 998.0,
    "em_sm": 2.16,
    "acima_sm_nominal": 1156,
-   "p25_sm": 1.62,
+   "p25_sm": 1.54,
    "p75_sm": 3.08,
    "usd": 546,
    "acima_usd": 293
   },
   {
    "ano": 2020,
-   "n": 117,
+   "n": 119,
    "med_real": 4349,
    "med_nominal": 3073,
    "sm_ano": 1044.5,
@@ -126,7 +126,7 @@
   },
   {
    "ano": 2021,
-   "n": 145,
+   "n": 147,
    "med_real": 5816,
    "med_nominal": 4451,
    "sm_ano": 1100.0,
@@ -139,7 +139,7 @@
   },
   {
    "ano": 2022,
-   "n": 167,
+   "n": 169,
    "med_real": 6158,
    "med_nominal": 5150,
    "sm_ano": 1212.0,
@@ -152,7 +152,7 @@
   },
   {
    "ano": 2023,
-   "n": 192,
+   "n": 194,
    "med_real": 5793,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -165,7 +165,7 @@
   },
   {
    "ano": 2024,
-   "n": 198,
+   "n": 200,
    "med_real": 7985,
    "med_nominal": 7290,
    "sm_ano": 1412.0,
@@ -178,7 +178,7 @@
   },
   {
    "ano": 2025,
-   "n": 200,
+   "n": 202,
    "med_real": 7883,
    "med_nominal": 7557,
    "sm_ano": 1518.0,
@@ -191,7 +191,7 @@
   },
   {
    "ano": 2026,
-   "n": 193,
+   "n": 195,
    "med_real": 10535,
    "med_nominal": 10535,
    "sm_ano": 1621.0,
@@ -550,12 +550,12 @@
   },
   {
    "senioridade": "Pleno",
-   "nacional": 60,
+   "nacional": 61,
    "internacional": 4
   },
   {
    "senioridade": "Sênior",
-   "nacional": 51,
+   "nacional": 52,
    "internacional": 12
   },
   {
@@ -566,7 +566,7 @@
  ],
  "internacional": {
   "hoje": 19,
-  "total": 213,
+  "total": 215,
   "sem_emprego_atual": 3,
   "senior_ou_acima": 15
  },
@@ -587,7 +587,7 @@
   },
   {
    "faixa": "3–6×",
-   "n": 57
+   "n": 58
   },
   {
    "faixa": "6–9×",
@@ -595,7 +595,7 @@
   },
   {
    "faixa": "9–12×",
-   "n": 9
+   "n": 10
   },
   {
    "faixa": "12–15×",
@@ -608,7 +608,7 @@
  ],
  "crescimento": {
   "minimo": 0.5,
-  "central": 4.6,
+  "central": 4.7,
   "rotulo_central": "mediana",
   "ressalva_do_rotulo": "O KPI de origem chama este valor de `cresc_medio`; a página o rotula como mediana desde a primeira versão. A mediana aritmética dos 49 perfis é 7,0. Reconciliar os dois é decisão de método, não de layout.",
   "maximo": 18.2

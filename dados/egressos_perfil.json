@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 216
+   "n_egressos": 218
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -2392,6 +2392,126 @@
    ]
   },
   {
+   "nome": "Carlos Guilherme Felismino Pedroni",
+   "monograma": "CP",
+   "curso": "bsi",
+   "cargo_atual": "Gerente Geral de Tecnologia",
+   "empresa_atual": "AEVO",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/carlos-guilherme-felismino-pedroni-b0aa14141/",
+   "na_empresa_atual_desde": "2019-03",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 8,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Gerente Geral de Tecnologia",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2021-09",
+     "fim": null,
+     "duracao": "5 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Coordenador técnico",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2020-09",
+     "fim": "2021-09",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Analista Desenvolvedor",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2019-08",
+     "fim": "2020-09",
+     "duracao": "1 ano 2 meses",
+     "local": "Vitória e Região",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "AEVO",
+     "tipo": "Estágio",
+     "inicio": "2019-03",
+     "fim": "2019-08",
+     "duracao": "6 meses",
+     "local": "Vitória e Região",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário Pesquisador",
+     "empresa": "LabTel - Laboratório de Telecomunicações (UFES)",
+     "tipo": "Estágio",
+     "inicio": "2018-05",
+     "fim": "2019-03",
+     "duracao": "11 meses",
+     "local": "Vitória e Região",
+     "area": "academico"
+    },
+    {
+     "cargo": "Assistente administrativo",
+     "empresa": "PicPay",
+     "tipo": "Full-time",
+     "inicio": "2017-08",
+     "fim": "2018-01",
+     "duracao": "6 meses",
+     "local": "Vitória e Região",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Tribunal Regional do Trabalho do ES",
+     "tipo": "Estágio",
+     "inicio": "2015-08",
+     "fim": "2017-07",
+     "duracao": "2 anos",
+     "local": "Vitória, ES · Presencial",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "SEDU",
+     "tipo": "Estágio",
+     "inicio": "2013-02",
+     "fim": "2015-02",
+     "duracao": "2 anos 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Menor Aprendiz",
+     "empresa": "Vale",
+     "tipo": "Aprendizagem",
+     "inicio": "2013-01",
+     "fim": "2014-01",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória e Região",
+     "area": "academico"
+    },
+    {
+     "cargo": "Fundador",
+     "empresa": "Games House",
+     "tipo": "Full-time",
+     "inicio": "2012-06",
+     "fim": "2013-05",
+     "duracao": "1 ano",
+     "local": "Vitória e Região",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
    "nome": "Cassiano Kunsch das Neves",
    "monograma": "CN",
    "curso": "bsi",
@@ -3959,6 +4079,76 @@
      "fim": "2018-10",
      "duracao": "4 meses",
      "local": "Vila Velha, Espirito Santo",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Emanuel Medeiros Claudino",
+   "monograma": "EC",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor de software",
+   "empresa_atual": "Invillia",
+   "local_atual": "São Paulo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/emanuel-medeiros-claudino-1183a5b8/",
+   "na_empresa_atual_desde": "2025-09",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Invillia",
+     "tipo": "Full-time",
+     "inicio": "2025-09",
+     "fim": null,
+     "duracao": "1 ano 4 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Líder técnico de software",
+     "empresa": "PD Case Informática Ltda",
+     "tipo": "Full-time",
+     "inicio": "2025-06",
+     "fim": "2025-09",
+     "duracao": "4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Desenvolvedor Java",
+     "empresa": "PD Case Informática Ltda",
+     "tipo": "Full-time",
+     "inicio": "2021-08",
+     "fim": "2025-06",
+     "duracao": "3 anos 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Leds - Ifes",
+     "tipo": "Estágio",
+     "inicio": "2021-03",
+     "fim": "2021-07",
+     "duracao": "5 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Suporte técnico",
+     "empresa": "Consys | Sistema Para Drogarias",
+     "tipo": "Estágio",
+     "inicio": "2018-09",
+     "fim": "2020-09",
+     "duracao": "2 anos 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
      "area": "dev"
     }
    ]

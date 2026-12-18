@@ -11,12 +11,12 @@
     "formandos_na_fila": 213,
     "processados_pela_coleta": 210,
     "confirmados_pela_coleta": 207,
-    "confirmados_a_mao": 32,
+    "confirmados_a_mao": 34,
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 216,
-    "so_na_coleta": 42,
+    "no_estudo_original": 218,
+    "so_na_coleta": 40,
     "identificados": 258,
     "sem_emprego_atual": 3
    },
@@ -34,12 +34,12 @@
      "n": 7
     },
     {
-     "texto": "Software Engineer",
+     "texto": "Desenvolvedor de software",
      "n": 6
     },
     {
-     "texto": "Desenvolvedor de software",
-     "n": 5
+     "texto": "Software Engineer",
+     "n": 6
     },
     {
      "texto": "Engenheiro de dados",
@@ -84,12 +84,12 @@
      "n": 7
     },
     {
-     "texto": "Software Engineer",
+     "texto": "Desenvolvedor de software",
      "n": 6
     },
     {
-     "texto": "Desenvolvedor de software",
-     "n": 5
+     "texto": "Software Engineer",
+     "n": 6
     },
     {
      "texto": "Engenheiro de dados",
@@ -716,6 +716,10 @@
      "n": 1
     },
     {
+     "texto": "Gerente Geral de Tecnologia",
+     "n": 1
+    },
+    {
      "texto": "Instrutora de TI",
      "n": 1
     },
@@ -728,19 +732,11 @@
      "n": 1
     },
     {
-     "texto": "Aluno",
-     "n": 1
-    },
-    {
      "texto": "Machine Learning Researcher",
      "n": 1
     },
     {
      "texto": "Analista Bancário - Sistemas",
-     "n": 1
-    },
-    {
-     "texto": "Suporte técnico",
      "n": 1
     },
     {
@@ -766,16 +762,16 @@
    ],
    "empresas": [
     {
+     "texto": "AEVO",
+     "n": 6
+    },
+    {
      "texto": "Grupo Autoglass",
      "n": 6
     },
     {
      "texto": "Leds - Ifes",
      "n": 6
-    },
-    {
-     "texto": "AEVO",
-     "n": 5
     },
     {
      "texto": "PicPay",
@@ -825,7 +821,7 @@
      "de": 258
     },
     "jornada": {
-     "com": 199,
+     "com": 200,
      "de": 207
     }
    },
@@ -2088,11 +2084,96 @@
     {
      "nome": "Carlos Guilherme Felismino Pedroni",
      "monograma": "CP",
-     "cargo": "Aluno",
-     "empresa": "Ifes - Instituto Federal do Espírito Santo",
-     "local": "Cariacica, Espírito Santo, Brazil",
-     "linkedin": "https://www.linkedin.com/in/guilherme-pedroni-47b29a2a9/",
-     "jornada": []
+     "cargo": "Gerente Geral de Tecnologia",
+     "empresa": "AEVO",
+     "local": "Serra, Espírito Santo, Brasil",
+     "linkedin": "https://www.linkedin.com/in/carlos-guilherme-felismino-pedroni-b0aa14141/",
+     "jornada": [
+      {
+       "cargo": "Gerente Geral de Tecnologia",
+       "empresa": "AEVO",
+       "inicio": "2021-09",
+       "duracao": "5 anos 4 meses",
+       "local": "Vitória, Espírito Santo, Brasil"
+      },
+      {
+       "cargo": "Coordenador técnico",
+       "empresa": "AEVO",
+       "inicio": "2020-09",
+       "fim": "2021-09",
+       "duracao": "1 ano 1 mês",
+       "local": "Vitória, Espírito Santo, Brasil"
+      },
+      {
+       "cargo": "Analista Desenvolvedor",
+       "empresa": "AEVO",
+       "inicio": "2019-08",
+       "fim": "2020-09",
+       "duracao": "1 ano 2 meses",
+       "local": "Vitória e Região"
+      },
+      {
+       "cargo": "Estagiário",
+       "empresa": "AEVO",
+       "inicio": "2019-03",
+       "fim": "2019-08",
+       "duracao": "6 meses",
+       "local": "Vitória e Região"
+      },
+      {
+       "cargo": "Gerente Geral de Tecnologia",
+       "empresa": "AEVO Innovate",
+       "inicio": "2019-02",
+       "duracao": "7 anos 11 meses"
+      },
+      {
+       "cargo": "Estagiário Pesquisador",
+       "empresa": "LabTel - Laboratório de Telecomunicações (UFES)",
+       "inicio": "2018-05",
+       "fim": "2019-03",
+       "duracao": "11 meses",
+       "local": "Vitória e Região"
+      },
+      {
+       "cargo": "Assistente administrativo",
+       "empresa": "PicPay",
+       "inicio": "2017-08",
+       "fim": "2018-01",
+       "duracao": "6 meses",
+       "local": "Vitória e Região"
+      },
+      {
+       "cargo": "Estagiário",
+       "empresa": "Tribunal Regional do Trabalho do ES",
+       "inicio": "2015-08",
+       "fim": "2017-07",
+       "duracao": "2 anos"
+      },
+      {
+       "cargo": "Estagiário",
+       "empresa": "SEDU",
+       "inicio": "2013-02",
+       "fim": "2015-02",
+       "duracao": "2 anos 1 mês",
+       "local": "Serra, Espírito Santo, Brasil"
+      },
+      {
+       "cargo": "Menor Aprendiz",
+       "empresa": "Vale",
+       "inicio": "2013-01",
+       "fim": "2014-01",
+       "duracao": "1 ano 1 mês",
+       "local": "Vitória e Região"
+      },
+      {
+       "cargo": "Fundador",
+       "empresa": "Games House",
+       "inicio": "2012-06",
+       "fim": "2013-05",
+       "duracao": "1 ano",
+       "local": "Vitória e Região"
+      }
+     ]
     },
     {
      "nome": "Carlos Henrique Costa Matos",
@@ -2949,15 +3030,47 @@
     {
      "nome": "Emanuel Medeiros Claudino",
      "monograma": "EC",
-     "cargo": "Suporte técnico",
-     "empresa": "Consys - Consultoria e Sistemas",
-     "local": "Serra, Espírito Santo, Brazil",
-     "linkedin": "https://www.linkedin.com/in/emanuel-medeiros-claudino-b2bb55209/",
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Invillia",
+     "local": "Brasil",
+     "linkedin": "https://www.linkedin.com/in/emanuel-medeiros-claudino-1183a5b8/",
      "jornada": [
       {
+       "cargo": "Desenvolvedor de software",
+       "empresa": "Invillia",
+       "inicio": "2025-09",
+       "duracao": "1 ano 4 meses",
+       "local": "São Paulo, Brasil"
+      },
+      {
+       "cargo": "Líder técnico de software",
+       "empresa": "PD Case Informática Ltda",
+       "inicio": "2025-06",
+       "fim": "2025-09",
+       "duracao": "4 meses",
+       "local": "Vitória, Espírito Santo, Brasil"
+      },
+      {
+       "cargo": "Desenvolvedor Java",
+       "empresa": "PD Case Informática Ltda",
+       "inicio": "2021-08",
+       "fim": "2025-06",
+       "duracao": "3 anos 11 meses",
+       "local": "Vitória, Espírito Santo, Brasil"
+      },
+      {
+       "cargo": "Desenvolvedor de software",
+       "empresa": "Leds - Ifes",
+       "inicio": "2021-03",
+       "fim": "2021-07",
+       "duracao": "5 meses",
+       "local": "Serra, Espírito Santo, Brasil"
+      },
+      {
        "cargo": "Suporte técnico",
-       "empresa": "Consys - Consultoria e Sistemas",
-       "tipo": "Estágio",
+       "empresa": "Consys | Sistema Para Drogarias",
+       "inicio": "2018-09",
+       "fim": "2020-09",
        "duracao": "2 anos 1 mês",
        "local": "Vila Velha, Espírito Santo, Brasil"
       }
@@ -9800,20 +9913,20 @@
     }
    ],
    "cargos_no_tempo": {
-    "pessoas": 199,
-    "cargos_distintos": 503,
+    "pessoas": 200,
+    "cargos_distintos": 509,
     "cargos": [
      {
       "texto": "Estagiário",
-      "ocuparam": 32,
+      "ocuparam": 33,
       "primeiro": 23,
       "atual": 2
      },
      {
       "texto": "Desenvolvedor de software",
-      "ocuparam": 19,
+      "ocuparam": 20,
       "primeiro": 8,
-      "atual": 5
+      "atual": 6
      },
      {
       "texto": "Estagiário de TI",
@@ -9858,6 +9971,12 @@
       "atual": 0
      },
      {
+      "texto": "Analista Desenvolvedor",
+      "ocuparam": 9,
+      "primeiro": 0,
+      "atual": 4
+     },
+     {
       "texto": "Analista de dados",
       "ocuparam": 9,
       "primeiro": 2,
@@ -9874,12 +9993,6 @@
       "ocuparam": 8,
       "primeiro": 0,
       "atual": 6
-     },
-     {
-      "texto": "Analista Desenvolvedor",
-      "ocuparam": 8,
-      "primeiro": 0,
-      "atual": 4
      },
      {
       "texto": "Desenvolvedor",
@@ -9903,12 +10016,6 @@
       "texto": "Desenvolvedor Fullstack",
       "ocuparam": 5,
       "primeiro": 1,
-      "atual": 1
-     },
-     {
-      "texto": "Suporte técnico",
-      "ocuparam": 5,
-      "primeiro": 4,
       "atual": 1
      },
      {
@@ -9939,6 +10046,12 @@
       "texto": "Pesquisador",
       "ocuparam": 5,
       "primeiro": 2,
+      "atual": 0
+     },
+     {
+      "texto": "Suporte técnico",
+      "ocuparam": 5,
+      "primeiro": 4,
       "atual": 0
      },
      {
@@ -10041,6 +10154,12 @@
       "texto": "Analista de sistema",
       "ocuparam": 3,
       "primeiro": 1,
+      "atual": 0
+     },
+     {
+      "texto": "Assistente administrativo",
+      "ocuparam": 3,
+      "primeiro": 2,
       "atual": 0
      },
      {
@@ -10176,12 +10295,6 @@
       "atual": 0
      },
      {
-      "texto": "Assistente administrativo",
-      "ocuparam": 2,
-      "primeiro": 2,
-      "atual": 0
-     },
-     {
       "texto": "Auxiliar administrativo",
       "ocuparam": 2,
       "primeiro": 2,
@@ -10191,6 +10304,12 @@
       "texto": "Auxiliar de escritório",
       "ocuparam": 2,
       "primeiro": 2,
+      "atual": 0
+     },
+     {
+      "texto": "Desenvolvedor Java",
+      "ocuparam": 2,
+      "primeiro": 0,
       "atual": 0
      },
      {
@@ -10687,6 +10806,12 @@
      },
      {
       "texto": "Game Designer & Programadora",
+      "ocuparam": 1,
+      "primeiro": 0,
+      "atual": 1
+     },
+     {
+      "texto": "Gerente Geral de Tecnologia",
       "ocuparam": 1,
       "primeiro": 0,
       "atual": 1
@@ -11334,6 +11459,12 @@
       "atual": 0
      },
      {
+      "texto": "Coordenador técnico",
+      "ocuparam": 1,
+      "primeiro": 0,
+      "atual": 0
+     },
+     {
       "texto": "Cybersecurity Analyst I",
       "ocuparam": 1,
       "primeiro": 0,
@@ -11509,12 +11640,6 @@
      },
      {
       "texto": "Desenvolvedor Fullstack Pleno / Team Leader",
-      "ocuparam": 1,
-      "primeiro": 0,
-      "atual": 0
-     },
-     {
-      "texto": "Desenvolvedor Java",
       "ocuparam": 1,
       "primeiro": 0,
       "atual": 0
@@ -11934,6 +12059,12 @@
       "atual": 0
      },
      {
+      "texto": "Estagiário Pesquisador",
+      "ocuparam": 1,
+      "primeiro": 0,
+      "atual": 0
+     },
+     {
       "texto": "Estagiário QA",
       "ocuparam": 1,
       "primeiro": 1,
@@ -12186,6 +12317,12 @@
       "atual": 0
      },
      {
+      "texto": "Fundador",
+      "ocuparam": 1,
+      "primeiro": 1,
+      "atual": 0
+     },
+     {
       "texto": "Gerente operacional",
       "ocuparam": 1,
       "primeiro": 0,
@@ -12306,6 +12443,12 @@
       "atual": 0
      },
      {
+      "texto": "Líder técnico de software",
+      "ocuparam": 1,
+      "primeiro": 0,
+      "atual": 0
+     },
+     {
       "texto": "Maintenance and Engineering Management",
       "ocuparam": 1,
       "primeiro": 0,
@@ -12325,6 +12468,12 @@
      },
      {
       "texto": "Membro Voluntário no Laboratório de Extensão e Desenvolvimento de Software",
+      "ocuparam": 1,
+      "primeiro": 0,
+      "atual": 0
+     },
+     {
+      "texto": "Menor Aprendiz",
       "ocuparam": 1,
       "primeiro": 0,
       "atual": 0
@@ -13554,6 +13703,66 @@
       ]
      },
      {
+      "nome": "Carlos Guilherme Felismino Pedroni",
+      "passos": [
+       {
+        "ano": "2012",
+        "cargo": "Fundador",
+        "em_curso": false
+       },
+       {
+        "ano": "2013",
+        "cargo": "Menor Aprendiz",
+        "em_curso": false
+       },
+       {
+        "ano": "2013",
+        "cargo": "Estagiário",
+        "em_curso": false
+       },
+       {
+        "ano": "2015",
+        "cargo": "Estagiário",
+        "em_curso": false
+       },
+       {
+        "ano": "2017",
+        "cargo": "Assistente administrativo",
+        "em_curso": false
+       },
+       {
+        "ano": "2018",
+        "cargo": "Estagiário Pesquisador",
+        "em_curso": false
+       },
+       {
+        "ano": "2019",
+        "cargo": "Gerente Geral de Tecnologia",
+        "em_curso": true
+       },
+       {
+        "ano": "2019",
+        "cargo": "Estagiário",
+        "em_curso": false
+       },
+       {
+        "ano": "2019",
+        "cargo": "Analista Desenvolvedor",
+        "em_curso": false
+       },
+       {
+        "ano": "2020",
+        "cargo": "Coordenador técnico",
+        "em_curso": false
+       },
+       {
+        "ano": "2021",
+        "cargo": "Gerente Geral de Tecnologia",
+        "em_curso": true
+       }
+      ]
+     },
+     {
       "nome": "Carlos Henrique Costa Matos",
       "passos": [
        {
@@ -14102,8 +14311,28 @@
       "nome": "Emanuel Medeiros Claudino",
       "passos": [
        {
-        "ano": null,
+        "ano": "2018",
         "cargo": "Suporte técnico",
+        "em_curso": false
+       },
+       {
+        "ano": "2021",
+        "cargo": "Desenvolvedor de software",
+        "em_curso": false
+       },
+       {
+        "ano": "2021",
+        "cargo": "Desenvolvedor Java",
+        "em_curso": false
+       },
+       {
+        "ano": "2025",
+        "cargo": "Líder técnico de software",
+        "em_curso": false
+       },
+       {
+        "ano": "2025",
+        "cargo": "Desenvolvedor de software",
         "em_curso": true
        }
       ]
@@ -18388,23 +18617,23 @@
     },
     {
      "texto": "Leds - Ifes",
-     "pessoas": 22,
+     "pessoas": 23,
      "hoje": 6
     },
     {
      "texto": "Vale",
-     "pessoas": 12,
+     "pessoas": 13,
      "hoje": 5
+    },
+    {
+     "texto": "AEVO",
+     "pessoas": 11,
+     "hoje": 6
     },
     {
      "texto": "Morpheus Jr.",
      "pessoas": 11,
      "hoje": 0
-    },
-    {
-     "texto": "AEVO",
-     "pessoas": 10,
-     "hoje": 5
     },
     {
      "texto": "FATTO Consultoria e Sistemas",
@@ -18428,16 +18657,16 @@
     },
     {
      "texto": "PicPay",
-     "pessoas": 6,
+     "pessoas": 7,
      "hoje": 4
     },
     {
-     "texto": "LexisNexis Risk Solutions",
-     "pessoas": 6,
+     "texto": "PD Case Informática Ltda",
+     "pessoas": 7,
      "hoje": 3
     },
     {
-     "texto": "PD Case Informática Ltda",
+     "texto": "LexisNexis Risk Solutions",
      "pessoas": 6,
      "hoje": 3
     },
@@ -18450,6 +18679,11 @@
      "texto": "Code n'App",
      "pessoas": 6,
      "hoje": 2
+    },
+    {
+     "texto": "AEVO Innovate",
+     "pessoas": 5,
+     "hoje": 4
     },
     {
      "texto": "CONEXOS Consultoria e Sistemas Ltda",
@@ -18470,11 +18704,6 @@
      "texto": "Grupo Autoglass",
      "pessoas": 4,
      "hoje": 4
-    },
-    {
-     "texto": "AEVO Innovate",
-     "pessoas": 4,
-     "hoje": 3
     },
     {
      "texto": "FORTLEV",
@@ -18577,12 +18806,12 @@
      "hoje": 1
     },
     {
-     "texto": "Consys - Consultoria e Sistemas",
+     "texto": "Infosis Consultoria e Sistemas",
      "pessoas": 3,
      "hoje": 1
     },
     {
-     "texto": "Infosis Consultoria e Sistemas",
+     "texto": "LabTel - Laboratório de Telecomunicações (UFES)",
      "pessoas": 3,
      "hoje": 1
     },
@@ -18742,12 +18971,12 @@
      "hoje": 1
     },
     {
-     "texto": "LYNX PROCESS",
+     "texto": "Invillia",
      "pessoas": 2,
      "hoje": 1
     },
     {
-     "texto": "LabTel - Laboratório de Telecomunicações (UFES)",
+     "texto": "LYNX PROCESS",
      "pessoas": 2,
      "hoje": 1
     },
@@ -18772,6 +19001,11 @@
      "hoje": 1
     },
     {
+     "texto": "Tribunal Regional do Trabalho do ES",
+     "pessoas": 2,
+     "hoje": 1
+    },
+    {
      "texto": "W3.Care",
      "pessoas": 2,
      "hoje": 1
@@ -18788,6 +19022,11 @@
     },
     {
      "texto": "Cedisa Central de Aço",
+     "pessoas": 2,
+     "hoje": 0
+    },
+    {
+     "texto": "Consys - Consultoria e Sistemas",
      "pessoas": 2,
      "hoje": 0
     },
@@ -19402,11 +19641,6 @@
      "hoje": 1
     },
     {
-     "texto": "Tribunal Regional do Trabalho do ES",
-     "pessoas": 1,
-     "hoje": 1
-    },
-    {
      "texto": "UFES",
      "pessoas": 1,
      "hoje": 1
@@ -19677,6 +19911,11 @@
      "hoje": 0
     },
     {
+     "texto": "Consys | Sistema Para Drogarias",
+     "pessoas": 1,
+     "hoje": 0
+    },
+    {
      "texto": "Contractor Engenharia Ltda.",
      "pessoas": 1,
      "hoje": 0
@@ -19822,6 +20061,11 @@
      "hoje": 0
     },
     {
+     "texto": "Games House",
+     "pessoas": 1,
+     "hoje": 0
+    },
+    {
      "texto": "Gigasat Internet",
      "pessoas": 1,
      "hoje": 0
@@ -19943,11 +20187,6 @@
     },
     {
      "texto": "Intelliway",
-     "pessoas": 1,
-     "hoje": 0
-    },
-    {
-     "texto": "Invillia",
      "pessoas": 1,
      "hoje": 0
     },
@@ -20228,6 +20467,11 @@
     },
     {
      "texto": "Roca Sanitários Brasil",
+     "pessoas": 1,
+     "hoje": 0
+    },
+    {
+     "texto": "SEDU",
      "pessoas": 1,
      "hoje": 0
     },
