@@ -21,13 +21,16 @@ o resto do estudo deflaciona por IPCA (é o índice geral). Os dois ficam no JSO
 Uso:  python pipeline/ibge_series.py            (baixa e grava)
       python pipeline/ibge_series.py --offline  (só recalcula a partir do cache em data/_cache_ibge/)
 
-Se a rede falhar e houver cache, usa o cache e avisa. Se não houver, aborta — o pipeline
+Se a fonte falhar, tenta de novo algumas vezes. Persistindo a falha, usa o cache e avisa. Sem cache, aborta — o pipeline
 NÃO deve seguir com número inventado.
 """
 from __future__ import annotations
 
+import http.client
 import json
+import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -39,6 +42,14 @@ CACHE = BASE / "data" / "_cache_ibge"
 
 ANO_BASE = 2026          # tudo que for "em R$ de X" usa este ano
 ANO_INI  = 2011          # o pipeline salarial começa aqui
+
+#: Segundos de espera antes de cada nova tentativa. A recusa do SIDRA costuma ser passageira (403 isolado
+#: em 2026-12-18). Com TEMPO_LIMITE, o pior caso das quatro séries soma ~14 min, dentro dos 30 do job.
+ESPERAS = (5, 20)
+TEMPO_LIMITE = 60
+
+#: O que conta como falha da fonte. `ValueError` cobre a página de erro em HTML servida com status 200.
+FALHAS = (urllib.error.URLError, http.client.HTTPException, OSError, ValueError)
 
 SIDRA = "https://apisidra.ibge.gov.br/values/t/{t}/n1/all/v/{v}/p/all"
 IPEA  = "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='{s}')"
@@ -59,27 +70,39 @@ FONTES = {
 }
 
 
+def _da_rede(key):
+    """Baixa, confere que é JSON e só então guarda a cópia: resposta ruim não substitui cópia boa."""
+    with urllib.request.urlopen(FONTES[key]["url"], timeout=TEMPO_LIMITE) as r:
+        raw = r.read().decode("utf-8")
+    serie = json.loads(raw)
+    CACHE.mkdir(parents=True, exist_ok=True)
+    (CACHE / FONTES[key]["cache"]).write_text(raw, encoding="utf-8")
+    print(f"  [rede ] {key}  ({len(raw)//1024} KB)")
+    return serie
+
+
 def baixa(key, offline=False):
-    """Retorna o JSON bruto da fonte. Usa cache quando offline ou quando a rede falha."""
-    meta = FONTES[key]
-    cache = CACHE / meta["cache"]
+    """Retorna o JSON bruto da fonte. Usa cache quando offline ou quando a fonte falha em todas as tentativas."""
+    cache = CACHE / FONTES[key]["cache"]
     if offline:
         if not cache.exists():
             raise FileNotFoundError(f"--offline pedido, mas não há cache em {cache}")
         print(f"  [cache] {key}")
         return json.loads(cache.read_text(encoding="utf-8"))
-    try:
-        with urllib.request.urlopen(meta["url"], timeout=90) as r:
-            raw = r.read().decode("utf-8")
-        CACHE.mkdir(parents=True, exist_ok=True)
-        cache.write_text(raw, encoding="utf-8")
-        print(f"  [rede ] {key}  ({len(raw)//1024} KB)")
-        return json.loads(raw)
-    except (urllib.error.URLError, TimeoutError, OSError) as e:
-        if cache.exists():
-            print(f"  [cache] {key}  (rede falhou: {e})")
-            return json.loads(cache.read_text(encoding="utf-8"))
-        raise RuntimeError(f"{key} indisponível e sem cache em {cache}: {e}") from e
+    for espera in (*ESPERAS, None):
+        try:
+            return _da_rede(key)
+        except FALHAS as e:
+            falha = e
+        if espera is not None:
+            print(f"  [falha] {key}: {falha} — nova tentativa em {espera} s")
+            time.sleep(espera)
+    if not cache.exists():
+        raise RuntimeError(f"{key} indisponível e sem cache em {cache}: {falha}") from falha
+    print(f"  [cache] {key}  (fonte falhou: {falha})")
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::warning::{key}: a fonte falhou ({falha}); usada a última cópia guardada, que pode não ter o mês novo")
+    return json.loads(cache.read_text(encoding="utf-8"))
 
 
 def parse_sidra(raw):
