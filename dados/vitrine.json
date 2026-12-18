@@ -3,15 +3,15 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 218,
+  "n": 226,
   "exterior_hoje": 12,
   "ja_atuaram_fora": 18,
-  "empresas": 162,
+  "empresas": 166,
   "bigtech": 22,
   "lideranca": 22,
-  "bolsistas": 51,
-  "com_formacao": 184,
-  "sem_emprego_atual": 3
+  "bolsistas": 59,
+  "com_formacao": 197,
+  "sem_emprego_atual": 6
  },
  "perfis": [
   {
@@ -7336,6 +7336,97 @@
    "inicio_carreira": "2021-05"
   },
   {
+   "nome": "Amanda Ferreira de Souza",
+   "monograma": "AS",
+   "tom": 172,
+   "curso": "bsi",
+   "cargo": "Analista de Suporte Junior",
+   "empresa": "Athenas Tecnologia em Softwares",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Suporte Junior",
+     "empresa": "Athenas Tecnologia em Softwares",
+     "tipo": "Full-time",
+     "de": "2024-01",
+     "ate": null,
+     "duracao": "3 anos",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empresa": "Senac Espírito Santo",
+     "tipo": "Full-time",
+     "de": "2026-05",
+     "ate": null,
+     "duracao": "8 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "Instrutora de TI no programa Jovem Programadora, programa afirmativo de gênero voltado à formação de jovens mulheres na área de tecnologia e programação.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": "",
+     "simultanea": true
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empresa": "Instituto João XXIII",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-12",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "Instrutora de informática básica para alunos da comunidade, com afirmativa de 80% das vagas para mulheres.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiária",
+     "empresa": "Prosperi",
+     "tipo": "Estágio",
+     "de": "2022-01",
+     "ate": "2024-01",
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiária Suprimentos",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "de": "2020-02",
+     "ate": "2021-11",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitoria, Brazil Metropolitan Area",
+     "descricao": "Vitoria, Brazil Metropolitan Area - Administração do fluxo de informações entre ferramenta Web e ERP SAP; - Acompanhamento e manutenção de Indicadores Power BI; - Automatização de tarefas através do Power Automate e Power Apps; - Participação de projetos que visam otimizar e auto",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2022-01"
+  },
+  {
    "nome": "Ana Elisa Rezende",
    "monograma": "AR",
    "tom": 28,
@@ -8546,6 +8637,97 @@
    "inicio_carreira": "2023-03"
   },
   {
+   "nome": "Arthur Delpupo Coelho",
+   "monograma": "AC",
+   "tom": 28,
+   "curso": "bsi",
+   "cargo": "Analista de Sistemas - ABAP",
+   "empresa": "FORTLEV",
+   "lugar": "Serra, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Sistemas - ABAP",
+     "empresa": "FORTLEV",
+     "tipo": "Full-time",
+     "de": "2026-04",
+     "ate": null,
+     "duracao": "9 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Analista de Sistemas Jr. com foco em desenvolvimento ABAP na Fortlev. Atuando na criação, sustentação e otimização de processos SAP, com base técnica em soluções integradas.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Analista de integração",
+     "empresa": "Triágil",
+     "tipo": "Full-time",
+     "de": "2024-12",
+     "ate": null,
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": "",
+     "simultanea": true
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento",
+     "empresa": "Triágil",
+     "tipo": "Estágio",
+     "de": "2024-04",
+     "ate": "2024-12",
+     "duracao": "9 meses",
+     "local": "Vitória, ES · Híbrido",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "de": "2023-03",
+     "ate": "2025-05",
+     "duracao": "2 anos 3 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor Django",
+     "empresa": "Leds - Ifes",
+     "tipo": "Estágio",
+     "de": "2022-07",
+     "ate": "2024-05",
+     "duracao": "1 ano 11 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Desconhecida",
+   "setor_do_empregador": "?",
+   "origem_do_empregador": null,
+   "inicio_carreira": "2022-07"
+  },
+  {
    "nome": "Beatriz Auer Mariano",
    "monograma": "BM",
    "tom": 205,
@@ -9252,6 +9434,109 @@
    "inicio_carreira": "2017-10"
   },
   {
+   "nome": "Carlos Henrique Costa Matos",
+   "monograma": "CM",
+   "tom": 255,
+   "curso": "bsi",
+   "cargo": "Machine Learning Researcher",
+   "empresa": "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "lugar": "Remoto",
+   "regiao": "Remoto / Brasil",
+   "pais": "Brasil",
+   "bandeira": "🌎",
+   "trilha": "Academia",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Machine Learning Researcher",
+     "empresa": "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+     "tipo": "Contract",
+     "de": "2025-01",
+     "ate": null,
+     "duracao": "2 anos",
+     "local": "Brasil",
+     "descricao": "Rock recognition and tracking based on their texture using neural networks.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Scientific Initiation (Volunteer)",
+     "empresa": "Laboratório de Extensão e Desenvolvimento de Soluções(LEDS)",
+     "tipo": "Voluntário",
+     "de": "2023-02",
+     "ate": "2024-12",
+     "duracao": "1 ano 11 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Image processing and development of Convolutional Neural Networks to identify the ripening stages of pink pepper and count the fruits. Data collection of gestures using MediaPipe, creation of a neural network for gesture recognition, enabling writing, changing slides, erasing, an",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Scientific Initiation",
+     "empresa": "Laboratório de Extensão e Desenvolvimento de Soluções(LEDS)",
+     "tipo": "Bolsa",
+     "de": "2023-07",
+     "ate": "2024-02",
+     "duracao": "8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Image processing and development of Convolutional Neural Networks, as well as selecting the best model to meet the client's needs in identifying the ripening stages of pink pepper and counting the fruits. Implementation of YOLOv8, dataset creation with corresponding annotations, ",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Developer",
+     "empresa": "Econocargo",
+     "tipo": "Full-time",
+     "de": "2024-02",
+     "ate": "2024-07",
+     "duracao": "6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Laravel developer and Python backend.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Extension Project Lampex",
+     "empresa": "Lampex - Ifes",
+     "tipo": "Part-time",
+     "de": "2023-07",
+     "ate": "2023-12",
+     "duracao": "6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "I worked as a Python tutor in a project at IFES with students from IFES, CRJ, and residents of Serra, to teach the basic of Python.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Information Technology",
+     "empresa": "Secretaria de Estado do Governo do Espirito Santo",
+     "tipo": "Full-time",
+     "de": "2019-01",
+     "ate": "2022-08",
+     "duracao": "3 anos 8 meses",
+     "local": "Espirito Santo",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Setor público",
+   "setor_do_empregador": "governo",
+   "origem_do_empregador": "Nacional",
+   "inicio_carreira": "2019-01"
+  },
+  {
    "nome": "Cleber de Jesus Salustiano",
    "monograma": "CS",
    "tom": 28,
@@ -9470,6 +9755,70 @@
    "setor_do_empregador": "consultoria/TI",
    "origem_do_empregador": "Nacional",
    "inicio_carreira": "2023-03"
+  },
+  {
+   "nome": "Daniel Henrique Comério",
+   "monograma": "DC",
+   "tom": 190,
+   "curso": "bsi",
+   "cargo": "Analista Bancário - Sistemas",
+   "empresa": "Bandes ES",
+   "lugar": "Vitória, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Analista Bancário - Sistemas",
+     "empresa": "Bandes ES",
+     "tipo": "Full-time",
+     "de": "2025-02",
+     "ate": null,
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Bolsista",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "de": "2021-09",
+     "ate": "2024-05",
+     "duracao": "2 anos 9 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento de software",
+     "empresa": "PROSPERI - OTIMIZANDO PROJETOS, GERANDO RESULTADOS",
+     "tipo": "Estágio",
+     "de": "2019-09",
+     "ate": "2021-02",
+     "duracao": "1 ano 6 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2019-09"
   },
   {
    "nome": "Danilo de Oliveira",
@@ -10229,6 +10578,162 @@
    "setor_do_empregador": "?",
    "origem_do_empregador": null,
    "inicio_carreira": "2021-03"
+  },
+  {
+   "nome": "Eduardo Henrique Prospero Souza",
+   "monograma": "ES",
+   "tom": 28,
+   "curso": "bsi",
+   "cargo": "IA Builder",
+   "empresa": "Cora",
+   "lugar": "São Paulo",
+   "regiao": "São Paulo",
+   "pais": "São Paulo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "IA Builder",
+     "empresa": "Cora",
+     "tipo": "Full-time",
+     "de": "2026-09",
+     "ate": null,
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Pesquisador",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+     "tipo": "Part-time",
+     "de": "2025-09",
+     "ate": null,
+     "duracao": "1 ano 4 meses",
+     "local": "Vitória e Região",
+     "descricao": "Coordenação técnica de equipe composta por graduandos e técnicos, orientando o desenvolvimento de soluções voltadas à automação do Cadastro Ambiental Rural (CAR). Liderança na pesquisa e desenvolvimento de modelos de Deep Learning (arquitetura U-Net) para segmentação semântica de",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": "",
+     "simultanea": true
+    },
+    {
+     "cargo": "AI Backend Developer PL",
+     "empresa": "MedSênior",
+     "tipo": "Full-time",
+     "de": "2026-03",
+     "ate": "2026-08",
+     "duracao": "6 meses",
+     "local": "Brasil",
+     "descricao": "Atuação como Desenvolvedor Backend Pleno no setor de inovação na área da saúde, com foco no desenvolvimento e evolução de APIs de alta performance utilizando NestJS, Node.js e TypeScript. Arquitetura e integração de serviços com sistemas externos via APIs REST e GraphQL, incluind",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial",
+     "empresa": "Agerh - Agência Estadual de Recursos Hídricos",
+     "tipo": "Full-time",
+     "de": "2025-07",
+     "ate": "2026-03",
+     "duracao": "9 meses",
+     "local": "Vitoria",
+     "descricao": "Desenvolvimento e deploy de modelos de Machine Learning para previsão de nível e vazão de rios , transformando dados hidrológicos em ferramentas de auxílio à decisão. Arquitetura de APIs de alta performance utilizando FastAPI e Python para integração de serviços governamentais e ",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial Nível II",
+     "empresa": "Agerh - Agência Estadual de Recursos Hídricos",
+     "tipo": "Full-time",
+     "de": "2025-01",
+     "ate": "2025-07",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "Desenvolvimento e deploy de modelos de Machine Learning para previsão de nível e vazão de rios , transformando dados hidrológicos em ferramentas de auxílio à decisão. Arquitetura de APIs de alta performance utilizando FastAPI e Python para integração de serviços governamentais e ",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Back End Developer",
+     "empresa": "IUPI",
+     "tipo": "Estágio",
+     "de": "2023-10",
+     "ate": "2025-01",
+     "duracao": "1 ano 4 meses",
+     "local": "Remoto",
+     "descricao": "Desenvolvimento de APIs escaláveis utilizando Django Rest Framework e integração com interfaces modernas em Vue3/Quasar. Implementação de camadas de segurança e governança de dados utilizando Open Policy Agent (OPA) para controle de acesso granular. Manutenção de sistemas crítico",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Apoio Técnico",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo | Fapes",
+     "tipo": "Estágio",
+     "de": "2023-01",
+     "ate": "2024-01",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo | Fapes",
+     "tipo": "Bolsa",
+     "de": "2022-09",
+     "ate": "2023-01",
+     "duracao": "5 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Título: Análise de transcrição musical automática do tipo piano roll por compositor",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "de": "2022-02",
+     "ate": "2022-08",
+     "duracao": "7 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Aplicação de técnicas de Aprendizado Profundo para medição automática de blocos de rocha, otimizando processos de logística industrial",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "empresa": "Vital Engenharia Ambiental",
+     "tipo": "Aprendizagem",
+     "de": "2017-06",
+     "ate": "2018-10",
+     "duracao": "1 ano 5 meses",
+     "local": "Serra, ES · Presencial",
+     "descricao": "Preenchimento, Organização e Criação de Planilhas no Excel; Organização de Documentos: Lançamento de Documentos em Programa próprio da Empresa; Lançamento de Saídas e Entradas em Programa de Almoxarifado.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2023-01"
   },
   {
    "nome": "Elimar Rodrigues da Macena",
@@ -19471,6 +19976,87 @@
    "inicio_carreira": "2023-07"
   },
   {
+   "nome": "Ana Júlia Caetano Martins",
+   "monograma": "AM",
+   "tom": 28,
+   "curso": "bsi",
+   "cargo": null,
+   "empresa": null,
+   "lugar": null,
+   "regiao": null,
+   "pais": null,
+   "bandeira": null,
+   "trilha": null,
+   "nivel": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Undergraduate Research — ML Solutions for DDoS Attack Detection and Mitigation in Scrubbing Centers",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "de": "2025-09",
+     "ate": "2026-04",
+     "duracao": "8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "As part of my undergraduate research, I work on Machine Learning–based solutions for detecting and mitigating Distributed Denial-of-Service (DDoS) attacks in Scrubbing Centers. My work focuses on analyzing network traffic patterns, building detection pipelines, and experimenting ",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Undergraduate Researcher – Software-Defined Networking (SDN)",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "de": "2024-09",
+     "ate": "2025-08",
+     "duracao": "1 ano",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "As part of my undergraduate research, I work with Software-Defined Networking (SDN), focusing on Mininet, P4 language, and PolKA (Polynomial Key-based Architecture for Source Routing). My research explores advanced network programmability, aiming to optimize packet forwarding and",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "System Development & IT Support",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "de": "2023-09",
+     "ate": "2024-09",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "During my internship, I worked in the development of a system to manage master's students using Django, HTML, CSS, and a bit of JavaScript. The system handled basic student tracking. In addition to software development, I maintained Ubuntu-based computers, performing system updat",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Auxiliar de Escritório",
+     "empresa": "JW RESTAURANTE ESPACO DO SABOR LTDA",
+     "tipo": "Full-time",
+     "de": "2022-06",
+     "ate": "2022-08",
+     "duracao": "3 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "descricao": "Registrar movimentações financeiras, auxiliar na gestão de pedidos, atendimento ao cliente, resolução de problemas, entre outros.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2023-09",
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
+  },
+  {
    "nome": "Bruno Moreto de Oliveira",
    "monograma": "BO",
    "tom": 190,
@@ -19507,6 +20093,126 @@
    "setor_do_empregador": null,
    "origem_do_empregador": null,
    "inicio_carreira": "2023-09",
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
+  },
+  {
+   "nome": "Diego Rodrigo Perez Pacheco",
+   "monograma": "DP",
+   "tom": 285,
+   "curso": "bsi",
+   "cargo": null,
+   "empresa": null,
+   "lugar": null,
+   "regiao": null,
+   "pais": null,
+   "bandeira": null,
+   "trilha": null,
+   "nivel": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Data Engineer",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Full-time",
+     "de": "2022-04",
+     "ate": "2024-10",
+     "duracao": "2 anos 7 meses",
+     "local": "Remoto",
+     "descricao": "Working across the entire pipeline, including development, data publication and transformation, model training and deployment, API publication, and deployment in Kubernetes environments",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Data Scientist Jr.",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Full-time",
+     "de": "2021-06",
+     "ate": "2022-04",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Trainee",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Trainee",
+     "de": "2020-05",
+     "ate": "2021-06",
+     "duracao": "1 ano 2 meses",
+     "local": "Vitória, ES · Híbrido",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Full technical support I",
+     "empresa": "IntervipTelecom",
+     "tipo": "Full-time",
+     "de": "2019-04",
+     "ate": "2020-05",
+     "duracao": "1 ano 2 meses",
+     "local": "Serra, Espirito Santo",
+     "descricao": "Providing support for both broadband and corporate clients, configuring and monitoring the network to identify inconsistencies or time-related issues, as well as configuring equipment to meet specific site requirements.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "scholarship at \"Núcleo de Estudos em Redes Definidas por Software\" - NERDS",
+     "empresa": "UFES",
+     "tipo": "Trainee",
+     "de": "2018-09",
+     "ate": "2019-04",
+     "duracao": "8 meses",
+     "local": "Espirito Santo, Vitória",
+     "descricao": "Task automation and script development using Python. Data visualization through graphs generated from experimental data using Pandas. Open-source software enthusiast.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Monitor",
+     "empresa": "Laboratório de Administração de Redes - LAR",
+     "tipo": "Trainee",
+     "de": "2016-08",
+     "ate": "2018-07",
+     "duracao": "2 anos",
+     "local": "Vitória e Região",
+     "descricao": "Monitoring and organization of Undergraduate Laboratories I and II. Developing solutions and automating tasks. Studying information security for application in servers and web pages.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Co-founder",
+     "empresa": "Centro academico de Engenharia e Ciencia da Computação - CAEC",
+     "tipo": "Full-time",
+     "de": "2015-12",
+     "ate": "2016-02",
+     "duracao": "3 meses",
+     "local": "São Mateus, Espírito Santo, Brasil",
+     "descricao": "Given that students needs were not being heard due to the lack of representation, it became necessary to establish the academic center to directly communicate student's opinions and needs to the faculty.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2019-04",
    "posicao_atual": {
     "tipo": "especializacao",
     "nivel": "mestrado"
@@ -19575,6 +20281,87 @@
    "setor_do_empregador": "consultoria/TI",
    "origem_do_empregador": "Nacional",
    "inicio_carreira": "2023-05"
+  },
+  {
+   "nome": "Éllen Oliveira Silva Neves",
+   "monograma": "ÉN",
+   "tom": 28,
+   "curso": "bsi",
+   "cargo": null,
+   "empresa": null,
+   "lugar": null,
+   "regiao": null,
+   "pais": null,
+   "bandeira": null,
+   "trilha": null,
+   "nivel": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Estagiário",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "de": "2023-08",
+     "ate": "2024-01",
+     "duracao": "6 meses",
+     "local": "Vitória, ES · Híbrido",
+     "descricao": "Estagiário na Coordenadoria Geral de Sistemas de Informação, na Reitoria do IFES, colocando em prática conhecimentos em programação e banco de dados para auxiliar no desenvolvimento e manutenção de sistemas e aplicações da instituição, assim como auxiliando no suporte ao usuário ",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Monitor",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Part-time",
+     "de": "2022-09",
+     "ate": "2022-12",
+     "duracao": "4 meses",
+     "local": "Serra, ES · Presencial",
+     "descricao": "Participação no curso FIC de Operador de Computadores, no IFES Serra, como monitor, apoiando o professor nas atividades de aula e extraclasse e prestando atendimento aos alunos durante as atividades, auxiliando no ensino do uso das ferramentas do Pacote LibreOffice: Writer, Impre",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Programa STEM",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Contract",
+     "de": "2021-08",
+     "ate": "2022-08",
+     "duracao": "1 ano 1 mês",
+     "local": "Remoto",
+     "descricao": "Participação no Programa STEM, realizado em parceria entre a ArcelorMittal e o campus Serra do Instituto Federal do Espírito Santo, desenvolvendo soluções para a Diretoria de Suprimentos com o uso das plataformas PowerApps e SharePoint, incluíndo o aplicativo de Solicitações de A",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Monitor voluntário",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Voluntário",
+     "de": "2018-03",
+     "ate": "2018-12",
+     "duracao": "10 meses",
+     "local": "Serra, ES · Presencial",
+     "descricao": "Participação voluntária no projeto Mulheres na Ciência, no IFES Serra, durante o ano de 2018, ensinando, atribuindo exercícios e tirando dúvidas de lógica de programação com a utilização da ferramenta Scratch e da linguagem de programação Python.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": null,
+   "setor_do_empregador": null,
+   "origem_do_empregador": null,
+   "inicio_carreira": "2021-08",
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "especializacao"
+   }
   },
   {
    "nome": "Emanuel Norjosa Luz",
@@ -21081,9 +21868,9 @@
      "Lisboa": 1,
      "São Paulo": 1,
      "Cariacica, ES": 3,
-     "Espírito Santo": 1
+     "Espírito Santo": 2
     },
-    "total": 43,
+    "total": 44,
     "sem": 2,
     "exterior": 1
    },
@@ -21092,23 +21879,23 @@
     "pontos": {
      "Serra, ES": 16,
      "Espírito Santo": 3,
-     "Vitória, ES": 33,
+     "Vitória, ES": 34,
      "Belo Horizonte": 1,
      "São Paulo": 2,
      "Vila Velha, ES": 2,
      "Berlim": 1,
      "Cariacica, ES": 2
     },
-    "total": 60,
+    "total": 61,
     "sem": 1,
     "exterior": 1
    },
    {
     "ano": 2017,
     "pontos": {
-     "Serra, ES": 15,
+     "Serra, ES": 16,
      "Espírito Santo": 4,
-     "Vitória, ES": 47,
+     "Vitória, ES": 48,
      "Vila Velha, ES": 3,
      "Florianópolis": 1,
      "Belo Horizonte": 1,
@@ -21116,15 +21903,15 @@
      "Santiago": 1,
      "Estados Unidos": 1
     },
-    "total": 75,
+    "total": 77,
     "sem": 0,
     "exterior": 2
    },
    {
     "ano": 2018,
     "pontos": {
-     "Vitória, ES": 72,
-     "Serra, ES": 11,
+     "Vitória, ES": 73,
+     "Serra, ES": 13,
      "Vila Velha, ES": 7,
      "São Paulo": 3,
      "Belo Horizonte": 1,
@@ -21133,25 +21920,25 @@
      "Espírito Santo": 4,
      "Guatemala": 1
     },
-    "total": 101,
+    "total": 104,
     "sem": 0,
     "exterior": 3
    },
    {
     "ano": 2019,
     "pontos": {
-     "Serra, ES": 24,
-     "Vitória, ES": 72,
+     "Serra, ES": 25,
+     "Vitória, ES": 73,
      "Vila Velha, ES": 8,
      "Belo Horizonte": 1,
      "Santiago": 1,
      "Estocolmo": 1,
      "São Paulo": 3,
      "Salvador": 1,
-     "Espírito Santo": 6,
+     "Espírito Santo": 7,
      "Guatemala": 1
     },
-    "total": 118,
+    "total": 121,
     "sem": 1,
     "exterior": 3
    },
@@ -21159,11 +21946,11 @@
     "ano": 2020,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 74,
+     "Vitória, ES": 77,
      "Armonk, NY": 1,
      "Oeiras": 1,
      "Salvador": 2,
-     "Espírito Santo": 10,
+     "Espírito Santo": 11,
      "Vila Velha, ES": 10,
      "Serra, ES": 19,
      "Belo Horizonte": 1,
@@ -21174,7 +21961,7 @@
      "Cariacica, ES": 1,
      "Guatemala": 1
     },
-    "total": 128,
+    "total": 132,
     "sem": 2,
     "exterior": 6
    },
@@ -21182,15 +21969,15 @@
     "ano": 2021,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 81,
+     "Vitória, ES": 83,
      "Armonk, NY": 1,
      "Nova York": 1,
      "Oeiras": 1,
      "Salvador": 2,
-     "Espírito Santo": 11,
+     "Espírito Santo": 12,
      "Santiago": 2,
      "Vila Velha, ES": 14,
-     "Serra, ES": 16,
+     "Serra, ES": 17,
      "Florianópolis": 2,
      "São Paulo": 14,
      "Cariacica, ES": 1,
@@ -21201,24 +21988,24 @@
      "Guatemala": 1,
      "Viana, ES": 1
     },
-    "total": 156,
-    "sem": 1,
+    "total": 160,
+    "sem": 2,
     "exterior": 8
    },
    {
     "ano": 2022,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 67,
+     "Vitória, ES": 69,
      "Armonk, NY": 1,
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Espírito Santo": 18,
+     "Espírito Santo": 19,
      "Santiago": 2,
      "Vila Velha, ES": 18,
      "São Paulo": 21,
-     "Serra, ES": 24,
+     "Serra, ES": 29,
      "Florianópolis": 4,
      "Cariacica, ES": 1,
      "Buenos Aires": 2,
@@ -21232,7 +22019,7 @@
      "Chile": 1,
      "Colatina, ES": 1
     },
-    "total": 178,
+    "total": 186,
     "sem": 6,
     "exterior": 14
    },
@@ -21245,12 +22032,12 @@
      "Nova York": 2,
      "Oeiras": 1,
      "Salvador": 1,
-     "Vitória, ES": 82,
+     "Vitória, ES": 85,
      "Espírito Santo": 18,
      "Santiago": 2,
      "Vila Velha, ES": 19,
-     "São Paulo": 21,
-     "Serra, ES": 24,
+     "São Paulo": 22,
+     "Serra, ES": 27,
      "Florianópolis": 4,
      "Buenos Aires": 2,
      "Curitiba": 4,
@@ -21265,8 +22052,8 @@
      "Chile": 2,
      "Viana, ES": 1
     },
-    "total": 201,
-    "sem": 6,
+    "total": 208,
+    "sem": 7,
     "exterior": 17
    },
    {
@@ -21277,11 +22064,11 @@
      "Armonk, NY": 1,
      "Nova York": 3,
      "Oeiras": 1,
-     "São Paulo": 22,
-     "Vitória, ES": 85,
+     "São Paulo": 23,
+     "Vitória, ES": 88,
      "Santiago": 1,
      "Vila Velha, ES": 17,
-     "Serra, ES": 21,
+     "Serra, ES": 24,
      "Florianópolis": 3,
      "Cariacica, ES": 5,
      "Buenos Aires": 3,
@@ -21296,8 +22083,8 @@
      "Porto": 1,
      "Chile": 2
     },
-    "total": 206,
-    "sem": 8,
+    "total": 213,
+    "sem": 9,
     "exterior": 18
    },
    {
@@ -21309,10 +22096,10 @@
      "Vila Velha, ES": 22,
      "Nova York": 3,
      "Oeiras": 1,
-     "Vitória, ES": 76,
+     "Vitória, ES": 80,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 21,
+     "Serra, ES": 22,
      "Cariacica, ES": 3,
      "Buenos Aires": 3,
      "Curitiba": 3,
@@ -21326,23 +22113,23 @@
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 202,
-    "sem": 13,
+    "total": 207,
+    "sem": 14,
     "exterior": 16
    },
    {
     "ano": 2026,
     "pontos": {
      "Londres": 2,
-     "São Paulo": 29,
+     "São Paulo": 30,
      "Rio de Janeiro": 3,
      "Vila Velha, ES": 22,
      "Nova York": 3,
      "Oeiras": 1,
-     "Vitória, ES": 79,
+     "Vitória, ES": 81,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 19,
+     "Serra, ES": 21,
      "Cariacica, ES": 1,
      "Buenos Aires": 3,
      "Curitiba": 3,
@@ -21357,8 +22144,8 @@
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 198,
-    "sem": 17,
+    "total": 203,
+    "sem": 18,
     "exterior": 18
    }
   ]
@@ -21368,7 +22155,7 @@
   "egresso": 3,
   "sede": 4
  },
- "mapa_sem_ponto": 17,
+ "mapa_sem_ponto": 18,
  "empresas": [
   {
    "nome": "Bliss Applications",
@@ -21930,6 +22717,19 @@
    "contratando": false
   },
   {
+   "nome": "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "origem": "Nacional",
+   "porte": "Setor público",
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=CNPq%20-%20Conselho%20Nacional%20de%20Desenvolvimento%20Cient%C3%ADfico%20e%20Tecnol%C3%B3gico",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
    "nome": "ed",
    "origem": "Nacional",
    "porte": "Setor público",
@@ -22164,6 +22964,19 @@
    "contratando": false
   },
   {
+   "nome": "Athenas Tecnologia em Softwares",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=Athenas%20Tecnologia%20em%20Softwares",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
    "nome": "Atman Systems",
    "origem": null,
    "porte": "Desconhecida",
@@ -22195,6 +23008,19 @@
    "porte": "Desconhecida",
    "internacional": false,
    "url": "https://www.linkedin.com/search/results/companies/?keywords=Ayko%20Technology",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
+   "nome": "Bandes ES",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=Bandes%20ES",
    "url_canonica": false,
    "vagas_url": null,
    "tamanho": null,
@@ -22286,6 +23112,19 @@
    "porte": "Desconhecida",
    "internacional": false,
    "url": "https://www.linkedin.com/search/results/companies/?keywords=Code%20n%27App",
+   "url_canonica": false,
+   "vagas_url": null,
+   "tamanho": null,
+   "sede": null,
+   "setor": null,
+   "contratando": false
+  },
+  {
+   "nome": "Cora",
+   "origem": null,
+   "porte": null,
+   "internacional": false,
+   "url": "https://www.linkedin.com/search/results/companies/?keywords=Cora",
    "url_canonica": false,
    "vagas_url": null,
    "tamanho": null,
@@ -24212,7 +25051,7 @@
  "porte": [
   {
    "porte": "Não classificada",
-   "n": 111
+   "n": 116
   },
   {
    "porte": "Startup / scale-up",
@@ -24238,7 +25077,7 @@
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 163
+   "n": 168
   },
   {
    "setor": "Produto / scale-up / startup",
@@ -24276,15 +25115,15 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 142
+   "n": 145
   },
   {
    "regiao": "Remoto / não-declarado",
-   "n": 29
+   "n": 30
   },
   {
    "regiao": "São Paulo",
-   "n": 22
+   "n": 23
   },
   {
    "regiao": "Outro (BR)",

@@ -15,10 +15,10 @@
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 218,
-    "so_na_coleta": 40,
+    "no_estudo_original": 226,
+    "so_na_coleta": 32,
     "identificados": 258,
-    "sem_emprego_atual": 3
+    "sem_emprego_atual": 6
    },
    "cargos": [
     {
@@ -720,19 +720,19 @@
      "n": 1
     },
     {
-     "texto": "Instrutora de TI",
-     "n": 1
-    },
-    {
-     "texto": "Master’s Student in Applied Computing",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor ABAP",
+     "texto": "Analista de Sistemas - ABAP",
      "n": 1
     },
     {
      "texto": "Machine Learning Researcher",
+     "n": 1
+    },
+    {
+     "texto": "IA Builder",
+     "n": 1
+    },
+    {
+     "texto": "Analista de Suporte Junior",
      "n": 1
     },
     {
@@ -815,7 +815,7 @@
      "com": 227,
      "de": 258
     },
-    "cargo_da_trajetoria": 6,
+    "cargo_da_trajetoria": 2,
     "empresa": {
      "com": 226,
      "de": 258

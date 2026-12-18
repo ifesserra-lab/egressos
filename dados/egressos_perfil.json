@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 218
+   "n_egressos": 226
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -292,6 +292,77 @@
    ]
   },
   {
+   "nome": "Amanda Ferreira de Souza",
+   "monograma": "AS",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Suporte Junior",
+   "empresa_atual": "Athenas Tecnologia em Softwares",
+   "local_atual": "Vitória, Espírito Santo, Brazil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/amanda-souza-03a11a182/",
+   "na_empresa_atual_desde": "2024-01",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Suporte Junior",
+     "empresa": "Athenas Tecnologia em Softwares",
+     "tipo": "Full-time",
+     "inicio": "2024-01",
+     "fim": null,
+     "duracao": "3 anos",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empresa": "Senac Espírito Santo",
+     "tipo": "Full-time",
+     "inicio": "2026-05",
+     "fim": null,
+     "duracao": "8 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "academico",
+     "simultanea": true
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empresa": "Instituto João XXIII",
+     "tipo": "Full-time",
+     "inicio": "2025-06",
+     "fim": "2025-12",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Estagiária",
+     "empresa": "Prosperi",
+     "tipo": "Estágio",
+     "inicio": "2022-01",
+     "fim": "2024-01",
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiária Suprimentos",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "inicio": "2020-02",
+     "fim": "2021-11",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitoria, Brazil Metropolitan Area",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
    "nome": "Ana Carolina Cebin Pereira",
    "monograma": "AP",
    "curso": "bsi",
@@ -465,6 +536,70 @@
      "area": "dev"
     }
    ]
+  },
+  {
+   "nome": "Ana Júlia Caetano Martins",
+   "monograma": "AM",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/ana-julia-c-martins/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Undergraduate Research — ML Solutions for DDoS Attack Detection and Mitigation in Scrubbing Centers",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2025-09",
+     "fim": "2026-04",
+     "duracao": "8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Undergraduate Researcher – Software-Defined Networking (SDN)",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2024-09",
+     "fim": "2025-08",
+     "duracao": "1 ano",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "System Development & IT Support",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2023-09",
+     "fim": "2024-09",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Auxiliar de Escritório",
+     "empresa": "JW RESTAURANTE ESPACO DO SABOR LTDA",
+     "tipo": "Full-time",
+     "inicio": "2022-06",
+     "fim": "2022-08",
+     "duracao": "3 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "gestao"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
   },
   {
    "nome": "Ana Paula Martins Dias",
@@ -1508,6 +1643,77 @@
    ]
   },
   {
+   "nome": "Arthur Delpupo Coelho",
+   "monograma": "AC",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Sistemas - ABAP",
+   "empresa_atual": "FORTLEV",
+   "local_atual": "Serra, Espírito Santo, Brasil",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "linkedin": "https://www.linkedin.com/in/arthurdelpupo/",
+   "na_empresa_atual_desde": "2026-04",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Sistemas - ABAP",
+     "empresa": "FORTLEV",
+     "tipo": "Full-time",
+     "inicio": "2026-04",
+     "fim": null,
+     "duracao": "9 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Analista de integração",
+     "empresa": "Triágil",
+     "tipo": "Full-time",
+     "inicio": "2024-12",
+     "fim": null,
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "backend",
+     "simultanea": true
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento",
+     "empresa": "Triágil",
+     "tipo": "Estágio",
+     "inicio": "2024-04",
+     "fim": "2024-12",
+     "duracao": "9 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "inicio": "2023-03",
+     "fim": "2025-05",
+     "duracao": "2 anos 3 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor Django",
+     "empresa": "Leds - Ifes",
+     "tipo": "Estágio",
+     "inicio": "2022-07",
+     "fim": "2024-05",
+     "duracao": "1 ano 11 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "backend"
+    }
+   ]
+  },
+  {
    "nome": "Beatriz Auer Mariano",
    "monograma": "BM",
    "curso": "bsi",
@@ -2512,6 +2718,86 @@
    ]
   },
   {
+   "nome": "Carlos Henrique Costa Matos",
+   "monograma": "CM",
+   "curso": "bsi",
+   "cargo_atual": "Machine Learning Researcher",
+   "empresa_atual": "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "local_atual": "Brasil",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "linkedin": "https://www.linkedin.com/in/carloshenriquematos/",
+   "na_empresa_atual_desde": "2025-01",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Machine Learning Researcher",
+     "empresa": "CNPq - Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+     "tipo": "Contract",
+     "inicio": "2025-01",
+     "fim": null,
+     "duracao": "2 anos",
+     "local": "Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Scientific Initiation (Volunteer)",
+     "empresa": "Laboratório de Extensão e Desenvolvimento de Soluções(LEDS)",
+     "tipo": "Voluntário",
+     "inicio": "2023-02",
+     "fim": "2024-12",
+     "duracao": "1 ano 11 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Scientific Initiation",
+     "empresa": "Laboratório de Extensão e Desenvolvimento de Soluções(LEDS)",
+     "tipo": "Bolsa",
+     "inicio": "2023-07",
+     "fim": "2024-02",
+     "duracao": "8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Developer",
+     "empresa": "Econocargo",
+     "tipo": "Full-time",
+     "inicio": "2024-02",
+     "fim": "2024-07",
+     "duracao": "6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Extension Project Lampex",
+     "empresa": "Lampex - Ifes",
+     "tipo": "Part-time",
+     "inicio": "2023-07",
+     "fim": "2023-12",
+     "duracao": "6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Information Technology",
+     "empresa": "Secretaria de Estado do Governo do Espirito Santo",
+     "tipo": "Full-time",
+     "inicio": "2019-01",
+     "fim": "2022-08",
+     "duracao": "3 anos 8 meses",
+     "local": "Espirito Santo",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Cassiano Kunsch das Neves",
    "monograma": "CN",
    "curso": "bsi",
@@ -3018,6 +3304,56 @@
    ]
   },
   {
+   "nome": "Daniel Henrique Comério",
+   "monograma": "DC",
+   "curso": "bsi",
+   "cargo_atual": "Analista Bancário - Sistemas",
+   "empresa_atual": "Bandes ES",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/daniel-henrique-comério-92b271150/",
+   "na_empresa_atual_desde": "2025-02",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Analista Bancário - Sistemas",
+     "empresa": "Bandes ES",
+     "tipo": "Full-time",
+     "inicio": "2025-02",
+     "fim": null,
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Bolsista",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2021-09",
+     "fim": "2024-05",
+     "duracao": "2 anos 9 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento de software",
+     "empresa": "PROSPERI - OTIMIZANDO PROJETOS, GERANDO RESULTADOS",
+     "tipo": "Estágio",
+     "inicio": "2019-09",
+     "fim": "2021-02",
+     "duracao": "1 ano 6 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Danilo de Oliveira",
    "monograma": "DO",
    "curso": "bsi",
@@ -3420,6 +3756,100 @@
      "area": "dev"
     }
    ]
+  },
+  {
+   "nome": "Diego Rodrigo Perez Pacheco",
+   "monograma": "DP",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/diego-perez-758760101/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Data Engineer",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Full-time",
+     "inicio": "2022-04",
+     "fim": "2024-10",
+     "duracao": "2 anos 7 meses",
+     "local": "Remoto",
+     "area": "data"
+    },
+    {
+     "cargo": "Data Scientist Jr.",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Full-time",
+     "inicio": "2021-06",
+     "fim": "2022-04",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Trainee",
+     "empresa": "Vert Integradora de TI",
+     "tipo": "Trainee",
+     "inicio": "2020-05",
+     "fim": "2021-06",
+     "duracao": "1 ano 2 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Full technical support I",
+     "empresa": "IntervipTelecom",
+     "tipo": "Full-time",
+     "inicio": "2019-04",
+     "fim": "2020-05",
+     "duracao": "1 ano 2 meses",
+     "local": "Serra, Espirito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "scholarship at \"Núcleo de Estudos em Redes Definidas por Software\" - NERDS",
+     "empresa": "UFES",
+     "tipo": "Trainee",
+     "inicio": "2018-09",
+     "fim": "2019-04",
+     "duracao": "8 meses",
+     "local": "Espirito Santo, Vitória",
+     "area": "academico"
+    },
+    {
+     "cargo": "Monitor",
+     "empresa": "Laboratório de Administração de Redes - LAR",
+     "tipo": "Trainee",
+     "inicio": "2016-08",
+     "fim": "2018-07",
+     "duracao": "2 anos",
+     "local": "Vitória e Região",
+     "area": "academico"
+    },
+    {
+     "cargo": "Co-founder",
+     "empresa": "Centro academico de Engenharia e Ciencia da Computação - CAEC",
+     "tipo": "Full-time",
+     "inicio": "2015-12",
+     "fim": "2016-02",
+     "duracao": "3 meses",
+     "local": "São Mateus, Espírito Santo, Brasil",
+     "area": "lideranca"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
   },
   {
    "nome": "Douglas Braga",
@@ -3862,6 +4292,127 @@
    ]
   },
   {
+   "nome": "Eduardo Henrique Prospero Souza",
+   "monograma": "ES",
+   "curso": "bsi",
+   "cargo_atual": "IA Builder",
+   "empresa_atual": "Cora",
+   "local_atual": "São Paulo, Brasil",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "linkedin": "https://www.linkedin.com/in/eduardo-prospero/",
+   "na_empresa_atual_desde": "2026-09",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "IA Builder",
+     "empresa": "Cora",
+     "tipo": "Full-time",
+     "inicio": "2026-09",
+     "fim": null,
+     "duracao": "4 meses",
+     "local": "São Paulo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Pesquisador",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
+     "tipo": "Part-time",
+     "inicio": "2025-09",
+     "fim": null,
+     "duracao": "1 ano 4 meses",
+     "local": "Vitória e Região",
+     "area": "academico",
+     "simultanea": true
+    },
+    {
+     "cargo": "AI Backend Developer PL",
+     "empresa": "MedSênior",
+     "tipo": "Full-time",
+     "inicio": "2026-03",
+     "fim": "2026-08",
+     "duracao": "6 meses",
+     "local": "Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial",
+     "empresa": "Agerh - Agência Estadual de Recursos Hídricos",
+     "tipo": "Full-time",
+     "inicio": "2025-07",
+     "fim": "2026-03",
+     "duracao": "9 meses",
+     "local": "Vitoria",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial Nível II",
+     "empresa": "Agerh - Agência Estadual de Recursos Hídricos",
+     "tipo": "Full-time",
+     "inicio": "2025-01",
+     "fim": "2025-07",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Back End Developer",
+     "empresa": "IUPI",
+     "tipo": "Estágio",
+     "inicio": "2023-10",
+     "fim": "2025-01",
+     "duracao": "1 ano 4 meses",
+     "local": "Remoto",
+     "area": "backend"
+    },
+    {
+     "cargo": "Apoio Técnico",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo | Fapes",
+     "tipo": "Estágio",
+     "inicio": "2023-01",
+     "fim": "2024-01",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empresa": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo | Fapes",
+     "tipo": "Bolsa",
+     "inicio": "2022-09",
+     "fim": "2023-01",
+     "duracao": "5 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2022-02",
+     "fim": "2022-08",
+     "duracao": "7 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Auxiliar administrativo",
+     "empresa": "Vital Engenharia Ambiental",
+     "tipo": "Aprendizagem",
+     "inicio": "2017-06",
+     "fim": "2018-10",
+     "duracao": "1 ano 5 meses",
+     "local": "Serra, ES · Presencial",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
    "nome": "Eduardo Pitanga Loureiro",
    "monograma": "EL",
    "curso": "bsi",
@@ -4084,6 +4635,70 @@
    ]
   },
   {
+   "nome": "Éllen Oliveira Silva Neves",
+   "monograma": "ÉN",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/eosn/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Estagiário",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2023-08",
+     "fim": "2024-01",
+     "duracao": "6 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Monitor",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Part-time",
+     "inicio": "2022-09",
+     "fim": "2022-12",
+     "duracao": "4 meses",
+     "local": "Serra, ES · Presencial",
+     "area": "academico"
+    },
+    {
+     "cargo": "Programa STEM",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Contract",
+     "inicio": "2021-08",
+     "fim": "2022-08",
+     "duracao": "1 ano 1 mês",
+     "local": "Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Monitor voluntário",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Voluntário",
+     "inicio": "2018-03",
+     "fim": "2018-12",
+     "duracao": "10 meses",
+     "local": "Serra, ES · Presencial",
+     "area": "academico"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "especializacao"
+   }
+  },
+  {
    "nome": "Emanuel Medeiros Claudino",
    "monograma": "EC",
    "curso": "bsi",
@@ -4169,7 +4784,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "bolsista": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "pesquisa em processamento digital de imagem",
@@ -4393,7 +5008,7 @@
    "ainda_em_tech": true,
    "empregador_internacional": false,
    "ja_liderou": false,
-   "bolsista": false,
+   "bolsista": true,
    "jornada": [
     {
      "cargo": "Senior Software Engineer",

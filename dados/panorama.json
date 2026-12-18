@@ -2,37 +2,37 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 218,
-  "em_tech": 218,
-  "anos_media": 7.7,
-  "anos_mediana": 7.1,
-  "sem_emprego_atual": 3,
-  "em_especializacao": 3
+  "n": 226,
+  "em_tech": 226,
+  "anos_media": 7.6,
+  "anos_mediana": 7.0,
+  "sem_emprego_atual": 6,
+  "em_especializacao": 6
  },
  "origem_comum": [
   {
    "instituicao": "LEDS/IFES · extensão",
-   "n": 49
+   "n": 51
   },
   {
    "instituicao": "IFES · estágio",
-   "n": 30
+   "n": 35
   },
   {
    "instituicao": "Morpheus Jr. (empresa júnior)",
    "n": 14
   },
   {
+   "instituicao": "Universidade",
+   "n": 10
+  },
+  {
    "instituicao": "Prodest · bolsa FAPES",
    "n": 9
   },
   {
-   "instituicao": "Universidade",
-   "n": 9
-  },
-  {
    "instituicao": "CNPq · bolsa",
-   "n": 8
+   "n": 9
   },
   {
    "instituicao": "FAPES · bolsa",
@@ -51,22 +51,22 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 827
+   "n": 848
   },
   {
    "familia": "dados",
    "nome": "Dados e IA",
-   "n": 123
+   "n": 128
   },
   {
    "familia": "lideranca",
    "nome": "Liderança e gestão",
-   "n": 123
+   "n": 127
   },
   {
    "familia": "fora",
    "nome": "Acadêmico e outros",
-   "n": 65
+   "n": 79
   }
  ],
  "areas": [
@@ -74,37 +74,37 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 520
+   "n": 534
   },
   {
    "area": "fullstack",
    "nome": "Fullstack",
    "familia": "desenvolvimento",
-   "n": 112
+   "n": 114
   },
   {
    "area": "backend",
    "nome": "Backend",
    "familia": "desenvolvimento",
-   "n": 109
+   "n": 114
   },
   {
    "area": "data",
    "nome": "Dados",
    "familia": "dados",
-   "n": 104
+   "n": 105
   },
   {
    "area": "gestao",
    "nome": "Gestão",
    "familia": "lideranca",
-   "n": 82
+   "n": 85
   },
   {
    "area": "academico",
    "nome": "Acadêmico",
    "familia": "fora",
-   "n": 65
+   "n": 79
   },
   {
    "area": "frontend",
@@ -116,7 +116,7 @@
    "area": "lideranca",
    "nome": "Liderança",
    "familia": "lideranca",
-   "n": 41
+   "n": 42
   },
   {
    "area": "mobile",
@@ -128,7 +128,7 @@
    "area": "ml",
    "nome": "Machine Learning",
    "familia": "dados",
-   "n": 13
+   "n": 17
   },
   {
    "area": "gis",
@@ -19339,6 +19339,742 @@
      "familia": "desenvolvimento"
     }
    ]
+  },
+  {
+   "rotulo": "HK",
+   "cargo_atual": null,
+   "empregador_atual": null,
+   "origem": null,
+   "modalidade": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "inicio_carreira": "2023-09",
+   "anos_de_carreira": 0.0,
+   "em_tech": true,
+   "n_experiencias": 4,
+   "experiencias": [
+    {
+     "cargo": "Auxiliar de Escritório",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-06",
+     "ate": "2022-08",
+     "em_curso": false,
+     "de_extenso": "jun/2022",
+     "ate_extenso": "ago/2022",
+     "duracao": "2m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "System Development & IT Support",
+     "empregador": "IFES · estágio",
+     "tipo": "Estágio",
+     "de": "2023-09",
+     "ate": "2024-09",
+     "em_curso": false,
+     "de_extenso": "set/2023",
+     "ate_extenso": "set/2024",
+     "duracao": "1a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Undergraduate Researcher – Software-Defined Networking (SDN)",
+     "empregador": "IFES · estágio",
+     "tipo": "Bolsa",
+     "de": "2024-09",
+     "ate": "2025-08",
+     "em_curso": false,
+     "de_extenso": "set/2024",
+     "ate_extenso": "ago/2025",
+     "duracao": "11m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Undergraduate Research — ML Solutions for DDoS Attack Detection and Mitigation in Scrubbing Centers",
+     "empregador": "IFES · estágio",
+     "tipo": "Bolsa",
+     "de": "2025-09",
+     "ate": "2026-04",
+     "em_curso": false,
+     "de_extenso": "set/2025",
+     "ate_extenso": "abr/2026",
+     "duracao": "7m",
+     "area": "ml",
+     "area_nome": "Machine Learning",
+     "familia": "dados"
+    }
+   ]
+  },
+  {
+   "rotulo": "HL",
+   "cargo_atual": "Analista de Sistemas - ABAP",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "inicio_carreira": "2022-07",
+   "anos_de_carreira": 4.3,
+   "em_tech": true,
+   "n_experiencias": 5,
+   "experiencias": [
+    {
+     "cargo": "Desenvolvedor Django",
+     "empregador": "LEDS/IFES · extensão",
+     "tipo": "Estágio",
+     "de": "2022-07",
+     "ate": "2024-05",
+     "em_curso": false,
+     "de_extenso": "jul/2022",
+     "ate_extenso": "mai/2024",
+     "duracao": "1a 10m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-03",
+     "ate": "2025-05",
+     "em_curso": false,
+     "de_extenso": "mar/2023",
+     "ate_extenso": "mai/2025",
+     "duracao": "2a 2m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2024-04",
+     "ate": "2024-12",
+     "em_curso": false,
+     "de_extenso": "abr/2024",
+     "ate_extenso": "dez/2024",
+     "duracao": "8m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Analista de integração",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2024-12",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "dez/2024",
+     "ate_extenso": null,
+     "duracao": "1a 11m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Analista de Sistemas - ABAP",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-04",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "abr/2026",
+     "ate_extenso": null,
+     "duracao": "7m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    }
+   ]
+  },
+  {
+   "rotulo": "HM",
+   "cargo_atual": "Machine Learning Researcher",
+   "empregador_atual": "CNPq · bolsa",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "inicio_carreira": "2019-01",
+   "anos_de_carreira": 7.8,
+   "em_tech": true,
+   "n_experiencias": 6,
+   "experiencias": [
+    {
+     "cargo": "Information Technology",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2019-01",
+     "ate": "2022-08",
+     "em_curso": false,
+     "de_extenso": "jan/2019",
+     "ate_extenso": "ago/2022",
+     "duracao": "3a 7m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Scientific Initiation (Volunteer)",
+     "empregador": "LEDS/IFES · extensão",
+     "tipo": "Voluntário",
+     "de": "2023-02",
+     "ate": "2024-12",
+     "em_curso": false,
+     "de_extenso": "fev/2023",
+     "ate_extenso": "dez/2024",
+     "duracao": "1a 10m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Scientific Initiation",
+     "empregador": "LEDS/IFES · extensão",
+     "tipo": "Bolsa",
+     "de": "2023-07",
+     "ate": "2024-02",
+     "em_curso": false,
+     "de_extenso": "jul/2023",
+     "ate_extenso": "fev/2024",
+     "duracao": "7m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Extension Project Lampex",
+     "empregador": "IFES · estágio",
+     "tipo": "Part-time",
+     "de": "2023-07",
+     "ate": "2023-12",
+     "em_curso": false,
+     "de_extenso": "jul/2023",
+     "ate_extenso": "dez/2023",
+     "duracao": "5m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Developer",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2024-02",
+     "ate": "2024-07",
+     "em_curso": false,
+     "de_extenso": "fev/2024",
+     "ate_extenso": "jul/2024",
+     "duracao": "5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Machine Learning Researcher",
+     "empregador": "CNPq · bolsa",
+     "tipo": "Contract",
+     "de": "2025-01",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "jan/2025",
+     "ate_extenso": null,
+     "duracao": "1a 10m",
+     "area": "ml",
+     "area_nome": "Machine Learning",
+     "familia": "dados"
+    }
+   ]
+  },
+  {
+   "rotulo": "HN",
+   "cargo_atual": "IA Builder",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "inicio_carreira": "2023-01",
+   "anos_de_carreira": 3.8,
+   "em_tech": true,
+   "n_experiencias": 10,
+   "experiencias": [
+    {
+     "cargo": "Auxiliar administrativo",
+     "empregador": "Empresa nacional",
+     "tipo": "Aprendizagem",
+     "de": "2017-06",
+     "ate": "2018-10",
+     "em_curso": false,
+     "de_extenso": "jun/2017",
+     "ate_extenso": "out/2018",
+     "duracao": "1a 4m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empregador": "IFES · estágio",
+     "tipo": "Bolsa",
+     "de": "2022-02",
+     "ate": "2022-08",
+     "em_curso": false,
+     "de_extenso": "fev/2022",
+     "ate_extenso": "ago/2022",
+     "duracao": "6m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Bolsista de Iniciação Científica",
+     "empregador": "Empresa nacional",
+     "tipo": "Bolsa",
+     "de": "2022-09",
+     "ate": "2023-01",
+     "em_curso": false,
+     "de_extenso": "set/2022",
+     "ate_extenso": "jan/2023",
+     "duracao": "4m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Apoio Técnico",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-01",
+     "ate": "2024-01",
+     "em_curso": false,
+     "de_extenso": "jan/2023",
+     "ate_extenso": "jan/2024",
+     "duracao": "1a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Back End Developer",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2023-10",
+     "ate": "2025-01",
+     "em_curso": false,
+     "de_extenso": "out/2023",
+     "ate_extenso": "jan/2025",
+     "duracao": "1a 3m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial Nível II",
+     "empregador": "Setor público",
+     "tipo": "Full-time",
+     "de": "2025-01",
+     "ate": "2025-07",
+     "em_curso": false,
+     "de_extenso": "jan/2025",
+     "ate_extenso": "jul/2025",
+     "duracao": "6m",
+     "area": "fullstack",
+     "area_nome": "Fullstack",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Fullstack Developer | Assessor Especial",
+     "empregador": "Setor público",
+     "tipo": "Full-time",
+     "de": "2025-07",
+     "ate": "2026-03",
+     "em_curso": false,
+     "de_extenso": "jul/2025",
+     "ate_extenso": "mar/2026",
+     "duracao": "8m",
+     "area": "fullstack",
+     "area_nome": "Fullstack",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Pesquisador",
+     "empregador": "Setor público",
+     "tipo": "Part-time",
+     "de": "2025-09",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "set/2025",
+     "ate_extenso": null,
+     "duracao": "1a 2m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "AI Backend Developer PL",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-03",
+     "ate": "2026-08",
+     "em_curso": false,
+     "de_extenso": "mar/2026",
+     "ate_extenso": "ago/2026",
+     "duracao": "5m",
+     "area": "backend",
+     "area_nome": "Backend",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "IA Builder",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-09",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "set/2026",
+     "ate_extenso": null,
+     "duracao": "2m",
+     "area": "ml",
+     "area_nome": "Machine Learning",
+     "familia": "dados"
+    }
+   ]
+  },
+  {
+   "rotulo": "HO",
+   "cargo_atual": null,
+   "empregador_atual": null,
+   "origem": null,
+   "modalidade": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "inicio_carreira": "2019-04",
+   "anos_de_carreira": 5.5,
+   "em_tech": true,
+   "n_experiencias": 7,
+   "experiencias": [
+    {
+     "cargo": "Co-founder",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2015-12",
+     "ate": "2016-02",
+     "em_curso": false,
+     "de_extenso": "dez/2015",
+     "ate_extenso": "fev/2016",
+     "duracao": "2m",
+     "area": "lideranca",
+     "area_nome": "Liderança",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Monitor",
+     "empregador": "Empresa nacional",
+     "tipo": "Trainee",
+     "de": "2016-08",
+     "ate": "2018-07",
+     "em_curso": false,
+     "de_extenso": "ago/2016",
+     "ate_extenso": "jul/2018",
+     "duracao": "1a 11m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "scholarship at \"Núcleo de Estudos",
+     "empregador": "Universidade",
+     "tipo": "Trainee",
+     "de": "2018-09",
+     "ate": "2019-04",
+     "em_curso": false,
+     "de_extenso": "set/2018",
+     "ate_extenso": "abr/2019",
+     "duracao": "7m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Full technical support I",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2019-04",
+     "ate": "2020-05",
+     "em_curso": false,
+     "de_extenso": "abr/2019",
+     "ate_extenso": "mai/2020",
+     "duracao": "1a 1m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Trainee",
+     "empregador": "Empresa nacional",
+     "tipo": "Trainee",
+     "de": "2020-05",
+     "ate": "2021-06",
+     "em_curso": false,
+     "de_extenso": "mai/2020",
+     "ate_extenso": "jun/2021",
+     "duracao": "1a 1m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Data Scientist Jr.",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2021-06",
+     "ate": "2022-04",
+     "em_curso": false,
+     "de_extenso": "jun/2021",
+     "ate_extenso": "abr/2022",
+     "duracao": "10m",
+     "area": "ml",
+     "area_nome": "Machine Learning",
+     "familia": "dados"
+    },
+    {
+     "cargo": "Data Engineer",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-04",
+     "ate": "2024-10",
+     "em_curso": false,
+     "de_extenso": "abr/2022",
+     "ate_extenso": "out/2024",
+     "duracao": "2a 6m",
+     "area": "data",
+     "area_nome": "Dados",
+     "familia": "dados"
+    }
+   ]
+  },
+  {
+   "rotulo": "HP",
+   "cargo_atual": null,
+   "empregador_atual": null,
+   "origem": null,
+   "modalidade": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "inicio_carreira": "2021-08",
+   "anos_de_carreira": 1.0,
+   "em_tech": true,
+   "n_experiencias": 4,
+   "experiencias": [
+    {
+     "cargo": "Monitor voluntário",
+     "empregador": "IFES · estágio",
+     "tipo": "Voluntário",
+     "de": "2018-03",
+     "ate": "2018-12",
+     "em_curso": false,
+     "de_extenso": "mar/2018",
+     "ate_extenso": "dez/2018",
+     "duracao": "9m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Programa STEM",
+     "empregador": "Empresa nacional",
+     "tipo": "Contract",
+     "de": "2021-08",
+     "ate": "2022-08",
+     "em_curso": false,
+     "de_extenso": "ago/2021",
+     "ate_extenso": "ago/2022",
+     "duracao": "1a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Monitor",
+     "empregador": "IFES · estágio",
+     "tipo": "Part-time",
+     "de": "2022-09",
+     "ate": "2022-12",
+     "em_curso": false,
+     "de_extenso": "set/2022",
+     "ate_extenso": "dez/2022",
+     "duracao": "3m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Estagiário",
+     "empregador": "IFES · estágio",
+     "tipo": "Estágio",
+     "de": "2023-08",
+     "ate": "2024-01",
+     "em_curso": false,
+     "de_extenso": "ago/2023",
+     "ate_extenso": "jan/2024",
+     "duracao": "5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
+  },
+  {
+   "rotulo": "HQ",
+   "cargo_atual": "Analista de Suporte Junior",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2022-01",
+   "anos_de_carreira": 4.8,
+   "em_tech": true,
+   "n_experiencias": 5,
+   "experiencias": [
+    {
+     "cargo": "Estagiária Suprimentos",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2020-02",
+     "ate": "2021-11",
+     "em_curso": false,
+     "de_extenso": "fev/2020",
+     "ate_extenso": "nov/2021",
+     "duracao": "1a 9m",
+     "area": "gestao",
+     "area_nome": "Gestão",
+     "familia": "lideranca"
+    },
+    {
+     "cargo": "Estagiária",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2022-01",
+     "ate": "2024-01",
+     "em_curso": false,
+     "de_extenso": "jan/2022",
+     "ate_extenso": "jan/2024",
+     "duracao": "2a",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Analista de Suporte Junior",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2024-01",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "jan/2024",
+     "ate_extenso": null,
+     "duracao": "2a 10m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-06",
+     "ate": "2025-12",
+     "em_curso": false,
+     "de_extenso": "jun/2025",
+     "ate_extenso": "dez/2025",
+     "duracao": "6m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Instrutora de TI",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2026-05",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "mai/2026",
+     "ate_extenso": null,
+     "duracao": "6m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    }
+   ]
+  },
+  {
+   "rotulo": "HR",
+   "cargo_atual": "Analista Bancário - Sistemas",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Presencial",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2019-09",
+   "anos_de_carreira": 7.2,
+   "em_tech": true,
+   "n_experiencias": 3,
+   "experiencias": [
+    {
+     "cargo": "Estagiário de desenvolvimento de software",
+     "empregador": "Empresa nacional",
+     "tipo": "Estágio",
+     "de": "2019-09",
+     "ate": "2021-02",
+     "em_curso": false,
+     "de_extenso": "set/2019",
+     "ate_extenso": "fev/2021",
+     "duracao": "1a 5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Bolsista",
+     "empregador": "IFES · estágio",
+     "tipo": "Bolsa",
+     "de": "2021-09",
+     "ate": "2024-05",
+     "em_curso": false,
+     "de_extenso": "set/2021",
+     "ate_extenso": "mai/2024",
+     "duracao": "2a 8m",
+     "area": "academico",
+     "area_nome": "Acadêmico",
+     "familia": "fora"
+    },
+    {
+     "cargo": "Analista Bancário - Sistemas",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2025-02",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "fev/2025",
+     "ate_extenso": null,
+     "duracao": "1a 9m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
   }
  ],
  "salto": [
@@ -19823,6 +20559,12 @@
    "trilha": "Software"
   },
   {
+   "inicio": 3146,
+   "atual": 15803,
+   "multiplicador": 5.0,
+   "trilha": "Dados"
+  },
+  {
    "inicio": 2758,
    "atual": 13432,
    "multiplicador": 4.9,
@@ -20105,51 +20847,9 @@
    "trilha": "Software"
   },
   {
-   "inicio": 5469,
-   "atual": 14047,
-   "multiplicador": 2.6,
-   "trilha": "Dados"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Software"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Software"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Software"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Dados"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Dados"
-  },
-  {
-   "inicio": 1999,
-   "atual": 5268,
-   "multiplicador": 2.6,
-   "trilha": "Dados"
-  },
-  {
-   "inicio": 4438,
-   "atual": 11589,
-   "multiplicador": 2.6,
+   "inicio": 1573,
+   "atual": 4214,
+   "multiplicador": 2.7,
    "trilha": "Software"
   },
   {
@@ -20159,10 +20859,52 @@
    "trilha": "Dados"
   },
   {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Dados"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Dados"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Dados"
+  },
+  {
    "inicio": 4438,
    "atual": 11589,
    "multiplicador": 2.6,
    "trilha": "Software"
+  },
+  {
+   "inicio": 5469,
+   "atual": 14047,
+   "multiplicador": 2.6,
+   "trilha": "Dados"
   },
   {
    "inicio": 4438,
@@ -20175,6 +20917,18 @@
    "atual": 11589,
    "multiplicador": 2.6,
    "trilha": "Software"
+  },
+  {
+   "inicio": 4438,
+   "atual": 11589,
+   "multiplicador": 2.6,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 1999,
+   "atual": 5268,
+   "multiplicador": 2.6,
+   "trilha": "Dados"
   },
   {
    "inicio": 2758,
@@ -20375,6 +21129,12 @@
    "trilha": "Dados"
   },
   {
+   "inicio": 2952,
+   "atual": 5268,
+   "multiplicador": 1.8,
+   "trilha": "Software"
+  },
+  {
    "inicio": 3146,
    "atual": 5268,
    "multiplicador": 1.7,
@@ -20473,6 +21233,12 @@
   {
    "inicio": 2174,
    "atual": 3079,
+   "multiplicador": 1.4,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 2952,
+   "atual": 4214,
    "multiplicador": 1.4,
    "trilha": "Software"
   },

@@ -100,20 +100,20 @@
   },
   {
    "ano": 2019,
-   "n": 105,
+   "n": 108,
    "med_real": 3146,
    "med_nominal": 2154,
    "sm_ano": 998.0,
    "em_sm": 2.16,
    "acima_sm_nominal": 1156,
-   "p25_sm": 1.54,
+   "p25_sm": 1.58,
    "p75_sm": 3.08,
    "usd": 546,
    "acima_usd": 293
   },
   {
    "ano": 2020,
-   "n": 119,
+   "n": 122,
    "med_real": 4349,
    "med_nominal": 3073,
    "sm_ano": 1044.5,
@@ -126,7 +126,7 @@
   },
   {
    "ano": 2021,
-   "n": 147,
+   "n": 151,
    "med_real": 5816,
    "med_nominal": 4451,
    "sm_ano": 1100.0,
@@ -139,7 +139,7 @@
   },
   {
    "ano": 2022,
-   "n": 169,
+   "n": 174,
    "med_real": 6158,
    "med_nominal": 5150,
    "sm_ano": 1212.0,
@@ -152,7 +152,7 @@
   },
   {
    "ano": 2023,
-   "n": 194,
+   "n": 200,
    "med_real": 5793,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -165,20 +165,20 @@
   },
   {
    "ano": 2024,
-   "n": 200,
-   "med_real": 7985,
-   "med_nominal": 7290,
+   "n": 207,
+   "med_real": 7186,
+   "med_nominal": 6560,
    "sm_ano": 1412.0,
-   "em_sm": 5.16,
-   "acima_sm_nominal": 5878,
+   "em_sm": 4.65,
+   "acima_sm_nominal": 5148,
    "p25_sm": 3.23,
-   "p75_sm": 8.66,
-   "usd": 1353,
-   "acima_usd": 1091
+   "p75_sm": 7.55,
+   "usd": 1217,
+   "acima_usd": 955
   },
   {
    "ano": 2025,
-   "n": 202,
+   "n": 208,
    "med_real": 7883,
    "med_nominal": 7557,
    "sm_ano": 1518.0,
@@ -191,16 +191,16 @@
   },
   {
    "ano": 2026,
-   "n": 195,
-   "med_real": 10535,
-   "med_nominal": 10535,
+   "n": 200,
+   "med_real": 9920,
+   "med_nominal": 9920,
    "sm_ano": 1621.0,
-   "em_sm": 6.5,
-   "acima_sm_nominal": 8914,
-   "p25_sm": 4.6,
+   "em_sm": 6.12,
+   "acima_sm_nominal": 8299,
+   "p25_sm": 3.8,
    "p75_sm": 9.21,
-   "usd": 2029,
-   "acima_usd": 1717
+   "usd": 1910,
+   "acima_usd": 1598
   }
  ],
  "bolsa": {
@@ -209,7 +209,7 @@
   "em_sm": 0.8385744234800838,
   "sm_do_ano": 954.0,
   "abaixo_do_piso": 154,
-  "acima_do_piso_hoje": 8914,
+  "acima_do_piso_hoje": 8299,
   "fonte": "Bolsa nível VI, projeto Prodest/FAPES (valor documentado)"
  },
  "salario_minimo": {
@@ -453,7 +453,7 @@
   },
   {
    "rotulo": "Egressos IFES",
-   "usd": 2029,
+   "usd": 1910,
    "papel": "coorte"
   },
   {
@@ -495,7 +495,7 @@
   },
   {
    "rotulo": "Egressos IFES (mediana do coorte)",
-   "brl": 10535,
+   "brl": 9920,
    "papel": "coorte"
   },
   {
@@ -527,11 +527,11 @@
  "mundo": {
   "global_usd": 4544,
   "eua_usd": 10000,
-  "egressos_usd": 2029,
-  "egressos_brl": 10535,
-  "egressos_em_sm": 6.5,
-  "pct_do_global": 45,
-  "pct_dos_eua": 20,
+  "egressos_usd": 1910,
+  "egressos_brl": 9920,
+  "egressos_em_sm": 6.12,
+  "pct_do_global": 42,
+  "pct_dos_eua": 19,
   "faixa_de_experiencia": "2 a 6 anos"
  },
  "moeda_do_contracheque": {
@@ -545,12 +545,12 @@
  "por_origem_do_empregador": [
   {
    "senioridade": "Júnior",
-   "nacional": 60,
+   "nacional": 63,
    "internacional": 0
   },
   {
    "senioridade": "Pleno",
-   "nacional": 61,
+   "nacional": 63,
    "internacional": 4
   },
   {
@@ -566,8 +566,8 @@
  ],
  "internacional": {
   "hoje": 19,
-  "total": 215,
-  "sem_emprego_atual": 3,
+  "total": 220,
+  "sem_emprego_atual": 6,
   "senior_ou_acima": 15
  },
  "fontes": {
@@ -583,11 +583,11 @@
  "multiplicadores": [
   {
    "faixa": "1–3×",
-   "n": 79
+   "n": 83
   },
   {
    "faixa": "3–6×",
-   "n": 58
+   "n": 59
   },
   {
    "faixa": "6–9×",
@@ -608,7 +608,7 @@
  ],
  "crescimento": {
   "minimo": 0.5,
-  "central": 4.7,
+  "central": 4.6,
   "rotulo_central": "mediana",
   "ressalva_do_rotulo": "O KPI de origem chama este valor de `cresc_medio`; a página o rotula como mediana desde a primeira versão. A mediana aritmética dos 49 perfis é 7,0. Reconciliar os dois é decisão de método, não de layout.",
   "maximo": 18.2
