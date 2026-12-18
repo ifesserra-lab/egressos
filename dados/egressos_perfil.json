@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 173
+   "n_egressos": 174
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -5624,6 +5624,66 @@
       "Python",
       "Ionic"
      ]
+    }
+   ]
+  },
+  {
+   "nome": "José Guilherme Lima",
+   "monograma": "JL",
+   "curso": "bsi",
+   "cargo_atual": "Software Engineer",
+   "empresa_atual": "Stone",
+   "local_atual": "Serra, ES · Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/jose-guilherme-lima/",
+   "na_empresa_atual_desde": "2022-09",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 7,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Stone",
+     "tipo": "Full-time",
+     "inicio": "2022-09",
+     "fim": null,
+     "duracao": "4 anos 4 meses",
+     "local": "Serra, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "W3.Care",
+     "tipo": "Full-time",
+     "inicio": "2022-04",
+     "fim": "2022-09",
+     "duracao": "6 meses",
+     "local": "Serra, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Além",
+     "tipo": "Full-time",
+     "inicio": "2021-05",
+     "fim": "2022-04",
+     "duracao": "1 ano",
+     "local": "Serra, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Conceptho",
+     "tipo": "Full-time",
+     "inicio": "2019-02",
+     "fim": "2021-05",
+     "duracao": "2 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
     }
    ]
   },

@@ -100,7 +100,7 @@
   },
   {
    "ano": 2019,
-   "n": 87,
+   "n": 88,
    "med_real": 3146,
    "med_nominal": 2154,
    "sm_ano": 998.0,
@@ -113,7 +113,7 @@
   },
   {
    "ano": 2020,
-   "n": 92,
+   "n": 93,
    "med_real": 4349,
    "med_nominal": 3073,
    "sm_ano": 1044.5,
@@ -126,7 +126,7 @@
   },
   {
    "ano": 2021,
-   "n": 112,
+   "n": 113,
    "med_real": 5816,
    "med_nominal": 4451,
    "sm_ano": 1100.0,
@@ -139,7 +139,7 @@
   },
   {
    "ano": 2022,
-   "n": 132,
+   "n": 133,
    "med_real": 6158,
    "med_nominal": 5150,
    "sm_ano": 1212.0,
@@ -152,7 +152,7 @@
   },
   {
    "ano": 2023,
-   "n": 153,
+   "n": 154,
    "med_real": 5793,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -165,7 +165,7 @@
   },
   {
    "ano": 2024,
-   "n": 156,
+   "n": 157,
    "med_real": 7985,
    "med_nominal": 7290,
    "sm_ano": 1412.0,
@@ -178,20 +178,20 @@
   },
   {
    "ano": 2025,
-   "n": 158,
-   "med_real": 9509,
-   "med_nominal": 9116,
+   "n": 159,
+   "med_real": 11135,
+   "med_nominal": 10675,
    "sm_ano": 1518.0,
-   "em_sm": 6.01,
-   "acima_sm_nominal": 7598,
-   "p25_sm": 4.07,
-   "p75_sm": 9.31,
-   "usd": 1631,
-   "acima_usd": 1360
+   "em_sm": 7.03,
+   "acima_sm_nominal": 9157,
+   "p25_sm": 4.36,
+   "p75_sm": 10.27,
+   "usd": 1910,
+   "acima_usd": 1639
   },
   {
    "ano": 2026,
-   "n": 153,
+   "n": 154,
    "med_real": 11589,
    "med_nominal": 11589,
    "sm_ano": 1621.0,
@@ -555,7 +555,7 @@
   },
   {
    "senioridade": "Sênior",
-   "nacional": 42,
+   "nacional": 43,
    "internacional": 11
   },
   {
@@ -566,7 +566,7 @@
  ],
  "internacional": {
   "hoje": 17,
-  "total": 172,
+  "total": 173,
   "sem_emprego_atual": 1,
   "senior_ou_acima": 14
  },
@@ -587,7 +587,7 @@
   },
   {
    "faixa": "3–6×",
-   "n": 45
+   "n": 46
   },
   {
    "faixa": "6–9×",

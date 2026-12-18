@@ -2,8 +2,8 @@
  "hoje": "2026-11",
  "hoje_extenso": "nov/2026",
  "indicadores": {
-  "n": 173,
-  "em_tech": 173,
+  "n": 174,
+  "em_tech": 174,
   "anos_media": 7.9,
   "anos_mediana": 7.8,
   "sem_emprego_atual": 1,
@@ -51,7 +51,7 @@
   {
    "familia": "desenvolvimento",
    "nome": "Desenvolvimento",
-   "n": 669
+   "n": 673
   },
   {
    "familia": "dados",
@@ -74,7 +74,7 @@
    "area": "dev",
    "nome": "Dev (geral)",
    "familia": "desenvolvimento",
-   "n": 412
+   "n": 416
   },
   {
    "area": "backend",
@@ -15640,6 +15640,77 @@
      "familia": "desenvolvimento"
     }
    ]
+  },
+  {
+   "rotulo": "FR",
+   "cargo_atual": "Software Engineer",
+   "empregador_atual": "Empresa nacional",
+   "origem": "Nacional",
+   "modalidade": "Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "inicio_carreira": "2019-02",
+   "anos_de_carreira": 7.8,
+   "em_tech": true,
+   "n_experiencias": 4,
+   "experiencias": [
+    {
+     "cargo": "Desenvolvedor de software",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2019-02",
+     "ate": "2021-05",
+     "em_curso": false,
+     "de_extenso": "fev/2019",
+     "ate_extenso": "mai/2021",
+     "duracao": "2a 3m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2021-05",
+     "ate": "2022-04",
+     "em_curso": false,
+     "de_extenso": "mai/2021",
+     "ate_extenso": "abr/2022",
+     "duracao": "11m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-04",
+     "ate": "2022-09",
+     "em_curso": false,
+     "de_extenso": "abr/2022",
+     "ate_extenso": "set/2022",
+     "duracao": "5m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empregador": "Empresa nacional",
+     "tipo": "Full-time",
+     "de": "2022-09",
+     "ate": "2026-11",
+     "em_curso": true,
+     "de_extenso": "set/2022",
+     "ate_extenso": null,
+     "duracao": "4a 2m",
+     "area": "dev",
+     "area_nome": "Dev (geral)",
+     "familia": "desenvolvimento"
+    }
+   ]
   }
  ],
  "salto": [
@@ -16066,6 +16137,12 @@
   {
    "inicio": 3673,
    "atual": 17558,
+   "multiplicador": 4.8,
+   "trilha": "Software"
+  },
+  {
+   "inicio": 3146,
+   "atual": 15100,
    "multiplicador": 4.8,
    "trilha": "Software"
   },

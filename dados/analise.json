@@ -4,7 +4,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 173
+   "n_egressos": 174
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -94,10 +94,10 @@
  "clusters": {
   "0": {
    "n": 55,
-   "anos_medio": 8.7,
+   "anos_medio": 8.8,
    "trilha": "Software",
    "exterior": 0,
-   "lideranca": 19,
+   "lideranca": 18,
    "em_tech": 55,
    "cargos": [
     "Engenheiro de Software Sênior",
@@ -139,7 +139,6 @@
     "Engenheira De Software Pl",
     "Senior Software Engineer",
     "Senior Developer Analyst",
-    "Software Developer II (Fullstack)",
     "Desenvolvedor full stack",
     "Tech Lead / GIS Specialist",
     "Mobile & Backend Developer",
@@ -154,7 +153,8 @@
     "Senior Software Engineer",
     "Analista de implantação",
     "Tech Lead - Senior Software Engineer | Core Banking Wallets",
-    "Coordenador de desenvolvimento"
+    "Coordenador de desenvolvimento",
+    "Software Engineer"
    ]
   },
   "1": {
@@ -175,12 +175,12 @@
    ]
   },
   "2": {
-   "n": 110,
-   "anos_medio": 3.2,
+   "n": 111,
+   "anos_medio": 3.3,
    "trilha": "Software",
    "exterior": 0,
-   "lideranca": 5,
-   "em_tech": 110,
+   "lideranca": 6,
+   "em_tech": 111,
    "cargos": [
     "Analista de Dados",
     "Consulting Engineer",
@@ -237,6 +237,7 @@
     "Analista de Sistemas Pleno",
     "Full Stack Developer — AGERH (State Water Resources Agency of Espírito Santo)",
     "Backend Developer",
+    "Software Developer II (Fullstack)",
     "Analista de suporte de TI",
     "Analista de Dados & Inteligência Artificial",
     "Líder técnico",
@@ -2094,7 +2095,7 @@
    "area_atual": "fullstack",
    "origem": "nacional",
    "senioridade": "Pleno",
-   "cluster": 0
+   "cluster": 2
   },
   {
    "label": "CW",
@@ -3409,13 +3410,31 @@
    "origem": null,
    "senioridade": null,
    "cluster": null
+  },
+  {
+   "label": "FR",
+   "curso": "bsi",
+   "anos": 7.4,
+   "n_empresas": 4,
+   "n_exp": 4,
+   "trilha": 0,
+   "em_tech": 1,
+   "exterior": 0,
+   "comecou_em_formacao": 0,
+   "bolsista": 0,
+   "via_formacao": "direto",
+   "lideranca": 0,
+   "area_atual": "dev",
+   "origem": "nacional",
+   "senioridade": "Sênior",
+   "cluster": 0
   }
  ],
  "insights": {
-  "n": 173,
-  "trilha_software": 149,
+  "n": 174,
+  "trilha_software": 150,
   "trilha_dados": 23,
-  "em_tech": 173,
+  "em_tech": 174,
   "exterior": 7,
   "comecou_em_formacao": 120,
   "bolsistas": 46,
@@ -3427,25 +3446,25 @@
   "em_especializacao": 1
  },
  "comparacao": {
-  "egressos_med_atual": 9987,
+  "egressos_med_atual": 10017,
   "cf_senior_2026": 14608,
   "cf_espec_2026": 20602,
-  "egressos_vs_cf_senior_pct": -32,
+  "egressos_vs_cf_senior_pct": -31,
   "por_exp": [
    {
     "exp": 0,
-    "egressos_epoca": 2664,
+    "egressos_epoca": 2665,
     "mercado_hoje": 3700
    },
    {
     "exp": 3,
-    "egressos_epoca": 7837,
-    "mercado_hoje": 7481
+    "egressos_epoca": 7840,
+    "mercado_hoje": 7477
    },
    {
     "exp": 5,
-    "egressos_epoca": 12078,
-    "mercado_hoje": 12342
+    "egressos_epoca": 12091,
+    "mercado_hoje": 12333
    },
    {
     "exp": 8,
@@ -3489,9 +3508,9 @@
    },
    {
     "senioridade": "Sênior",
-    "n": 53,
-    "med_atual": 14118,
-    "nac": 42,
+    "n": 54,
+    "med_atual": 14190,
+    "nac": 43,
     "intl": 11
    },
    {
@@ -3504,7 +3523,7 @@
   ],
   "por_origem": {
    "nacional": {
-    "n": 155,
+    "n": 156,
     "empresas": [
      "99x Brazil",
      "A3Data",
@@ -3677,8 +3696,8 @@
    {
     "senioridade": "Sênior",
     "nacional": {
-     "n": 42,
-     "med": 13432
+     "n": 43,
+     "med": 13739
     },
     "intl": {
      "n": 11,
@@ -3702,7 +3721,7 @@
  "funcoes": [
   {
    "funcao": "Engenharia de software",
-   "n": 131
+   "n": 132
   },
   {
    "funcao": "Tech Lead / liderança técnica",
@@ -3733,7 +3752,7 @@
  "metodos": [
   {
    "metodo": "Dados / ETL / BI",
-   "n": 86
+   "n": 87
   },
   {
    "metodo": "Arquitetura / microsserviços",
@@ -3741,19 +3760,19 @@
   },
   {
    "metodo": "Cloud (AWS/GCP/Azure)",
-   "n": 52
+   "n": 53
   },
   {
    "metodo": "Ágil / Scrum",
    "n": 48
   },
   {
-   "metodo": "BPM / automação de processos",
+   "metodo": "DevOps / CI-CD",
    "n": 47
   },
   {
-   "metodo": "DevOps / CI-CD",
-   "n": 46
+   "metodo": "BPM / automação de processos",
+   "n": 47
   },
   {
    "metodo": "IA / LLM / ML",
@@ -3765,7 +3784,7 @@
   },
   {
    "metodo": "Mobile híbrido",
-   "n": 19
+   "n": 20
   },
   {
    "metodo": "ITIL / governança de TI",
@@ -3773,7 +3792,7 @@
   }
  ],
  "impacto": {
-  "n": 173,
+  "n": 174,
   "multiplicador_medio": 4.8,
   "tempo_ate_senior_mediana_anos": 8,
   "exp_medio_senior": 7.4,
@@ -3783,7 +3802,7 @@
   "intl_hoje": 17,
   "exp_medio_1o_emprego_intl": 4.2,
   "premio_intl_pct": 50,
-  "retencao_tech": "173/173",
+  "retencao_tech": "174/174",
   "origem": {
    "monitoria_ensino": 36,
    "pesquisa_ic_fapes": 40,
@@ -3795,7 +3814,7 @@
     "bolsa": 46,
     "pendente": 0,
     "formacao_sem_bolsa": 107,
-    "direto": 20
+    "direto": 21
    },
    "evidencia_da_bolsa": {
     "documentada": 11,
@@ -3808,11 +3827,11 @@
   },
   "dispersao_por_trilha": {
    "Software": {
-    "n": 148,
+    "n": 149,
     "min": 1818,
     "q1": 5268,
     "med": 9920,
-    "q3": 14374,
+    "q3": 14925,
     "max": 20192
    },
    "Dados": {
@@ -3826,7 +3845,7 @@
   },
   "dispersao_por_origem": {
    "nacional": {
-    "n": 154,
+    "n": 155,
     "min": 1818,
     "q1": 5268,
     "med": 9920,
@@ -3844,7 +3863,7 @@
   },
   "trilha_x_senioridade": {
    "Software": {
-    "Sênior": 47,
+    "Sênior": 48,
     "Espec./Tech Lead": 19
    },
    "Dados": {
@@ -3869,13 +3888,13 @@
    },
    {
     "nome": "Direto ao mercado",
-    "n": 19
+    "n": 20
    }
   ],
   "trilhas": [
    {
     "nome": "Software",
-    "n": 149
+    "n": 150
    },
    {
     "nome": "Dados",
@@ -3885,7 +3904,7 @@
   "destinos": [
    {
     "nome": "Nacional",
-    "n": 155
+    "n": 156
    },
    {
     "nome": "Internacional",
@@ -3906,7 +3925,7 @@
    {
     "de": "Direto ao mercado",
     "para": "Software",
-    "n": 15
+    "n": 16
    },
    {
     "de": "Bolsa (pesquisa, extensão ou monitoria)",
@@ -3928,7 +3947,7 @@
    {
     "de": "Software",
     "para": "Nacional",
-    "n": 134
+    "n": 135
    },
    {
     "de": "Dados",
@@ -3992,49 +4011,49 @@
   },
   {
    "ano": 2019,
-   "ativos": 95,
+   "ativos": 96,
    "intl": 1,
    "pct": 1
   },
   {
    "ano": 2020,
-   "ativos": 102,
+   "ativos": 103,
    "intl": 3,
    "pct": 3
   },
   {
    "ano": 2021,
-   "ativos": 121,
+   "ativos": 122,
    "intl": 6,
    "pct": 5
   },
   {
    "ano": 2022,
-   "ativos": 140,
+   "ativos": 141,
    "intl": 7,
    "pct": 5
   },
   {
    "ano": 2023,
-   "ativos": 160,
+   "ativos": 161,
    "intl": 10,
    "pct": 6
   },
   {
    "ano": 2024,
-   "ativos": 167,
+   "ativos": 168,
    "intl": 11,
    "pct": 7
   },
   {
    "ano": 2025,
-   "ativos": 171,
+   "ativos": 172,
    "intl": 14,
    "pct": 8
   },
   {
    "ano": 2026,
-   "ativos": 173,
+   "ativos": 174,
    "intl": 16,
    "pct": 9
   }
@@ -4043,7 +4062,7 @@
   "regiao": [
    {
     "regiao": "ES — Grande Vitória",
-    "n": 112
+    "n": 113
    },
    {
     "regiao": "Remoto / não-declarado",
@@ -4077,7 +4096,7 @@
    },
    {
     "modalidade": "Remoto",
-    "n": 38
+    "n": 39
    },
    {
     "modalidade": "Híbrido",
@@ -4087,7 +4106,7 @@
   "setor": [
    {
     "setor": "Outros / nacional",
-    "n": 125
+    "n": 126
    },
    {
     "setor": "Produto / scale-up / startup",
@@ -4141,7 +4160,7 @@
    },
    {
     "porte": "Multinacional / BigTech",
-    "n": 15
+    "n": 16
    },
    {
     "porte": "Média nacional",
@@ -4182,7 +4201,7 @@
    },
    {
     "origem": "Nacional",
-    "n": 78
+    "n": 79
    },
    {
     "origem": "Internacional",
@@ -4206,7 +4225,7 @@
    ],
    "matriz": [
     [
-     4,
+     5,
      11,
      12,
      13,
@@ -4245,9 +4264,9 @@
  },
  "genero": {
   "metodo": "inferido offline do 1º nome (gender-guesser + heurística PT-BR + revisão manual); binário aproximado, não identidade declarada",
-  "n_total": 173,
+  "n_total": 174,
   "F": 38,
-  "M": 135,
+  "M": 136,
   "pct_f": 22,
   "detalhe": {
    "F": {
@@ -4269,18 +4288,18 @@
     }
    },
    "M": {
-    "n": 135,
-    "med_atual": 11433,
+    "n": 136,
+    "med_atual": 11589,
     "med_ini": 2219,
     "cresc_mediano": 4.2,
-    "em_tech": 135,
+    "em_tech": 136,
     "gestao_lideranca": 25,
     "exterior": 6,
     "intl_empregador": 15,
     "trilha_dados": 19,
-    "trilha_sw": 115,
+    "trilha_sw": 116,
     "senioridade": {
-     "Sênior": 43,
+     "Sênior": 44,
      "Espec./Tech Lead": 19,
      "Pleno": 32,
      "Júnior": 40
@@ -4370,7 +4389,7 @@
    [
     [
      "Software",
-     127
+     128
     ],
     [
      "Mobile",
@@ -4392,7 +4411,7 @@
    [
     [
      "Software",
-     135
+     136
     ],
     [
      "Mobile",
@@ -4414,7 +4433,7 @@
    [
     [
      "Software",
-     113
+     114
     ],
     [
      "Mobile",
@@ -4438,7 +4457,7 @@
    [
     "Software",
     "Software",
-    105
+    106
    ],
    [
     "Software",
@@ -4525,7 +4544,7 @@
    [
     "Software",
     "Software",
-    102
+    103
    ],
    [
     "Software",
@@ -4604,7 +4623,7 @@
    ]
   ],
   "insight": {
-   "entrada_software": 127,
+   "entrada_software": 128,
    "atual_gestao": 30,
    "atual_dados": 23,
    "com_transicao": 85
@@ -4617,7 +4636,7 @@
   },
   {
    "faixa": "3–6×",
-   "n": 45
+   "n": 46
   },
   {
    "faixa": "6–9×",

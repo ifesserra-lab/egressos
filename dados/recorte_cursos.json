@@ -15,8 +15,8 @@
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 173,
-    "so_na_coleta": 85,
+    "no_estudo_original": 174,
+    "so_na_coleta": 84,
     "identificados": 258,
     "sem_emprego_atual": 1
    },
@@ -813,7 +813,7 @@
      "de": 258
     },
     "jornada": {
-     "com": 198,
+     "com": 199,
      "de": 207
     }
    },
@@ -5213,9 +5213,37 @@
      "monograma": "JL",
      "cargo": "Software Engineer",
      "empresa": "Stone",
-     "local": "Serra, Espírito Santo, Brazil",
+     "local": "Serra, Espírito Santo, Brasil",
      "linkedin": "https://www.linkedin.com/in/jose-guilherme-lima/",
-     "jornada": []
+     "jornada": [
+      {
+       "cargo": "Software Engineer",
+       "empresa": "Stone",
+       "inicio": "2022-09",
+       "duracao": "4 anos 4 meses"
+      },
+      {
+       "cargo": "Software Engineer",
+       "empresa": "W3.Care",
+       "inicio": "2022-04",
+       "fim": "2022-09",
+       "duracao": "6 meses"
+      },
+      {
+       "cargo": "Software Engineer",
+       "empresa": "Além",
+       "inicio": "2021-05",
+       "fim": "2022-04",
+       "duracao": "1 ano"
+      },
+      {
+       "cargo": "Desenvolvedor de software",
+       "empresa": "Conceptho",
+       "inicio": "2019-02",
+       "fim": "2021-05",
+       "duracao": "2 anos 4 meses"
+      }
+     ]
     },
     {
      "nome": "João Augusto Casagrande da Silva",
@@ -9760,7 +9788,7 @@
     }
    ],
    "cargos_no_tempo": {
-    "pessoas": 198,
+    "pessoas": 199,
     "cargos_distintos": 503,
     "cargos": [
      {
@@ -9771,8 +9799,8 @@
      },
      {
       "texto": "Desenvolvedor de software",
-      "ocuparam": 18,
-      "primeiro": 7,
+      "ocuparam": 19,
+      "primeiro": 8,
       "atual": 5
      },
      {
@@ -9789,9 +9817,9 @@
      },
      {
       "texto": "Software Engineer",
-      "ocuparam": 12,
+      "ocuparam": 13,
       "primeiro": 1,
-      "atual": 5
+      "atual": 6
      },
      {
       "texto": "Analista de sistemas",
@@ -15499,6 +15527,31 @@
       ]
      },
      {
+      "nome": "José Guilherme Silva de Lima",
+      "passos": [
+       {
+        "ano": "2019",
+        "cargo": "Desenvolvedor de software",
+        "em_curso": false
+       },
+       {
+        "ano": "2021",
+        "cargo": "Software Engineer",
+        "em_curso": false
+       },
+       {
+        "ano": "2022",
+        "cargo": "Software Engineer",
+        "em_curso": false
+       },
+       {
+        "ano": "2022",
+        "cargo": "Software Engineer",
+        "em_curso": true
+       }
+      ]
+     },
+     {
       "nome": "João Augusto Casagrande da Silva",
       "passos": [
        {
@@ -18492,6 +18545,11 @@
      "hoje": 3
     },
     {
+     "texto": "Conceptho",
+     "pessoas": 3,
+     "hoje": 2
+    },
+    {
      "texto": "Findes",
      "pessoas": 3,
      "hoje": 2
@@ -18587,11 +18645,6 @@
      "hoje": 2
     },
     {
-     "texto": "Conceptho",
-     "pessoas": 2,
-     "hoje": 2
-    },
-    {
      "texto": "Kranio",
      "pessoas": 2,
      "hoje": 2
@@ -18608,6 +18661,11 @@
     },
     {
      "texto": "SafetyTec",
+     "pessoas": 2,
+     "hoje": 2
+    },
+    {
+     "texto": "Stone",
      "pessoas": 2,
      "hoje": 2
     },
@@ -18630,6 +18688,11 @@
      "texto": "Vivo (Telefônica Brasil)",
      "pessoas": 2,
      "hoje": 2
+    },
+    {
+     "texto": "Além",
+     "pessoas": 2,
+     "hoje": 1
     },
     {
      "texto": "Atman Systems",
@@ -18693,6 +18756,11 @@
     },
     {
      "texto": "Sollo Brasil Contact Center",
+     "pessoas": 2,
+     "hoje": 1
+    },
+    {
+     "texto": "W3.Care",
      "pessoas": 2,
      "hoje": 1
     },
@@ -18853,11 +18921,6 @@
     },
     {
      "texto": "Allware Software",
-     "pessoas": 1,
-     "hoje": 1
-    },
-    {
-     "texto": "Além",
      "pessoas": 1,
      "hoje": 1
     },
@@ -19302,11 +19365,6 @@
      "hoje": 1
     },
     {
-     "texto": "Stone",
-     "pessoas": 1,
-     "hoje": 1
-    },
-    {
      "texto": "Superset",
      "pessoas": 1,
      "hoje": 1
@@ -19388,11 +19446,6 @@
     },
     {
      "texto": "Vital Engenharia Ambiental",
-     "pessoas": 1,
-     "hoje": 1
-    },
-    {
-     "texto": "W3.Care",
      "pessoas": 1,
      "hoje": 1
     },

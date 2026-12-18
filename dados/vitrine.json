@@ -3,11 +3,11 @@
  "excecao": "Página NOMEADA — uma das duas exceções autorizadas ao anonimato, por decisão da coordenação. Nome, cargo, empresa e cidade são dado de nível LinkedIn, que a própria pessoa publica. NÃO há renda por pessoa aqui, em nenhuma profundidade: a estimativa vive atrelada a cargo, em renda_por_senioridade. Egressos podem pedir remoção.",
  "hoje": 2026,
  "indicadores": {
-  "n": 173,
+  "n": 174,
   "exterior_hoje": 11,
   "ja_atuaram_fora": 16,
   "empresas": 133,
-  "bigtech": 15,
+  "bigtech": 16,
   "lideranca": 16,
   "bolsistas": 46,
   "com_formacao": 153,
@@ -10271,6 +10271,83 @@
    "inicio_carreira": "2021-08"
   },
   {
+   "nome": "José Guilherme Lima",
+   "monograma": "JL",
+   "tom": 340,
+   "curso": "bsi",
+   "cargo": "Software Engineer",
+   "empresa": "Stone",
+   "lugar": "Serra, ES",
+   "regiao": "Espírito Santo",
+   "pais": "Espírito Santo",
+   "bandeira": "",
+   "trilha": "Software",
+   "nivel": "Pleno",
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "internacional": false,
+   "liderou": false,
+   "bolsa": false,
+   "jornada": [
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Stone",
+     "tipo": "Full-time",
+     "de": "2022-09",
+     "ate": null,
+     "duracao": "4 anos 4 meses",
+     "local": "Serra, ES · Remoto",
+     "descricao": "",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "W3.Care",
+     "tipo": "Full-time",
+     "de": "2022-04",
+     "ate": "2022-09",
+     "duracao": "6 meses",
+     "local": "Serra, ES · Remoto",
+     "descricao": "- Desenvolvimento e manutenção de micro-serviços em Golang, utilizando banco de dados Postgres e outras tecnologias/ferramentas como docker, docker-compose e git; - Desenvolvimento e manutenção de aplicações web com Vue.Js.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Além",
+     "tipo": "Full-time",
+     "de": "2021-05",
+     "ate": "2022-04",
+     "duracao": "1 ano",
+     "local": "Serra, ES · Remoto",
+     "descricao": "- Desenvolvimento de aplicações web utilizando Node.js e Vue.js; - Desenvolvimento de API’s Rest e GraphQL utilizando Node.js, Prisma, Nexus, Hasura e MySQL, além de CI/CD com GitHub Actions e AWS CDK;",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Conceptho",
+     "tipo": "Full-time",
+     "de": "2019-02",
+     "ate": "2021-05",
+     "duracao": "2 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "descricao": "- Desenvolvimento de aplicações web utilizando Node.js e Vue.js; - Desenvolvimento de API’s Rest e GraphQL utilizando Node.js, Prisma, Nexus, Hasura e MySQL, além de CI/CD com GitHub Actions e AWS CDK; - Desenvolvimento mobile com Flutter.",
+     "skills": [],
+     "bolsa": false,
+     "fonte_bolsa": ""
+    }
+   ],
+   "porte_do_empregador": "Multinacional/BigTech",
+   "setor_do_empregador": "Fintech/Pagamentos",
+   "origem_do_empregador": "Nacional",
+   "inicio_carreira": "2019-02"
+  },
+  {
    "nome": "Julia Campos",
    "monograma": "JC",
    "tom": 220,
@@ -17196,7 +17273,7 @@
     "ano": 2019,
     "pontos": {
      "Serra, ES": 20,
-     "Vitória, ES": 59,
+     "Vitória, ES": 60,
      "Vila Velha, ES": 5,
      "Belo Horizonte": 1,
      "Santiago": 1,
@@ -17206,7 +17283,7 @@
      "Espírito Santo": 5,
      "Guatemala": 1
     },
-    "total": 96,
+    "total": 97,
     "sem": 1,
     "exterior": 3
    },
@@ -17214,7 +17291,7 @@
     "ano": 2020,
     "pontos": {
      "Londres": 1,
-     "Vitória, ES": 59,
+     "Vitória, ES": 60,
      "Armonk, NY": 1,
      "Oeiras": 1,
      "Salvador": 2,
@@ -17229,7 +17306,7 @@
      "Cariacica, ES": 1,
      "Guatemala": 1
     },
-    "total": 99,
+    "total": 100,
     "sem": 1,
     "exterior": 6
    },
@@ -17245,7 +17322,7 @@
      "Espírito Santo": 9,
      "Santiago": 2,
      "Vila Velha, ES": 10,
-     "Serra, ES": 11,
+     "Serra, ES": 12,
      "Florianópolis": 2,
      "São Paulo": 13,
      "Cariacica, ES": 1,
@@ -17255,7 +17332,7 @@
      "Curitiba": 4,
      "Guatemala": 1
     },
-    "total": 121,
+    "total": 122,
     "sem": 0,
     "exterior": 8
    },
@@ -17272,7 +17349,7 @@
      "Santiago": 2,
      "Vila Velha, ES": 12,
      "São Paulo": 17,
-     "Serra, ES": 22,
+     "Serra, ES": 23,
      "Florianópolis": 4,
      "Cariacica, ES": 1,
      "Buenos Aires": 1,
@@ -17285,7 +17362,7 @@
      "Rio de Janeiro": 1,
      "Chile": 1
     },
-    "total": 142,
+    "total": 143,
     "sem": 5,
     "exterior": 13
    },
@@ -17303,7 +17380,7 @@
      "Santiago": 2,
      "Vila Velha, ES": 14,
      "São Paulo": 16,
-     "Serra, ES": 17,
+     "Serra, ES": 18,
      "Florianópolis": 4,
      "Buenos Aires": 1,
      "Curitiba": 4,
@@ -17318,7 +17395,7 @@
      "Chile": 2,
      "Viana, ES": 1
     },
-    "total": 158,
+    "total": 159,
     "sem": 5,
     "exterior": 15
    },
@@ -17334,7 +17411,7 @@
      "Vitória, ES": 63,
      "Santiago": 1,
      "Vila Velha, ES": 13,
-     "Serra, ES": 17,
+     "Serra, ES": 18,
      "Florianópolis": 3,
      "Cariacica, ES": 4,
      "Buenos Aires": 1,
@@ -17349,7 +17426,7 @@
      "Porto": 1,
      "Chile": 2
     },
-    "total": 164,
+    "total": 165,
     "sem": 5,
     "exterior": 15
    },
@@ -17365,7 +17442,7 @@
      "Vitória, ES": 58,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 18,
+     "Serra, ES": 19,
      "Cariacica, ES": 2,
      "Buenos Aires": 1,
      "Curitiba": 3,
@@ -17379,7 +17456,7 @@
      "Chile": 2,
      "Estados Unidos": 1
     },
-    "total": 162,
+    "total": 163,
     "sem": 8,
     "exterior": 13
    },
@@ -17395,7 +17472,7 @@
      "Vitória, ES": 62,
      "Santiago": 1,
      "Dublin": 1,
-     "Serra, ES": 16,
+     "Serra, ES": 17,
      "Cariacica, ES": 1,
      "Buenos Aires": 1,
      "Curitiba": 3,
@@ -17410,7 +17487,7 @@
      "Florianópolis": 2,
      "Chile": 2
     },
-    "total": 159,
+    "total": 160,
     "sem": 11,
     "exterior": 15
    }
@@ -19904,7 +19981,7 @@
   },
   {
    "porte": "Multinacional / BigTech",
-   "n": 15
+   "n": 16
   },
   {
    "porte": "Média nacional",
@@ -19914,7 +19991,7 @@
  "setor": [
   {
    "setor": "Outros / nacional",
-   "n": 125
+   "n": 126
   },
   {
    "setor": "Produto / scale-up / startup",
@@ -19952,7 +20029,7 @@
  "regiao_das_empresas": [
   {
    "regiao": "ES — Grande Vitória",
-   "n": 112
+   "n": 113
   },
   {
    "regiao": "Remoto / não-declarado",

@@ -4,7 +4,7 @@
  "ingestao_horizon": "12/12/2026, 17:00",
  "regra_de_cruzamento": "por nome, contra o cadastro de egressos; homônimos descartados à mão",
  "privacidade": "Só contagens. Sem nome, id ou rótulo: o Horizon é público e nomeado, e o rótulo carrega renda estimada.",
- "n_coorte": 173,
+ "n_coorte": 174,
  "n_com_ic": 23,
  "n_com_bolsa_remunerada": 10,
  "n_so_voluntaria_ou_cancelada": 13,
