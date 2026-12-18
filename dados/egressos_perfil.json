@@ -6,7 +6,7 @@
    "nome": "Bacharelado em Sistemas de Informação",
    "grau": "bacharelado",
    "campus": "Serra",
-   "n_egressos": 174
+   "n_egressos": 216
   },
   "engenharia": {
    "nome": "Engenharia de Controle e Automação",
@@ -21,6 +21,66 @@
  "licenca": "CC BY 4.0",
  "atribuicao": "Estudo de egressos de TI — Ifes Campus Serra",
  "egressos": [
+  {
+   "nome": "Abner Benicio",
+   "monograma": "AB",
+   "curso": "bsi",
+   "cargo_atual": "Software Analyst Junior",
+   "empresa_atual": "Prosperi",
+   "local_atual": "Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/abner-benicio-303763235/",
+   "na_empresa_atual_desde": "2024-06",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Software Analyst Junior",
+     "empresa": "Prosperi",
+     "tipo": "Full-time",
+     "inicio": "2026-01",
+     "fim": null,
+     "duracao": "1 ano",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Analyst Trainee",
+     "empresa": "Prosperi",
+     "tipo": "Full-time",
+     "inicio": "2025-07",
+     "fim": "2026-01",
+     "duracao": "7 meses",
+     "local": "Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de Sistemas",
+     "empresa": "Prosperi",
+     "tipo": "Estágio",
+     "inicio": "2024-06",
+     "fim": "2025-07",
+     "duracao": "1 ano 2 meses",
+     "local": "Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de TI",
+     "empresa": "Bandes ES",
+     "tipo": "Estágio",
+     "inicio": "2023-07",
+     "fim": "2024-04",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
   {
    "nome": "Alex Rossoni",
    "monograma": "AR",
@@ -82,6 +142,156 @@
    ]
   },
   {
+   "nome": "Aline Bravin Prasser",
+   "monograma": "AP",
+   "curso": "bsi",
+   "cargo_atual": "Senior Frontend Developer",
+   "empresa_atual": "BIX Tech",
+   "local_atual": "Remote",
+   "area_atual": "frontend",
+   "area_atual_nome": "Frontend",
+   "linkedin": "https://www.linkedin.com/in/aline-bravin-prasser/",
+   "na_empresa_atual_desde": "2024-06",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 7,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Senior Frontend Developer",
+     "empresa": "BIX Tech",
+     "tipo": "Full-time",
+     "inicio": "2024-06",
+     "fim": null,
+     "duracao": "2 anos 7 meses",
+     "local": "Remote",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Senior Frontend Developer",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2024-02",
+     "fim": "2024-06",
+     "duracao": "5 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Frontend Developer",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2021-09",
+     "fim": "2024-02",
+     "duracao": "2 anos 6 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "frontend"
+    },
+    {
+     "cargo": "UX Designer",
+     "empresa": "UseRH",
+     "tipo": "Full-time",
+     "inicio": "2021-06",
+     "fim": "2021-08",
+     "duracao": "3 meses",
+     "local": "Remote",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Freelance",
+     "tipo": "Freelance",
+     "inicio": "2020-12",
+     "fim": "2021-05",
+     "duracao": "6 meses",
+     "local": "Serra, ES · Remoto",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Database Analyst",
+     "empresa": "Databasers",
+     "tipo": "Full-time",
+     "inicio": "2019-07",
+     "fim": "2020-11",
+     "duracao": "1 ano 5 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "data"
+    }
+   ]
+  },
+  {
+   "nome": "Alvaro Martins",
+   "monograma": "AM",
+   "curso": "bsi",
+   "cargo_atual": "Engenheiro de Inteligência Artificial",
+   "empresa_atual": "Vale",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "linkedin": "https://www.linkedin.com/in/alvaromartins7/",
+   "na_empresa_atual_desde": "2025-02",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Engenheiro de Inteligência Artificial",
+     "empresa": "Vale",
+     "tipo": "Full-time",
+     "inicio": "2025-02",
+     "fim": null,
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Analista de Sistemas Pleno III",
+     "empresa": "LYNX PROCESS",
+     "tipo": "Full-time",
+     "inicio": "2024-05",
+     "fim": "2025-01",
+     "duracao": "9 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de Sistemas e BI",
+     "empresa": "Politintas",
+     "tipo": "Full-time",
+     "inicio": "2024-01",
+     "fim": "2024-05",
+     "duracao": "5 meses",
+     "local": "Cariacica, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Engenheiro de Dados (Data Office)",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "inicio": "2023-03",
+     "fim": "2023-12",
+     "duracao": "10 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Analista de Sistemas (Backoffice)",
+     "empresa": "Autoglass - Brasil",
+     "tipo": "Estágio",
+     "inicio": "2021-05",
+     "fim": "2023-03",
+     "duracao": "1 ano 11 meses",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Ana Carolina Cebin Pereira",
    "monograma": "AP",
    "curso": "bsi",
@@ -134,6 +344,175 @@
      "fim": "2022-10",
      "local": "",
      "area": "gestao"
+    }
+   ]
+  },
+  {
+   "nome": "Ana Elisa Rezende",
+   "monograma": "AR",
+   "curso": "bsi",
+   "cargo_atual": "Analista de QA",
+   "empresa_atual": "NTT DATA, Inc.",
+   "local_atual": "Vitória, ES · Híbrido",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/ana-elisa-rezende-qa/",
+   "na_empresa_atual_desde": "2024-07",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de QA",
+     "empresa": "NTT DATA, Inc.",
+     "tipo": "Full-time",
+     "inicio": "2024-07",
+     "fim": null,
+     "duracao": "2 anos 6 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de QA",
+     "empresa": "iSmartBlue",
+     "tipo": "Self-employed",
+     "inicio": "2024-04",
+     "fim": "2024-11",
+     "duracao": "8 meses",
+     "local": "Vitória, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de QA",
+     "empresa": "DXC Technology",
+     "tipo": "Full-time",
+     "inicio": "2021-09",
+     "fim": "2024-07",
+     "duracao": "2 anos 11 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "inicio": "2019-09",
+     "fim": "2021-09",
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Databasers",
+     "tipo": "Estágio",
+     "inicio": "2019-08",
+     "fim": "2019-08",
+     "duracao": "1 mês",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Ana Gabriella",
+   "monograma": "AG",
+   "curso": "bsi",
+   "cargo_atual": "Analista de desenvolvimento júnior",
+   "empresa_atual": "TOTVS Leste",
+   "local_atual": "Vila Velha, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/anagabriellagomes/",
+   "na_empresa_atual_desde": "2022-01",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de desenvolvimento júnior",
+     "empresa": "TOTVS Leste",
+     "tipo": "Full-time",
+     "inicio": "2026-08",
+     "fim": null,
+     "duracao": "5 meses",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Assistente de infraestrutura",
+     "empresa": "TOTVS Leste",
+     "tipo": "Full-time",
+     "inicio": "2024-01",
+     "fim": "2026-08",
+     "local": "Vila Velha, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiária de TI",
+     "empresa": "TOTVS Leste",
+     "tipo": "Estágio",
+     "inicio": "2022-01",
+     "fim": "2024-01",
+     "duracao": "2 anos 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Ana Paula Martins Dias",
+   "monograma": "AD",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Métricas de Software",
+   "empresa_atual": "FATTO Consultoria e Sistemas",
+   "local_atual": "Vitória, ES · Híbrido",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/ana-paula-martins-dias-guimaraes/",
+   "na_empresa_atual_desde": "2020-10",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Analista de Métricas de Software",
+     "empresa": "FATTO Consultoria e Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2021-11",
+     "fim": null,
+     "duracao": "5 anos 2 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "data"
+    },
+    {
+     "cargo": "Estagiária em Análise de Pontos de Função",
+     "empresa": "FATTO Consultoria e Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2020-10",
+     "fim": "2021-11",
+     "duracao": "1 ano 2 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "data"
+    },
+    {
+     "cargo": "Iniciação Científica",
+     "empresa": "Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2018-08",
+     "fim": "2020-08",
+     "duracao": "2 anos 1 mês",
+     "local": "Espírito Santo",
+     "area": "academico"
     }
    ]
   },
@@ -286,6 +665,217 @@
    ]
   },
   {
+   "nome": "André Altivo Oliveira",
+   "monograma": "AO",
+   "curso": "bsi",
+   "cargo_atual": "Aprendiz",
+   "empresa_atual": "V1 App",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/andrealtivooliveira/",
+   "na_empresa_atual_desde": "2024-10",
+   "senioridade": "Júnior",
+   "anos_de_carreira": null,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Aprendiz",
+     "empresa": "Findes",
+     "tipo": "Aprendizagem",
+     "inicio": "2024-09",
+     "fim": null,
+     "duracao": "2 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "academico",
+     "simultanea": true
+    },
+    {
+     "cargo": "Aprendiz",
+     "empresa": "V1 App",
+     "tipo": "Aprendizagem",
+     "inicio": "2024-10",
+     "fim": null,
+     "duracao": "2 anos 3 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Professor de computação",
+     "empresa": "Senac Espírito Santo",
+     "tipo": "Contract",
+     "inicio": "2023-10",
+     "fim": "2024-01",
+     "duracao": "4 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    }
+   ]
+  },
+  {
+   "nome": "André Coelho",
+   "monograma": "AC",
+   "curso": "bsi",
+   "cargo_atual": "Deputy DevOps Team Lead | Platform Engineering",
+   "empresa_atual": "Leds - Ifes",
+   "local_atual": "Serra, Espírito Santo, Brasil",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/andreluizcoelhosilva/",
+   "na_empresa_atual_desde": "2024-05",
+   "senioridade": "Espec./Tech Lead",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Deputy DevOps Team Lead | Platform Engineering",
+     "empresa": "Leds - Ifes",
+     "tipo": "Full-time",
+     "inicio": "2026-05",
+     "fim": null,
+     "duracao": "8 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "DevOps Analyst",
+     "empresa": "Leds - Ifes",
+     "tipo": "Full-time",
+     "inicio": "2025-03",
+     "fim": "2026-05",
+     "duracao": "1 ano 3 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor full stack",
+     "empresa": "Leds - Ifes",
+     "tipo": "Part-time",
+     "inicio": "2024-05",
+     "fim": "2025-02",
+     "duracao": "10 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Lead Applied Solutions",
+     "tipo": "Part-time",
+     "inicio": "2021-05",
+     "fim": "2023-11",
+     "duracao": "2 anos 7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "André Martins",
+   "monograma": "AM",
+   "curso": "bsi",
+   "cargo_atual": "Analista de TI",
+   "empresa_atual": "Sesc Espírito Santo",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/objetovazio/",
+   "na_empresa_atual_desde": "2025-08",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 4,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de TI",
+     "empresa": "Sesc Espírito Santo",
+     "tipo": "Full-time",
+     "inicio": "2025-08",
+     "fim": null,
+     "duracao": "1 ano 5 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software pleno",
+     "empresa": "LiberFly",
+     "tipo": "Full-time",
+     "inicio": "2024-10",
+     "fim": "2025-07",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "LexisNexis Risk Solutions",
+     "tipo": "Full-time",
+     "inicio": "2021-01",
+     "fim": "2023-10",
+     "duracao": "2 anos 10 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Internship",
+     "empresa": "LexisNexis Risk Solutions",
+     "tipo": "Estágio",
+     "inicio": "2019-03",
+     "fim": "2021-01",
+     "duracao": "1 ano 11 meses",
+     "local": "São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "PROSPERI - OTIMIZANDO PROJETOS, GERANDO RESULTADOS",
+     "tipo": "Estágio",
+     "inicio": "2018-11",
+     "fim": "2019-03",
+     "duracao": "5 meses",
+     "local": "Vitória, Espírito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Phidelis Tecnologia",
+     "tipo": "Estágio",
+     "inicio": "2018-03",
+     "fim": "2018-11",
+     "duracao": "9 meses",
+     "local": "Vila Velha, Espírito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "ETAURE TI & AUTOMAÇÃO",
+     "tipo": "Estágio",
+     "inicio": "2017-03",
+     "fim": "2018-03",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2015-01",
+     "fim": "2017-01",
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "André Spadetto Leão",
    "monograma": "AL",
    "curso": "bsi",
@@ -397,6 +987,86 @@
      "local": "RM Vitória, ES",
      "area": "dev",
      "skills": []
+    }
+   ]
+  },
+  {
+   "nome": "Andre Vitória",
+   "monograma": "AV",
+   "curso": "bsi",
+   "cargo_atual": "Principal AI Engineer",
+   "empresa_atual": "Vale",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "ml",
+   "area_atual_nome": "Machine Learning",
+   "linkedin": "https://www.linkedin.com/in/andre-vitoria/",
+   "na_empresa_atual_desde": "2024-07",
+   "senioridade": "Espec./Tech Lead",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Principal AI Engineer",
+     "empresa": "Vale",
+     "tipo": "Full-time",
+     "inicio": "2026-09",
+     "fim": null,
+     "duracao": "4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Senior Data & AI Architect",
+     "empresa": "Vale",
+     "tipo": "Full-time",
+     "inicio": "2024-07",
+     "fim": "2026-09",
+     "duracao": "2 anos 3 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Staff Machine Learning Engineer",
+     "empresa": "PicPay",
+     "tipo": "Full-time",
+     "inicio": "2022-05",
+     "fim": "2024-07",
+     "duracao": "2 anos 3 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "ml"
+    },
+    {
+     "cargo": "Advanced Analytics Architect",
+     "empresa": "TIVIT",
+     "tipo": "Full-time",
+     "inicio": "2019-12",
+     "fim": "2022-04",
+     "duracao": "2 anos 5 meses",
+     "local": "Vitória e Região, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Analytics Architecture Intern",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "inicio": "2018-04",
+     "fim": "2019-12",
+     "duracao": "1 ano 9 meses",
+     "local": "Vitória e Região",
+     "area": "data"
+    },
+    {
+     "cargo": "Scientific Researcher",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2016-08",
+     "fim": "2017-07",
+     "duracao": "1 ano",
+     "local": "Serra",
+     "area": "academico"
     }
    ]
   },
@@ -630,6 +1300,66 @@
    ]
   },
   {
+   "nome": "Antônio Carlos Durães da Silva",
+   "monograma": "AS",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor full stack",
+   "empresa_atual": "Grupo Autoglass",
+   "local_atual": "Vila Velha, ES · Híbrido",
+   "area_atual": "fullstack",
+   "area_atual_nome": "Fullstack",
+   "linkedin": "https://www.linkedin.com/in/antonio-carlos-duraes-da-silva/",
+   "na_empresa_atual_desde": "2026-09",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 7,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor full stack",
+     "empresa": "Grupo Autoglass",
+     "tipo": "Full-time",
+     "inicio": "2026-09",
+     "fim": null,
+     "duracao": "4 meses",
+     "local": "Vila Velha, ES · Híbrido",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Líder técnico",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2022-05",
+     "fim": "2026-08",
+     "duracao": "4 anos 4 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Analista e Desenvolvedor de Software",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2019-07",
+     "fim": "2022-04",
+     "duracao": "2 anos 10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de Software",
+     "empresa": "AEVO",
+     "tipo": "Estágio",
+     "inicio": "2018-07",
+     "fim": "2019-07",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Antônio Henrique Steinkopf Nascimento",
    "monograma": "AN",
    "curso": "bsi",
@@ -668,6 +1398,76 @@
    ]
   },
   {
+   "nome": "Aroldo Vargas",
+   "monograma": "AV",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Dados Pleno | Mid-Level Data Analyst",
+   "empresa_atual": "Eurotextil Comércio e Importação",
+   "local_atual": "Vila Velha, Espírito Santo, Brazil",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/aroldo-vargas-977321150/",
+   "na_empresa_atual_desde": "2020-08",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Analista de Dados Pleno | Mid-Level Data Analyst",
+     "empresa": "Eurotextil Comércio e Importação",
+     "tipo": "Full-time",
+     "inicio": "2024-06",
+     "fim": null,
+     "duracao": "2 anos 7 meses",
+     "local": "Vila Velha, Espírito Santo, Brazil",
+     "area": "data"
+    },
+    {
+     "cargo": "Analista de Dados Júnior | Entry-Level Data Analyst",
+     "empresa": "Eurotextil Comércio e Importação",
+     "tipo": "Full-time",
+     "inicio": "2023-01",
+     "fim": "2024-06",
+     "duracao": "1 ano 6 meses",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Analista de Sistemas | Systems Analyst",
+     "empresa": "Eurotextil Comércio e Importação",
+     "tipo": "Full-time",
+     "inicio": "2021-01",
+     "fim": "2022-12",
+     "duracao": "2 anos",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de Sistemas de Informação | Intern Systems Analyst",
+     "empresa": "Eurotextil Comércio e Importação",
+     "tipo": "Estágio",
+     "inicio": "2020-08",
+     "fim": "2020-12",
+     "duracao": "5 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Pesquisador",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Bolsa",
+     "inicio": "2019-08",
+     "fim": "2021-07",
+     "duracao": "2 anos",
+     "local": "Serra, Espírito Santo",
+     "area": "academico"
+    }
+   ]
+  },
+  {
    "nome": "Arthur Cremasco Amaral",
    "monograma": "AA",
    "curso": "bsi",
@@ -702,6 +1502,136 @@
      "inicio": "2023-03",
      "fim": "2024-09",
      "duracao": "1 ano 7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Beatriz Auer Mariano",
+   "monograma": "BM",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedora back end",
+   "empresa_atual": "CI&T",
+   "local_atual": "Remote",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "linkedin": "https://www.linkedin.com/in/beatriz-auer-mariano-141737219/",
+   "na_empresa_atual_desde": "2023-03",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedora back end",
+     "empresa": "CI&T",
+     "tipo": "Full-time",
+     "inicio": "2025-02",
+     "fim": null,
+     "duracao": "1 ano 11 meses",
+     "local": "Remote",
+     "area": "backend"
+    },
+    {
+     "cargo": "Estagiária de desenvolvimento de software",
+     "empresa": "CI&T",
+     "tipo": "Estágio",
+     "inicio": "2023-03",
+     "fim": "2025-02",
+     "duracao": "2 anos",
+     "local": "Campinas, São Paulo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiária de TI",
+     "empresa": "UFES - Universidade Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2022-09",
+     "fim": "2022-12",
+     "duracao": "4 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Aprendiz de técnico",
+     "empresa": "ArcelorMittal",
+     "tipo": "Aprendizagem",
+     "inicio": "2020-02",
+     "fim": "2021-07",
+     "duracao": "1 ano 6 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "academico"
+    }
+   ]
+  },
+  {
+   "nome": "Bianca Albuquerque",
+   "monograma": "BA",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor de front-end Pleno",
+   "empresa_atual": "Grupo Quattror",
+   "local_atual": "Vila Velha, ES · Híbrido",
+   "area_atual": "frontend",
+   "area_atual_nome": "Frontend",
+   "linkedin": "https://www.linkedin.com/in/bianca-albuquerque/",
+   "na_empresa_atual_desde": "2024-08",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 4,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de front-end Pleno",
+     "empresa": "Grupo Quattror",
+     "tipo": "Full-time",
+     "inicio": "2025-10",
+     "fim": null,
+     "duracao": "1 ano 3 meses",
+     "local": "Vila Velha, ES · Híbrido",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Desenvolvedor de front-end Júnior",
+     "empresa": "Grupo Quattror",
+     "tipo": "Full-time",
+     "inicio": "2024-08",
+     "fim": "2025-10",
+     "duracao": "1 ano 3 meses",
+     "local": "Vila Velha, ES · Híbrido",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Desenvolvedor JR",
+     "empresa": "americanas s.a.",
+     "tipo": "Full-time",
+     "inicio": "2022-06",
+     "fim": "2023-08",
+     "duracao": "1 ano 3 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Assistente de projetos",
+     "empresa": "americanas s.a.",
+     "tipo": "Full-time",
+     "inicio": "2021-11",
+     "fim": "2022-06",
+     "duracao": "8 meses",
+     "local": "Viana, ES · Híbrido",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "FATTO Consultoria e Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2020-03",
+     "fim": "2021-07",
+     "duracao": "1 ano 5 meses",
      "local": "Vitória, Espírito Santo, Brasil",
      "area": "dev"
     }
@@ -791,6 +1721,66 @@
    ]
   },
   {
+   "nome": "Brenno Milanezi",
+   "monograma": "BM",
+   "curso": "bsi",
+   "cargo_atual": "Analista Desenvolvedor",
+   "empresa_atual": "V1 App",
+   "local_atual": "Vitória, ES · Híbrido",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/brenno-milanezi/",
+   "na_empresa_atual_desde": "2021-05",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista Desenvolvedor",
+     "empresa": "V1 App",
+     "tipo": "Full-time",
+     "inicio": "2022-06",
+     "fim": null,
+     "duracao": "4 anos 7 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "V1 App",
+     "tipo": "Estágio",
+     "inicio": "2021-05",
+     "fim": "2022-05",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Developer",
+     "empresa": "Super Estágios",
+     "tipo": "Full-time",
+     "inicio": "2019-02",
+     "fim": "2020-12",
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Super Estágios",
+     "tipo": "Estágio",
+     "inicio": "2017-06",
+     "fim": "2019-01",
+     "duracao": "1 ano 8 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Breno Sampaio Grillo",
    "monograma": "BG",
    "curso": "bsi",
@@ -861,6 +1851,200 @@
      "fim": "2016-10",
      "local": "Não especificada",
      "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Bruno Caxias",
+   "monograma": "BC",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor full stack",
+   "empresa_atual": "Marlabs Brasil",
+   "local_atual": "Vila Velha, ES · Remoto",
+   "area_atual": "fullstack",
+   "area_atual_nome": "Fullstack",
+   "linkedin": "https://www.linkedin.com/in/bruno-caxias/",
+   "na_empresa_atual_desde": "2025-07",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 3,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor full stack",
+     "empresa": "Marlabs Brasil",
+     "tipo": "Full-time",
+     "inicio": "2025-07",
+     "fim": null,
+     "duracao": "1 ano 6 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Desenvolvedor Java",
+     "empresa": "Green Ocean Technologies",
+     "tipo": "Contract",
+     "inicio": "2025-06",
+     "fim": "2026-02",
+     "duracao": "9 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor Backend",
+     "empresa": "Leds - Ifes",
+     "tipo": "Full-time",
+     "inicio": "2024-06",
+     "fim": "2025-04",
+     "duracao": "11 meses",
+     "local": "Serra, ES · Híbrido",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor Backend",
+     "empresa": "Leds - Ifes",
+     "tipo": "Part-time",
+     "inicio": "2024-01",
+     "fim": "2024-06",
+     "duracao": "6 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Full-time",
+     "inicio": "2023-05",
+     "fim": "2023-12",
+     "duracao": "8 meses",
+     "local": "Remote",
+     "area": "fullstack"
+    }
+   ]
+  },
+  {
+   "nome": "Bruno Moreto de Oliveira",
+   "monograma": "BO",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/bruno-moreto-de-oliveira-b2a879252/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": 3,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvimento tecnicologico industrial",
+     "empresa": "LabTel - Laboratório de Telecomunicações (UFES)",
+     "tipo": "Full-time",
+     "inicio": "2023-09",
+     "fim": "2026-09",
+     "duracao": "3 anos 1 mês",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
+  },
+  {
+   "nome": "Bruno Plazzi",
+   "monograma": "BP",
+   "curso": "bsi",
+   "cargo_atual": "Analista de sistemas",
+   "empresa_atual": "Crea-ES",
+   "local_atual": "Vitória, ES · Híbrido",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/brunoplazzi/",
+   "na_empresa_atual_desde": "2026-03",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 0,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de sistemas",
+     "empresa": "Crea-ES",
+     "tipo": "Full-time",
+     "inicio": "2026-03",
+     "fim": null,
+     "duracao": "10 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Programa STEM",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "inicio": "2024-05",
+     "fim": "2026-02",
+     "duracao": "1 ano 10 meses",
+     "local": "Cariacica, ES · Remoto",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Caicke Pinheiro",
+   "monograma": "CP",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor full stack",
+   "empresa_atual": "Agrometrika",
+   "local_atual": "Campinas, São Paulo, Brasil",
+   "area_atual": "fullstack",
+   "area_atual_nome": "Fullstack",
+   "linkedin": "https://www.linkedin.com/in/caicke/",
+   "na_empresa_atual_desde": "2026-05",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor full stack",
+     "empresa": "Agrometrika",
+     "tipo": "Full-time",
+     "inicio": "2026-05",
+     "fim": null,
+     "duracao": "8 meses",
+     "local": "Campinas, São Paulo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Desenvolvedor back-end júnior",
+     "empresa": "Listo",
+     "tipo": "Full-time",
+     "inicio": "2022-10",
+     "fim": "2026-04",
+     "duracao": "3 anos 7 meses",
+     "local": "São Paulo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor Júnior Fullstack",
+     "empresa": "Mitis",
+     "tipo": "Full-time",
+     "inicio": "2021-02",
+     "fim": "2022-10",
+     "duracao": "1 ano 9 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "fullstack"
     }
    ]
   },
@@ -948,6 +2132,126 @@
    ]
   },
   {
+   "nome": "Caio Lessa Simão",
+   "monograma": "CS",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor Back-End com foco em automação",
+   "empresa_atual": "Leds - Ifes",
+   "local_atual": "Serra, ES · Híbrido",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "linkedin": "https://www.linkedin.com/in/caio-lessa-simao/",
+   "na_empresa_atual_desde": "2025-04",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor Back-End com foco em automação",
+     "empresa": "Leds - Ifes",
+     "tipo": "Full-time",
+     "inicio": "2025-04",
+     "fim": null,
+     "duracao": "1 ano 9 meses",
+     "local": "Serra, ES · Híbrido",
+     "area": "backend"
+    },
+    {
+     "cargo": "Estagio em Arquitetura de Tecnologia",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "inicio": "2024-10",
+     "fim": "2025-04",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Aluno pesquisador",
+     "empresa": "Ifes - Campus Serra",
+     "tipo": "Bolsa",
+     "inicio": "2023-09",
+     "fim": "2024-11",
+     "duracao": "1 ano 3 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    }
+   ]
+  },
+  {
+   "nome": "Caio Pupolin",
+   "monograma": "CP",
+   "curso": "bsi",
+   "cargo_atual": "Gerente de Projetos CX",
+   "empresa_atual": "SMT",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/caio-pupolin-010867155/",
+   "na_empresa_atual_desde": "2021-04",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Gerente de Projetos CX",
+     "empresa": "SMT",
+     "tipo": "Full-time",
+     "inicio": "2024-04",
+     "fim": null,
+     "duracao": "2 anos 9 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Analista CX",
+     "empresa": "SMT",
+     "tipo": "Full-time",
+     "inicio": "2021-04",
+     "fim": "2024-04",
+     "duracao": "3 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Assessor/Gerente de projetos",
+     "empresa": "Morpheus Jr.",
+     "tipo": "Part-time",
+     "inicio": "2019-08",
+     "fim": "2021-01",
+     "duracao": "1 ano 6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Estagiário no setor de Gestão de Projetos/Quality Assurance",
+     "empresa": "Tribunal de Justica do Espirito Santo",
+     "tipo": "Estágio",
+     "inicio": "2018-12",
+     "fim": "2020-06",
+     "duracao": "1 ano 7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Estagiário no setor de Gestão de projetos",
+     "empresa": "Vale",
+     "tipo": "Estágio",
+     "inicio": "2017-02",
+     "fim": "2018-12",
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
    "nome": "Camila Fornaciari Volponi",
    "monograma": "CV",
    "curso": "bsi",
@@ -1004,6 +2308,86 @@
      "duracao": "1 ano 1 mês",
      "local": "Vitória-Espirito Santo",
      "area": "gestao"
+    }
+   ]
+  },
+  {
+   "nome": "Carlos Augusto Ribeiro Junior",
+   "monograma": "CJ",
+   "curso": "bsi",
+   "cargo_atual": "Senior Software Engineer",
+   "empresa_atual": "Mercado Livre",
+   "local_atual": "Remote",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/carlosribeiro41/",
+   "na_empresa_atual_desde": "2022-08",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 12,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Senior Software Engineer",
+     "empresa": "Mercado Livre",
+     "tipo": "Full-time",
+     "inicio": "2022-08",
+     "fim": null,
+     "duracao": "4 anos 5 meses",
+     "local": "Remote",
+     "area": "dev"
+    },
+    {
+     "cargo": "Senior Analyst",
+     "empresa": "Banco next",
+     "tipo": "Full-time",
+     "inicio": "2022-03",
+     "fim": "2022-08",
+     "duracao": "6 meses",
+     "local": "Serra, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Senior Backend Developer",
+     "empresa": "will bank",
+     "tipo": "Full-time",
+     "inicio": "2021-07",
+     "fim": "2022-03",
+     "duracao": "9 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "backend"
+    },
+    {
+     "cargo": "Back End Developer",
+     "empresa": "will bank",
+     "tipo": "Full-time",
+     "inicio": "2020-07",
+     "fim": "2021-07",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitoria, Brazil Metropolitan Area",
+     "area": "backend"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Spassu Tecnologia e Serviços",
+     "tipo": "Full-time",
+     "inicio": "2019-07",
+     "fim": "2020-07",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitoria, Brazil Metropolitan Area",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Software Developer",
+     "empresa": "ETAURE TI & AUTOMAÇÃO",
+     "tipo": "Full-time",
+     "inicio": "2014-08",
+     "fim": "2019-06",
+     "duracao": "4 anos 11 meses",
+     "local": "Vitoria, Brazil Metropolitan Area",
+     "area": "dev"
     }
    ]
   },
@@ -1078,6 +2462,277 @@
      "fim": "2019-08",
      "local": "Serra, Espírito Santo, Brasil",
      "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Claudio Barbieri",
+   "monograma": "CB",
+   "curso": "bsi",
+   "cargo_atual": "Senior Android Developer",
+   "empresa_atual": "SOUTH SYSTEM",
+   "local_atual": "Remote",
+   "area_atual": "mobile",
+   "area_atual_nome": "Mobile",
+   "linkedin": "https://www.linkedin.com/in/claudio-barbieri/",
+   "na_empresa_atual_desde": "2023-07",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Senior Android Developer",
+     "empresa": "SOUTH SYSTEM",
+     "tipo": "Full-time",
+     "inicio": "2023-07",
+     "fim": null,
+     "duracao": "3 anos 6 meses",
+     "local": "Remote",
+     "area": "mobile"
+    },
+    {
+     "cargo": "Android Developer",
+     "empresa": "UpperSoft",
+     "tipo": "Full-time",
+     "inicio": "2020-03",
+     "fim": "2023-07",
+     "duracao": "3 anos 5 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "mobile"
+    }
+   ]
+  },
+  {
+   "nome": "Cleber de Jesus Salustiano",
+   "monograma": "CS",
+   "curso": "bsi",
+   "cargo_atual": "Backend Engineer",
+   "empresa_atual": "GFT Technologies",
+   "local_atual": "Espírito Santo, Brasil",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "linkedin": "https://www.linkedin.com/in/clebersalustiano/",
+   "na_empresa_atual_desde": "2025-11",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 4,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Backend Engineer",
+     "empresa": "GFT Technologies",
+     "tipo": "Full-time",
+     "inicio": "2025-11",
+     "fim": null,
+     "duracao": "1 ano 2 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Developer - External",
+     "empresa": "IFES - Instituto Federal do Espirito Santo",
+     "tipo": "Part-time",
+     "inicio": "2025-03",
+     "fim": null,
+     "duracao": "1 ano 10 meses",
+     "local": "Serra, ES · Híbrido",
+     "area": "dev",
+     "simultanea": true
+    },
+    {
+     "cargo": "Senior Developer / Tech Lead",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2025-06",
+     "fim": "2025-11",
+     "duracao": "6 meses",
+     "local": "Remote",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Mid Developer II",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2024-07",
+     "fim": "2025-05",
+     "duracao": "11 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Mid Developer",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2024-02",
+     "fim": "2024-07",
+     "duracao": "6 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Junior Developer",
+     "empresa": "Code n'App",
+     "tipo": "Full-time",
+     "inicio": "2023-04",
+     "fim": "2024-02",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Fullstack Developer - Scholarship Holder",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Part-time",
+     "inicio": "2023-01",
+     "fim": "2024-12",
+     "duracao": "2 anos",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Junior Full Stack Developer",
+     "empresa": "Directy",
+     "tipo": "Full-time",
+     "inicio": "2022-11",
+     "fim": "2023-04",
+     "duracao": "6 meses",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "System Developer Analyst",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2021-11",
+     "fim": "2022-11",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Cristhian Fontana Mattiuzzi",
+   "monograma": "CM",
+   "curso": "bsi",
+   "cargo_atual": "Líder técnico",
+   "empresa_atual": "Unitá Soluções Digitais",
+   "local_atual": "Espírito Santo, Brasil",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/cristhian-fontana-mattiuzzi-724899236/",
+   "na_empresa_atual_desde": "2026-04",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 8,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": true,
+   "jornada": [
+    {
+     "cargo": "Líder técnico",
+     "empresa": "Unitá Soluções Digitais",
+     "tipo": "Full-time",
+     "inicio": "2026-04",
+     "fim": null,
+     "duracao": "9 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Tech Lead",
+     "empresa": "UseRH",
+     "tipo": "Full-time",
+     "inicio": "2024-07",
+     "fim": "2026-03",
+     "duracao": "1 ano 9 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Backend Developer",
+     "empresa": "UseRH",
+     "tipo": "Full-time",
+     "inicio": "2023-03",
+     "fim": "2024-06",
+     "duracao": "1 ano 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "UseRH",
+     "tipo": "Full-time",
+     "inicio": "2022-09",
+     "fim": "2023-03",
+     "duracao": "7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Compet Engenharia",
+     "tipo": "Freelance",
+     "inicio": "2023-06",
+     "fim": "2024-05",
+     "duracao": "1 ano",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Docêncis",
+     "tipo": "Freelance",
+     "inicio": "2021-11",
+     "fim": "2023-10",
+     "duracao": "2 anos",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Editora Milfontes",
+     "tipo": "Full-time",
+     "inicio": "2018-01",
+     "fim": "2022-10",
+     "duracao": "4 anos 10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Pesquisador",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Part-time",
+     "inicio": "2020-09",
+     "fim": "2021-07",
+     "duracao": "11 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "FDCI - Faculdade de Direito de Cachoeiro de Itapemirim",
+     "tipo": "Estágio",
+     "inicio": "2016-06",
+     "fim": "2017-12",
+     "duracao": "1 ano 7 meses",
+     "local": "Cachoeiro de Itapemirim, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Monitor Hardware",
+     "empresa": "IFES - Instituto Federal do Espírito Santo",
+     "tipo": "Part-time",
+     "inicio": "2015-02",
+     "fim": "2016-01",
+     "duracao": "1 ano",
+     "local": "Cachoeiro de Itapemirim, Espírito Santo, Brasil",
+     "area": "academico"
     }
    ]
   },
@@ -1456,6 +3111,96 @@
    ]
   },
   {
+   "nome": "Diego Gava Monteiro",
+   "monograma": "DM",
+   "curso": "bsi",
+   "cargo_atual": "Database Engineer",
+   "empresa_atual": "Pismo",
+   "local_atual": "São Paulo, Brasil",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/diego-gava-monteiro/",
+   "na_empresa_atual_desde": "2022-10",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 7,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Database Engineer",
+     "empresa": "Pismo",
+     "tipo": "Full-time",
+     "inicio": "2022-10",
+     "fim": null,
+     "duracao": "4 anos 3 meses",
+     "local": "São Paulo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Database Administrator",
+     "empresa": "PicPay",
+     "tipo": "Full-time",
+     "inicio": "2021-01",
+     "fim": "2022-10",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Database Administrator",
+     "empresa": "Globalsys",
+     "tipo": "Full-time",
+     "inicio": "2019-01",
+     "fim": "2020-12",
+     "duracao": "2 anos",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "DBA Intern",
+     "empresa": "Globalsys",
+     "tipo": "Estágio",
+     "inicio": "2018-03",
+     "fim": "2018-12",
+     "duracao": "10 meses",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "ERP Consulting Intern (TOTVS RM)",
+     "empresa": "Expert Solutions",
+     "tipo": "Estágio",
+     "inicio": "2014-12",
+     "fim": "2015-12",
+     "duracao": "1 ano 1 mês",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "IT Intern",
+     "empresa": "Città Engenharia",
+     "tipo": "Estágio",
+     "inicio": "2014-01",
+     "fim": "2014-12",
+     "duracao": "1 ano",
+     "local": "Vila Velha, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "IT Intern",
+     "empresa": "SECONT - Secretaria de Estado de Controle e Transparência",
+     "tipo": "Estágio",
+     "inicio": "2013-04",
+     "fim": "2013-11",
+     "duracao": "8 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Diego Pasti",
    "monograma": "DP",
    "curso": "bsi",
@@ -1552,6 +3297,446 @@
      "inicio": "2012-01",
      "fim": "2012-12",
      "local": "Vitória, Espírito Santo",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Douglas Braga",
+   "monograma": "DB",
+   "curso": "bsi",
+   "cargo_atual": "Software Engineer",
+   "empresa_atual": "Mercado Livre",
+   "local_atual": "Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/douglasallanbraga/",
+   "na_empresa_atual_desde": "2022-07",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Mercado Livre",
+     "tipo": "Full-time",
+     "inicio": "2024-01",
+     "fim": null,
+     "duracao": "3 anos",
+     "local": "Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Developer",
+     "empresa": "Mercado Livre",
+     "tipo": "Full-time",
+     "inicio": "2022-07",
+     "fim": "2024-01",
+     "duracao": "1 ano 7 meses",
+     "local": "Colatina, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Frontend Developer",
+     "empresa": "Frete Rápido",
+     "tipo": "Full-time",
+     "inicio": "2022-01",
+     "fim": "2022-07",
+     "duracao": "7 meses",
+     "local": "Brasil",
+     "area": "frontend"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Luz e Força Santa Maria",
+     "tipo": "Full-time",
+     "inicio": "2021-04",
+     "fim": "2022-01",
+     "duracao": "10 meses",
+     "local": "Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Intern",
+     "empresa": "Luz e Força Santa Maria",
+     "tipo": "Estágio",
+     "inicio": "2020-06",
+     "fim": "2021-04",
+     "duracao": "11 meses",
+     "local": "Brasil",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
+   "nome": "Douglas Campos Sutil",
+   "monograma": "DS",
+   "curso": "bsi",
+   "cargo_atual": "Analista de sistemas",
+   "empresa_atual": "ed",
+   "local_atual": "Rio de Janeiro, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/douglas-campos-sutil/",
+   "na_empresa_atual_desde": "2024-10",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de sistemas",
+     "empresa": "ed",
+     "tipo": "Full-time",
+     "inicio": "2024-10",
+     "fim": null,
+     "duracao": "2 anos 3 meses",
+     "local": "Rio de Janeiro, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista Desenvolvedor",
+     "empresa": "AEVO",
+     "tipo": "Full-time",
+     "inicio": "2021-03",
+     "fim": "2024-02",
+     "duracao": "3 anos",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor sênior",
+     "empresa": "Autoglass - Brasil",
+     "tipo": "Full-time",
+     "inicio": "2020-10",
+     "fim": "2021-03",
+     "duracao": "6 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor Web(.Net) e Mobile (Flutter)",
+     "empresa": "Code n' App",
+     "tipo": "Full-time",
+     "inicio": "2020-01",
+     "fim": "2020-10",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Flutter Developer",
+     "empresa": "Dacasa Financeira",
+     "tipo": "Full-time",
+     "inicio": "2019-10",
+     "fim": "2020-01",
+     "duracao": "4 meses",
+     "local": "Vitória, Espírito Santo",
+     "area": "mobile"
+    },
+    {
+     "cargo": "Analista júnior de sistemas",
+     "empresa": "Grupo Dadalto",
+     "tipo": "Full-time",
+     "inicio": "2019-08",
+     "fim": "2020-01",
+     "duracao": "6 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de sistemas da informação",
+     "empresa": "Grupo Dadalto",
+     "tipo": "Estágio",
+     "inicio": "2018-04",
+     "fim": "2020-01",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória e Região",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento de software",
+     "empresa": "CONEXOS Consultoria e Sistemas Ltda",
+     "tipo": "Estágio",
+     "inicio": "2017-11",
+     "fim": "2018-03",
+     "duracao": "5 meses",
+     "local": "Vitória e Região",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Douglas Nunes",
+   "monograma": "DN",
+   "curso": "bsi",
+   "cargo_atual": "Analista de TI",
+   "empresa_atual": "Arte Assinada",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/douglas-nunes-3b16b9247/",
+   "na_empresa_atual_desde": "2024-10",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 2,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de TI",
+     "empresa": "Arte Assinada",
+     "tipo": "Full-time",
+     "inicio": "2026-05",
+     "fim": null,
+     "duracao": "8 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Assistente de TI",
+     "empresa": "Arte Assinada",
+     "tipo": "Full-time",
+     "inicio": "2024-10",
+     "fim": "2026-04",
+     "duracao": "1 ano 7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de TI",
+     "empresa": "Grupo MultiShow",
+     "tipo": "Estágio",
+     "inicio": "2022-11",
+     "fim": "2024-04",
+     "duracao": "1 ano 6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Edson Boldrini",
+   "monograma": "EB",
+   "curso": "bsi",
+   "cargo_atual": "Senior Engineering Lead",
+   "empresa_atual": "Superset",
+   "local_atual": "Nova York, Estados Unidos",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/edsonboldrini/",
+   "na_empresa_atual_desde": "2024-09",
+   "senioridade": "Espec./Tech Lead",
+   "anos_de_carreira": 8,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Senior Engineering Lead",
+     "empresa": "Superset",
+     "tipo": "Full-time",
+     "inicio": "2024-09",
+     "fim": null,
+     "duracao": "2 anos 4 meses",
+     "local": "Nova York, Estados Unidos",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Mindera",
+     "tipo": "Full-time",
+     "inicio": "2023-06",
+     "fim": "2026-08",
+     "duracao": "3 anos 3 meses",
+     "local": "Porto, Portugal",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "DEEP ESG",
+     "tipo": "Part-time",
+     "inicio": "2022-11",
+     "fim": "2024-08",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Mobile Engineer",
+     "empresa": "W3.Care",
+     "tipo": "Full-time",
+     "inicio": "2022-04",
+     "fim": "2023-01",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "mobile"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Além",
+     "tipo": "Full-time",
+     "inicio": "2021-07",
+     "fim": "2022-04",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Conceptho",
+     "tipo": "Part-time",
+     "inicio": "2020-09",
+     "fim": "2021-07",
+     "duracao": "11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Dersalis Healthy Solutions",
+     "tipo": "Part-time",
+     "inicio": "2019-08",
+     "fim": "2021-07",
+     "duracao": "2 anos",
+     "local": "Vitória, ES · Híbrido",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Full Stack Engineer",
+     "empresa": "Le Card - Administradora de Cartões",
+     "tipo": "Full-time",
+     "inicio": "2018-07",
+     "fim": "2019-07",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitoria",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Information Technology Support",
+     "empresa": "Tribunal Regional do Trabalho do ES",
+     "tipo": "Estágio",
+     "inicio": "2018-02",
+     "fim": "2018-07",
+     "duracao": "6 meses",
+     "local": "Vitoria",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Eduarda Simões",
+   "monograma": "ES",
+   "curso": "bsi",
+   "cargo_atual": "Funcional SAP SD",
+   "empresa_atual": "ArcelorMittal Sistemas",
+   "local_atual": "Vitória, ES · Híbrido",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/eduardarsimoes/",
+   "na_empresa_atual_desde": "2020-01",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Funcional SAP SD",
+     "empresa": "ArcelorMittal Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2021-11",
+     "fim": null,
+     "duracao": "5 anos 2 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiária SAP SD",
+     "empresa": "ArcelorMittal Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2020-01",
+     "fim": "2021-10",
+     "duracao": "1 ano 10 meses",
+     "local": "Vitória, Espírito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "Agente de Delegações",
+     "empresa": "VEM! Eventos",
+     "tipo": "Estágio",
+     "inicio": "2017-10",
+     "fim": "2018-06",
+     "duracao": "9 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "gestao"
+    }
+   ]
+  },
+  {
+   "nome": "Eduardo Alves Figueiredo",
+   "monograma": "EF",
+   "curso": "bsi",
+   "cargo_atual": "Desenvolvedor de software",
+   "empresa_atual": "Otus7",
+   "local_atual": "Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/eduardo-alves-figueiredo-71b6b21b3/",
+   "na_empresa_atual_desde": "2025-01",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 3,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Otus7",
+     "tipo": "Full-time",
+     "inicio": "2025-01",
+     "fim": null,
+     "duracao": "2 anos",
+     "local": "Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Effettivo System",
+     "tipo": "Full-time",
+     "inicio": "2023-12",
+     "fim": "2024-12",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "S_Line - Sistemas Online",
+     "tipo": "Part-time",
+     "inicio": "2023-08",
+     "fim": "2024-07",
+     "duracao": "1 ano",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "S_Line - Sistemas Online",
+     "tipo": "Estágio",
+     "inicio": "2021-03",
+     "fim": "2023-03",
+     "duracao": "2 anos 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
      "area": "dev"
     }
    ]
@@ -1699,6 +3884,200 @@
    ]
   },
   {
+   "nome": "Elimar Rodrigues da Macena",
+   "monograma": "EM",
+   "curso": "bsi",
+   "cargo_atual": "Software Engineer",
+   "empresa_atual": "Wellhub",
+   "local_atual": "Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/elimarmacena/",
+   "na_empresa_atual_desde": "2023-02",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Wellhub",
+     "tipo": "Full-time",
+     "inicio": "2023-02",
+     "fim": null,
+     "duracao": "3 anos 11 meses",
+     "local": "Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "PicPay",
+     "tipo": "Full-time",
+     "inicio": "2021-04",
+     "fim": "2023-02",
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, ES · Híbrido",
+     "area": "dev"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "LexisNexis Risk Solutions",
+     "tipo": "Full-time",
+     "inicio": "2020-10",
+     "fim": "2021-04",
+     "duracao": "7 meses",
+     "local": "Vitória, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Intern (Estágio)",
+     "empresa": "LexisNexis Risk Solutions",
+     "tipo": "Estágio",
+     "inicio": "2019-05",
+     "fim": "2020-09",
+     "duracao": "1 ano 5 meses",
+     "local": "Vitória, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de desenvolvimento",
+     "empresa": "PROSPERI - OTIMIZANDO PROJETOS, GERANDO RESULTADOS",
+     "tipo": "Estágio",
+     "inicio": "2018-11",
+     "fim": "2019-04",
+     "duracao": "6 meses",
+     "local": "Vitoria - Espirito Santo",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Phidelis Tecnologia",
+     "tipo": "Estágio",
+     "inicio": "2018-07",
+     "fim": "2018-10",
+     "duracao": "4 meses",
+     "local": "Vila Velha, Espirito Santo",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Emanuel Norjosa Luz",
+   "monograma": "EL",
+   "curso": "bsi",
+   "cargo_atual": null,
+   "empresa_atual": null,
+   "local_atual": null,
+   "area_atual": null,
+   "area_atual_nome": null,
+   "linkedin": "https://www.linkedin.com/in/emanuel-norjosa-luz-9a6bb6196/",
+   "na_empresa_atual_desde": null,
+   "senioridade": null,
+   "anos_de_carreira": null,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "pesquisa em processamento digital de imagem",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2021-10",
+     "fim": null,
+     "duracao": "5 anos 3 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "ml"
+    }
+   ],
+   "posicao_atual": {
+    "tipo": "especializacao",
+    "nivel": "mestrado"
+   }
+  },
+  {
+   "nome": "Emanuel Rampinelli",
+   "monograma": "ER",
+   "curso": "bsi",
+   "cargo_atual": "Analista Desenvolvedor Java Pleno",
+   "empresa_atual": "Datahub Big Data & Analytics",
+   "local_atual": "São Paulo, Brasil",
+   "area_atual": "backend",
+   "area_atual_nome": "Backend",
+   "linkedin": "https://www.linkedin.com/in/emanuel-rampinelli/",
+   "na_empresa_atual_desde": "2022-07",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 4,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista Desenvolvedor Java Pleno",
+     "empresa": "Datahub Big Data & Analytics",
+     "tipo": "Full-time",
+     "inicio": "2025-02",
+     "fim": null,
+     "duracao": "1 ano 11 meses",
+     "local": "São Paulo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Analista Desenvolvedor Java Júnior",
+     "empresa": "Datahub Big Data & Analytics",
+     "tipo": "Full-time",
+     "inicio": "2023-07",
+     "fim": "2025-02",
+     "duracao": "1 ano 8 meses",
+     "local": "São Paulo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor Web/Java",
+     "empresa": "Datahub Big Data & Analytics",
+     "tipo": "Estágio",
+     "inicio": "2022-07",
+     "fim": "2023-07",
+     "duracao": "1 ano 1 mês",
+     "local": "São Paulo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Analista Desenvolvedor Java Júnior",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2020-11",
+     "fim": "2021-10",
+     "duracao": "1 ano",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Desenvolvedor Web/Java",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2020-02",
+     "fim": "2020-11",
+     "duracao": "10 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Suporte em Montagem e Manutenção de Microcomputadores",
+     "empresa": "Vale",
+     "tipo": "Aprendizagem",
+     "inicio": "2013-01",
+     "fim": "2013-12",
+     "duracao": "1 ano",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Erick Loyola",
    "monograma": "EL",
    "curso": "bsi",
@@ -1743,6 +4122,236 @@
      "inicio": "2023-08",
      "fim": "2025-02",
      "duracao": "1 ano 7 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "data"
+    }
+   ]
+  },
+  {
+   "nome": "Everson Delmaschio",
+   "monograma": "ED",
+   "curso": "bsi",
+   "cargo_atual": "Lead Software Engineer",
+   "empresa_atual": "Mobile Saúde",
+   "local_atual": "Brasil",
+   "area_atual": "lideranca",
+   "area_atual_nome": "Liderança",
+   "linkedin": "https://www.linkedin.com/in/eversondelmaschio/",
+   "na_empresa_atual_desde": "2018-09",
+   "senioridade": "Espec./Tech Lead",
+   "anos_de_carreira": 10,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Lead Software Engineer",
+     "empresa": "Mobile Saúde",
+     "tipo": "Full-time",
+     "inicio": "2023-01",
+     "fim": null,
+     "duracao": "4 anos",
+     "local": "Brasil",
+     "area": "lideranca"
+    },
+    {
+     "cargo": "Software Engineer",
+     "empresa": "Mobile Saúde",
+     "tipo": "Full-time",
+     "inicio": "2021-01",
+     "fim": "2023-01",
+     "duracao": "2 anos 1 mês",
+     "local": "Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Desenvolvedor de software",
+     "empresa": "Mobile Saúde",
+     "tipo": "Full-time",
+     "inicio": "2018-09",
+     "fim": "2021-01",
+     "duracao": "2 anos 5 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analista de suporte técnico",
+     "empresa": "Prosystem Desenvolvimento de Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2016-09",
+     "fim": "2018-09",
+     "duracao": "2 anos 1 mês",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Ewerson Vieira Nascimento",
+   "monograma": "EN",
+   "curso": "bsi",
+   "cargo_atual": "Senior Software Engineer",
+   "empresa_atual": "EBANX",
+   "local_atual": "Vila Velha, ES · Remoto",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/v1eira/",
+   "na_empresa_atual_desde": "2024-08",
+   "senioridade": "Sênior",
+   "anos_de_carreira": 6,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Senior Software Engineer",
+     "empresa": "EBANX",
+     "tipo": "Full-time",
+     "inicio": "2024-08",
+     "fim": null,
+     "duracao": "2 anos 5 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Associate Consultant - Software Engineer",
+     "empresa": "PYYNE Digital",
+     "tipo": "Full-time",
+     "inicio": "2022-12",
+     "fim": "2024-04",
+     "duracao": "1 ano 5 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Analyst - Software Engineer",
+     "empresa": "PYYNE Digital",
+     "tipo": "Full-time",
+     "inicio": "2022-05",
+     "fim": "2022-12",
+     "duracao": "8 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "dev"
+    },
+    {
+     "cargo": "Full Stack Developer",
+     "empresa": "Mobile Saúde",
+     "tipo": "Full-time",
+     "inicio": "2020-09",
+     "fim": "2022-04",
+     "duracao": "1 ano 8 meses",
+     "local": "Vila Velha, ES · Remoto",
+     "area": "fullstack"
+    },
+    {
+     "cargo": "Software Developer",
+     "empresa": "Conceptho",
+     "tipo": "Full-time",
+     "inicio": "2019-12",
+     "fim": "2020-09",
+     "duracao": "10 meses",
+     "local": "Vitória e Região",
+     "area": "dev"
+    },
+    {
+     "cargo": "Undergraduate Student Researcher - Scholarship",
+     "empresa": "Cefor - Ifes",
+     "tipo": "Estágio",
+     "inicio": "2019-09",
+     "fim": "2020-03",
+     "duracao": "7 meses",
+     "local": "Vitória",
+     "area": "academico"
+    },
+    {
+     "cargo": "Undergraduate Student Researcher - Scholarship",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2018-08",
+     "fim": "2019-08",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória",
+     "area": "academico"
+    }
+   ]
+  },
+  {
+   "nome": "Ezequiel Mapel",
+   "monograma": "EM",
+   "curso": "bsi",
+   "cargo_atual": "Analista de TI",
+   "empresa_atual": "Vixteam Consultoria & Sistemas",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/ezequielmapel/",
+   "na_empresa_atual_desde": "2020-02",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 4,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de TI",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Full-time",
+     "inicio": "2022-01",
+     "fim": null,
+     "duracao": "5 anos",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Vixteam Consultoria & Sistemas",
+     "tipo": "Estágio",
+     "inicio": "2020-02",
+     "fim": "2021-12",
+     "duracao": "1 ano 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Fabio Henrique Fantin Ribeiro",
+   "monograma": "FR",
+   "curso": "bsi",
+   "cargo_atual": "Analista de planejamento",
+   "empresa_atual": "ES Gás",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "data",
+   "area_atual_nome": "Dados",
+   "linkedin": "https://www.linkedin.com/in/fabio-henrique-fantin-ribeiro-cozer-a23b3a221/",
+   "na_empresa_atual_desde": "2025-12",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 1,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de planejamento",
+     "empresa": "ES Gás",
+     "tipo": "Full-time",
+     "inicio": "2025-12",
+     "fim": null,
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Estagiário de nível superior",
+     "empresa": "Findes",
+     "tipo": "Estágio",
+     "inicio": "2023-09",
+     "fim": "2025-09",
+     "duracao": "2 anos 1 mês",
      "local": "Vitória, Espírito Santo, Brasil",
      "area": "data"
     }
@@ -1832,6 +4441,66 @@
      "duracao": "6 anos 2 meses",
      "local": "Vitória e Região",
      "area": "lideranca"
+    }
+   ]
+  },
+  {
+   "nome": "Fernanda Nascimento",
+   "monograma": "FN",
+   "curso": "bsi",
+   "cargo_atual": "Software Developer",
+   "empresa_atual": "Prosperi | BR",
+   "local_atual": "Vitória, Espírito Santo, Brazil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/fernandajaimara/",
+   "na_empresa_atual_desde": "2026-04",
+   "senioridade": "Júnior",
+   "anos_de_carreira": 0,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Software Developer",
+     "empresa": "Prosperi | BR",
+     "tipo": "Full-time",
+     "inicio": "2026-04",
+     "fim": null,
+     "duracao": "9 meses",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Programa STEM",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "inicio": "2023-06",
+     "fim": "2026-04",
+     "duracao": "2 anos 11 meses",
+     "local": "Serra, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiária",
+     "empresa": "Bandes ES",
+     "tipo": "Estágio",
+     "inicio": "2024-09",
+     "fim": "2025-09",
+     "duracao": "1 ano 1 mês",
+     "local": "Vitória, Espírito Santo, Brazil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário de TI",
+     "empresa": "Ifes - Instituto Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2019-10",
+     "fim": "2021-06",
+     "duracao": "1 ano 9 meses",
+     "local": "Serra, Espírito Santo, Brazil",
+     "area": "dev"
     }
    ]
   },
@@ -2125,6 +4794,66 @@
    ]
   },
   {
+   "nome": "Gabriel Marchezi",
+   "monograma": "GM",
+   "curso": "bsi",
+   "cargo_atual": "Analista de Tecnologia da Informação",
+   "empresa_atual": "Vale",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "dev",
+   "area_atual_nome": "Dev (geral)",
+   "linkedin": "https://www.linkedin.com/in/gabriel-marchezi-43a0b819a/",
+   "na_empresa_atual_desde": "2025-08",
+   "senioridade": "Pleno",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": false,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Analista de Tecnologia da Informação",
+     "empresa": "Vale",
+     "tipo": "Full-time",
+     "inicio": "2025-08",
+     "fim": null,
+     "duracao": "1 ano 5 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Database Administrator",
+     "empresa": "Tata Consultancy Services",
+     "tipo": "Full-time",
+     "inicio": "2021-10",
+     "fim": "2025-08",
+     "duracao": "3 anos 11 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "data"
+    },
+    {
+     "cargo": "Estudante pesquisador",
+     "empresa": "Institulo Federal do Espírito Santo",
+     "tipo": "Estágio",
+     "inicio": "2020-10",
+     "fim": "2021-10",
+     "duracao": "1 ano 1 mês",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Estagiário de TI",
+     "empresa": "ArcelorMittal Brasil",
+     "tipo": "Estágio",
+     "inicio": "2020-01",
+     "fim": "2020-04",
+     "duracao": "4 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    }
+   ]
+  },
+  {
    "nome": "Gabriel Martins Miranda",
    "monograma": "GM",
    "curso": "bsi",
@@ -2213,6 +4942,96 @@
      "fim": "2013-06",
      "local": "Serra, ES",
      "area": "dev"
+    }
+   ]
+  },
+  {
+   "nome": "Gabriel Nascimento dos",
+   "monograma": "GN",
+   "curso": "bsi",
+   "cargo_atual": "Coordenador de Atendimento e Suporte ao Usuário",
+   "empresa_atual": "Prefeitura de Vitória",
+   "local_atual": "Vitória, Espírito Santo, Brasil",
+   "area_atual": "gestao",
+   "area_atual_nome": "Gestão",
+   "linkedin": "https://www.linkedin.com/in/gabrieldospassos/",
+   "na_empresa_atual_desde": "2023-09",
+   "senioridade": "Espec./Tech Lead",
+   "anos_de_carreira": 5,
+   "ainda_em_tech": true,
+   "empregador_internacional": false,
+   "ja_liderou": true,
+   "bolsista": false,
+   "jornada": [
+    {
+     "cargo": "Coordenador de Atendimento e Suporte ao Usuário",
+     "empresa": "Prefeitura de Vitória",
+     "tipo": "Full-time",
+     "inicio": "2023-09",
+     "fim": null,
+     "duracao": "3 anos 4 meses",
+     "local": "Vitória, Espírito Santo, Brasil",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Gerente operacional",
+     "empresa": "MR Transportes",
+     "tipo": "Full-time",
+     "inicio": "2022-04",
+     "fim": "2023-12",
+     "duracao": "1 ano 9 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "gestao"
+    },
+    {
+     "cargo": "Desenvolvedor Python",
+     "empresa": "MR Transportes",
+     "tipo": "Self-employed",
+     "inicio": "2021-03",
+     "fim": "2022-03",
+     "duracao": "1 ano 1 mês",
+     "local": "Espírito Santo, Brasil",
+     "area": "backend"
+    },
+    {
+     "cargo": "Professor de inglês",
+     "empresa": "Wizard by Pearson",
+     "tipo": "Full-time",
+     "inicio": "2022-03",
+     "fim": "2022-07",
+     "duracao": "5 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "academico"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Transmarks - Transportes & Servicos",
+     "tipo": "Estágio",
+     "inicio": "2021-10",
+     "fim": "2022-03",
+     "duracao": "6 meses",
+     "local": "Serra, Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Estagiário",
+     "empresa": "Bandes - Banco de Desenvolvimento do Espírito Santo S.A",
+     "tipo": "Estágio",
+     "inicio": "2020-12",
+     "fim": "2021-09",
+     "duracao": "10 meses",
+     "local": "Espírito Santo, Brasil",
+     "area": "dev"
+    },
+    {
+     "cargo": "Professor de Inglês",
+     "empresa": "Wizard by Pearson",
+     "tipo": "Full-time",
+     "inicio": "2019-07",
+     "fim": "2020-11",
+     "duracao": "1 ano 5 meses",
+     "local": "Serra, Espírito Santo",
+     "area": "academico"
     }
    ]
   },

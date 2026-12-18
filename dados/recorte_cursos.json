@@ -15,19 +15,23 @@
     "aguardando_conferencia": 0,
     "nao_identificados": 2,
     "falhou_a_rodada": 1,
-    "no_estudo_original": 174,
-    "so_na_coleta": 84,
+    "no_estudo_original": 216,
+    "so_na_coleta": 42,
     "identificados": 258,
-    "sem_emprego_atual": 1
+    "sem_emprego_atual": 3
    },
    "cargos": [
     {
      "texto": "Senior Software Engineer",
-     "n": 10
+     "n": 11
     },
     {
      "texto": "Analista de TI",
-     "n": 6
+     "n": 8
+    },
+    {
+     "texto": "Desenvolvedor full stack",
+     "n": 7
     },
     {
      "texto": "Software Engineer",
@@ -35,10 +39,6 @@
     },
     {
      "texto": "Desenvolvedor de software",
-     "n": 5
-    },
-    {
-     "texto": "Desenvolvedor full stack",
      "n": 5
     },
     {
@@ -55,10 +55,6 @@
     },
     {
      "texto": "Líder técnico",
-     "n": 3
-    },
-    {
-     "texto": "Analista de Sistemas Pleno",
      "n": 3
     },
     {
@@ -68,16 +64,24 @@
     {
      "texto": "Analista de Dados",
      "n": 2
+    },
+    {
+     "texto": "IT Analyst",
+     "n": 2
     }
    ],
    "cargos_todos": [
     {
      "texto": "Senior Software Engineer",
-     "n": 10
+     "n": 11
     },
     {
      "texto": "Analista de TI",
-     "n": 6
+     "n": 8
+    },
+    {
+     "texto": "Desenvolvedor full stack",
+     "n": 7
     },
     {
      "texto": "Software Engineer",
@@ -85,10 +89,6 @@
     },
     {
      "texto": "Desenvolvedor de software",
-     "n": 5
-    },
-    {
-     "texto": "Desenvolvedor full stack",
      "n": 5
     },
     {
@@ -105,10 +105,6 @@
     },
     {
      "texto": "Líder técnico",
-     "n": 3
-    },
-    {
-     "texto": "Analista de Sistemas Pleno",
      "n": 3
     },
     {
@@ -128,11 +124,11 @@
      "n": 2
     },
     {
-     "texto": "Tech Lead",
+     "texto": "Staff Software Engineer",
      "n": 2
     },
     {
-     "texto": "Staff Software Engineer",
+     "texto": "Backend Engineer",
      "n": 2
     },
     {
@@ -144,7 +140,15 @@
      "n": 2
     },
     {
+     "texto": "Analista de Sistemas Pleno",
+     "n": 2
+    },
+    {
      "texto": "Business Intelligence Analyst",
+     "n": 2
+    },
+    {
+     "texto": "Analista de Tecnologia da Informação",
      "n": 2
     },
     {
@@ -165,6 +169,10 @@
     },
     {
      "texto": "Coordenador Técnico / Tech Lead",
+     "n": 1
+    },
+    {
+     "texto": "Tech Lead",
      "n": 1
     },
     {
@@ -205,10 +213,6 @@
     },
     {
      "texto": "Tech Leader",
-     "n": 1
-    },
-    {
-     "texto": "Backend Engineer",
      "n": 1
     },
     {
@@ -568,10 +572,6 @@
      "n": 1
     },
     {
-     "texto": "Analista de Tecnologia da Informação",
-     "n": 1
-    },
-    {
      "texto": "QA Engineer | Callink Call Center",
      "n": 1
     },
@@ -636,19 +636,7 @@
      "n": 1
     },
     {
-     "texto": "Instrutora de TI",
-     "n": 1
-    },
-    {
-     "texto": "Quality Assurance Analyst",
-     "n": 1
-    },
-    {
-     "texto": "Assistente de infraestrutura",
-     "n": 1
-    },
-    {
-     "texto": "Master’s Student in Applied Computing",
+     "texto": "Analista de QA",
      "n": 1
     },
     {
@@ -656,31 +644,31 @@
      "n": 1
     },
     {
+     "texto": "Analista de desenvolvimento júnior",
+     "n": 1
+    },
+    {
+     "texto": "Principal AI Engineer",
+     "n": 1
+    },
+    {
      "texto": "Aprendiz",
      "n": 1
     },
     {
-     "texto": "Especialista em Infraestrutura de TI",
+     "texto": "Deputy DevOps Team Lead | Platform Engineering",
      "n": 1
     },
     {
-     "texto": "DevOps Analyst",
+     "texto": "Analista de Dados Pleno | Mid-Level Data Analyst",
      "n": 1
     },
     {
-     "texto": "Supervisor de Dados",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor ABAP",
+     "texto": "Desenvolvedora back end",
      "n": 1
     },
     {
      "texto": "Desenvolvedor de front-end Pleno",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvimento tecnicologico industrial",
      "n": 1
     },
     {
@@ -692,6 +680,54 @@
      "n": 1
     },
     {
+     "texto": "Senior Android Developer",
+     "n": 1
+    },
+    {
+     "texto": "Database Engineer",
+     "n": 1
+    },
+    {
+     "texto": "Senior Engineering Lead",
+     "n": 1
+    },
+    {
+     "texto": "Funcional SAP SD",
+     "n": 1
+    },
+    {
+     "texto": "Analista Desenvolvedor Java Pleno",
+     "n": 1
+    },
+    {
+     "texto": "Lead Software Engineer",
+     "n": 1
+    },
+    {
+     "texto": "Analista de planejamento",
+     "n": 1
+    },
+    {
+     "texto": "Software Developer",
+     "n": 1
+    },
+    {
+     "texto": "Coordenador de Atendimento e Suporte ao Usuário",
+     "n": 1
+    },
+    {
+     "texto": "Instrutora de TI",
+     "n": 1
+    },
+    {
+     "texto": "Master’s Student in Applied Computing",
+     "n": 1
+    },
+    {
+     "texto": "Desenvolvedor ABAP",
+     "n": 1
+    },
+    {
      "texto": "Aluno",
      "n": 1
     },
@@ -700,35 +736,11 @@
      "n": 1
     },
     {
-     "texto": "Senior Android Developer",
-     "n": 1
-    },
-    {
-     "texto": "Desenvolvedor Backend",
-     "n": 1
-    },
-    {
      "texto": "Analista Bancário - Sistemas",
      "n": 1
     },
     {
-     "texto": "Analyst, Database Engineering",
-     "n": 1
-    },
-    {
-     "texto": "Senior Engineering Lead",
-     "n": 1
-    },
-    {
      "texto": "Suporte técnico",
-     "n": 1
-    },
-    {
-     "texto": "Analista de planejamento",
-     "n": 1
-    },
-    {
-     "texto": "Coordenador de Atendimento e Suporte ao Usuário",
      "n": 1
     },
     {
@@ -754,7 +766,7 @@
    ],
    "empresas": [
     {
-     "texto": "AEVO",
+     "texto": "Grupo Autoglass",
      "n": 6
     },
     {
@@ -762,11 +774,15 @@
      "n": 6
     },
     {
-     "texto": "Grupo Autoglass",
+     "texto": "AEVO",
      "n": 5
     },
     {
      "texto": "PicPay",
+     "n": 4
+    },
+    {
+     "texto": "Vale",
      "n": 4
     },
     {
@@ -778,7 +794,15 @@
      "n": 3
     },
     {
+     "texto": "Mercado Livre",
+     "n": 3
+    },
+    {
      "texto": "PD Case Informática Ltda",
+     "n": 3
+    },
+    {
+     "texto": "Vixteam Consultoria & Sistemas",
      "n": 3
     },
     {
@@ -788,28 +812,16 @@
     {
      "texto": "Tribunal de Contas do Estado do Espírito Santo - TCEES",
      "n": 3
-    },
-    {
-     "texto": "Fundação de Amparo à Pesquisa e Inovação do Espírito Santo - FAPES",
-     "n": 3
-    },
-    {
-     "texto": "Instituto de Tecnologia da Informação e Comunicação do Estado do Espirito Santo (Prodest)",
-     "n": 3
-    },
-    {
-     "texto": "FORTLEV",
-     "n": 3
     }
    ],
    "cobertura": {
     "cargo": {
-     "com": 219,
+     "com": 227,
      "de": 258
     },
-    "cargo_da_trajetoria": 19,
+    "cargo_da_trajetoria": 6,
     "empresa": {
-     "com": 219,
+     "com": 226,
      "de": 258
     },
     "jornada": {

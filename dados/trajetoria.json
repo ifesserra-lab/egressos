@@ -22,7 +22,7 @@
   },
   {
    "ano": 2013,
-   "n": 18,
+   "n": 20,
    "med_real": 2758,
    "med_nominal": 1346,
    "sm_ano": 678.0,
@@ -35,7 +35,7 @@
   },
   {
    "ano": 2014,
-   "n": 23,
+   "n": 25,
    "med_real": 2829,
    "med_nominal": 1469,
    "sm_ano": 724.0,
@@ -48,7 +48,7 @@
   },
   {
    "ano": 2015,
-   "n": 35,
+   "n": 38,
    "med_real": 3673,
    "med_nominal": 2079,
    "sm_ano": 788.0,
@@ -61,7 +61,7 @@
   },
   {
    "ano": 2016,
-   "n": 48,
+   "n": 52,
    "med_real": 3539,
    "med_nominal": 2178,
    "sm_ano": 880.0,
@@ -74,7 +74,7 @@
   },
   {
    "ano": 2017,
-   "n": 54,
+   "n": 60,
    "med_real": 3129,
    "med_nominal": 1992,
    "sm_ano": 937.0,
@@ -87,7 +87,7 @@
   },
   {
    "ano": 2018,
-   "n": 77,
+   "n": 88,
    "med_real": 3455,
    "med_nominal": 2280,
    "sm_ano": 954.0,
@@ -100,7 +100,7 @@
   },
   {
    "ano": 2019,
-   "n": 88,
+   "n": 103,
    "med_real": 3146,
    "med_nominal": 2154,
    "sm_ano": 998.0,
@@ -113,7 +113,7 @@
   },
   {
    "ano": 2020,
-   "n": 93,
+   "n": 117,
    "med_real": 4349,
    "med_nominal": 3073,
    "sm_ano": 1044.5,
@@ -126,7 +126,7 @@
   },
   {
    "ano": 2021,
-   "n": 113,
+   "n": 145,
    "med_real": 5816,
    "med_nominal": 4451,
    "sm_ano": 1100.0,
@@ -139,7 +139,7 @@
   },
   {
    "ano": 2022,
-   "n": 133,
+   "n": 167,
    "med_real": 6158,
    "med_nominal": 5150,
    "sm_ano": 1212.0,
@@ -152,7 +152,7 @@
   },
   {
    "ano": 2023,
-   "n": 154,
+   "n": 192,
    "med_real": 5793,
    "med_nominal": 5067,
    "sm_ano": 1314.0,
@@ -165,7 +165,7 @@
   },
   {
    "ano": 2024,
-   "n": 157,
+   "n": 198,
    "med_real": 7985,
    "med_nominal": 7290,
    "sm_ano": 1412.0,
@@ -178,29 +178,29 @@
   },
   {
    "ano": 2025,
-   "n": 159,
-   "med_real": 11135,
-   "med_nominal": 10675,
+   "n": 200,
+   "med_real": 7883,
+   "med_nominal": 7557,
    "sm_ano": 1518.0,
-   "em_sm": 7.03,
-   "acima_sm_nominal": 9157,
-   "p25_sm": 4.36,
-   "p75_sm": 10.27,
-   "usd": 1910,
-   "acima_usd": 1639
+   "em_sm": 4.98,
+   "acima_sm_nominal": 6039,
+   "p25_sm": 3.11,
+   "p75_sm": 8.35,
+   "usd": 1352,
+   "acima_usd": 1081
   },
   {
    "ano": 2026,
-   "n": 154,
-   "med_real": 11589,
-   "med_nominal": 11589,
+   "n": 193,
+   "med_real": 10535,
+   "med_nominal": 10535,
    "sm_ano": 1621.0,
-   "em_sm": 7.15,
-   "acima_sm_nominal": 9968,
-   "p25_sm": 4.86,
-   "p75_sm": 10.76,
-   "usd": 2232,
-   "acima_usd": 1920
+   "em_sm": 6.5,
+   "acima_sm_nominal": 8914,
+   "p25_sm": 4.6,
+   "p75_sm": 9.21,
+   "usd": 2029,
+   "acima_usd": 1717
   }
  ],
  "bolsa": {
@@ -209,7 +209,7 @@
   "em_sm": 0.8385744234800838,
   "sm_do_ano": 954.0,
   "abaixo_do_piso": 154,
-  "acima_do_piso_hoje": 9968,
+  "acima_do_piso_hoje": 8914,
   "fonte": "Bolsa nível VI, projeto Prodest/FAPES (valor documentado)"
  },
  "salario_minimo": {
@@ -453,7 +453,7 @@
   },
   {
    "rotulo": "Egressos IFES",
-   "usd": 2232,
+   "usd": 2029,
    "papel": "coorte"
   },
   {
@@ -495,7 +495,7 @@
   },
   {
    "rotulo": "Egressos IFES (mediana do coorte)",
-   "brl": 11589,
+   "brl": 10535,
    "papel": "coorte"
   },
   {
@@ -527,11 +527,11 @@
  "mundo": {
   "global_usd": 4544,
   "eua_usd": 10000,
-  "egressos_usd": 2232,
-  "egressos_brl": 11589,
-  "egressos_em_sm": 7.15,
-  "pct_do_global": 49,
-  "pct_dos_eua": 22,
+  "egressos_usd": 2029,
+  "egressos_brl": 10535,
+  "egressos_em_sm": 6.5,
+  "pct_do_global": 45,
+  "pct_dos_eua": 20,
   "faixa_de_experiencia": "2 a 6 anos"
  },
  "moeda_do_contracheque": {
@@ -545,30 +545,30 @@
  "por_origem_do_empregador": [
   {
    "senioridade": "Júnior",
-   "nacional": 49,
+   "nacional": 60,
    "internacional": 0
   },
   {
    "senioridade": "Pleno",
-   "nacional": 46,
-   "internacional": 3
+   "nacional": 60,
+   "internacional": 4
   },
   {
    "senioridade": "Sênior",
-   "nacional": 43,
-   "internacional": 11
+   "nacional": 51,
+   "internacional": 12
   },
   {
    "senioridade": "Espec./Tech Lead",
-   "nacional": 18,
+   "nacional": 23,
    "internacional": 3
   }
  ],
  "internacional": {
-  "hoje": 17,
-  "total": 173,
-  "sem_emprego_atual": 1,
-  "senior_ou_acima": 14
+  "hoje": 19,
+  "total": 213,
+  "sem_emprego_atual": 3,
+  "senior_ou_acima": 15
  },
  "fontes": {
   "salario_minimo": "IPEADATA série MTE12_SALMIN12 — Min. Economia/Trabalho",
@@ -583,19 +583,19 @@
  "multiplicadores": [
   {
    "faixa": "1–3×",
-   "n": 62
+   "n": 79
   },
   {
    "faixa": "3–6×",
-   "n": 46
+   "n": 57
   },
   {
    "faixa": "6–9×",
-   "n": 35
+   "n": 44
   },
   {
    "faixa": "9–12×",
-   "n": 8
+   "n": 9
   },
   {
    "faixa": "12–15×",
@@ -608,7 +608,7 @@
  ],
  "crescimento": {
   "minimo": 0.5,
-  "central": 4.8,
+  "central": 4.6,
   "rotulo_central": "mediana",
   "ressalva_do_rotulo": "O KPI de origem chama este valor de `cresc_medio`; a página o rotula como mediana desde a primeira versão. A mediana aritmética dos 49 perfis é 7,0. Reconciliar os dois é decisão de método, não de layout.",
   "maximo": 18.2
@@ -653,7 +653,7 @@
    "usd_mes": 8167,
    "brl_mes": 42410,
    "em_sm": 26.2,
-   "n_egressos": 17,
+   "n_egressos": 19,
    "o_que_e": "Se os egressos com empregador internacional fossem pagos no padrão OBSERVADO de brasileiros que recebem em dólar."
   }
  },
